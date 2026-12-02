@@ -1,108 +1,116 @@
 model_id,author,task,library,params_b,license,base_model,languages,created_at,first_seen,likes,downloads,url
+neugi-com/swarai,neugi-com,text-to-speech,qwen-tts,0.91,apache-2.0,Qwen/Qwen3-TTS-12Hz-0.6B-Base,id en,2026-12-01,2026-12-03,2,973,https://huggingface.co/neugi-com/swarai
+TIESresearch/TIES-Voice-1.24B,TIESresearch,automatic-speech-recognition,nemo,,other,,en as bn gu hi kn ks ml mr ne or pa sa sd ta te ur,2026-11-30,2026-12-03,4,4,https://huggingface.co/TIESresearch/TIES-Voice-1.24B
+amx-community/GigaAM-v4-GGUF,amx-community,automatic-speech-recognition,audio.cpp,,mit,ai-sage/GigaAM-v4,ru en,2026-11-28,2026-12-03,2,3634,https://huggingface.co/amx-community/GigaAM-v4-GGUF
+nectec/Pathumma-asr-rnnt-0.6b,nectec,automatic-speech-recognition,nemo,,cc-by-4.0,nvidia/parakeet-rnnt-0.6b,th en,2026-11-25,2026-12-03,4,50,https://huggingface.co/nectec/Pathumma-asr-rnnt-0.6b
+KittenML/kitten-asr-medium-enhanced,KittenML,automatic-speech-recognition,,2.04,,,en es de it fr ru,2026-11-25,2026-12-03,3,28,https://huggingface.co/KittenML/kitten-asr-medium-enhanced
+AKinvox/faster-kokoro-v1,AKinvox,text-to-speech,,,apache-2.0,hexgrad/Kokoro-82M,en es fr hi it ja pt zh,2026-11-19,2026-12-03,3,731,https://huggingface.co/AKinvox/faster-kokoro-v1
+ramin-mahmoodi/Chatterbox-Persian-Expressive,ramin-mahmoodi,text-to-speech,chatterbox,,mit,ResembleAI/chatterbox,fa,2026-11-18,2026-12-03,4,0,https://huggingface.co/ramin-mahmoodi/Chatterbox-Persian-Expressive
+iapp/OpenThai2.1-ASR-Streaming-20261202,iapp,automatic-speech-recognition,nemo,,other,nvidia/nemotron-3.5-asr-streaming-0.6b,th en,2026-11-10,2026-12-03,26,2015,https://huggingface.co/iapp/OpenThai2.1-ASR-Streaming-20261202
 hon9kon9ize/JyutVoice,hon9kon9ize,text-to-speech,onnx,,other,,en,2026-11-30,2026-12-02,3,0,https://huggingface.co/hon9kon9ize/JyutVoice
-RightNowAI/duplex-v0,RightNowAI,audio-to-audio,,,apache-2.0,,en,2026-11-30,2026-12-02,104,68,https://huggingface.co/RightNowAI/duplex-v0
-17slever17/Nemotron-3.5-ForcedAligner-Ultra,17slever17,automatic-speech-recognition,,0.78,openmdw-1.1,nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B,en es fr de it ko ja zh ru ar bn bg hr cs da nl et fi el he hi hu id lv lt mt mr pl pt ro sk sl sv tl ta te th tr uk vi,2026-11-29,2026-12-02,3,86,https://huggingface.co/17slever17/Nemotron-3.5-ForcedAligner-Ultra
-lomasub/lomasub-open,lomasub,automatic-speech-recognition,transformers,0.17,apache-2.0,openai/whisper-small,th,2026-11-28,2026-12-02,3,93,https://huggingface.co/lomasub/lomasub-open
-OpenFormosa/blackbear-asr,OpenFormosa,automatic-speech-recognition,pytorch,,apache-2.0,,zh,2026-11-28,2026-12-02,4,53,https://huggingface.co/OpenFormosa/blackbear-asr
-KingNish/Chotu-TTS-v0.3,KingNish,text-to-speech,,,apache-2.0,,,2026-11-26,2026-12-02,3,78,https://huggingface.co/KingNish/Chotu-TTS-v0.3
-AI71ai/Sirocco-ASR-v1,AI71ai,automatic-speech-recognition,transformers,2.10,cc-by-nc-4.0,,ar,2026-11-23,2026-12-02,4,17,https://huggingface.co/AI71ai/Sirocco-ASR-v1
-LattifAI/Drama-3-GGUF,LattifAI,text-to-speech,,,other,fishaudio/drama-3,,2026-11-19,2026-12-02,2,9891,https://huggingface.co/LattifAI/Drama-3-GGUF
-typhoon-ai/typhoon-asr-edge,typhoon-ai,automatic-speech-recognition,nemo,,cc-by-sa-4.0,,th,2026-11-10,2026-12-02,3,30,https://huggingface.co/typhoon-ai/typhoon-asr-edge
-monydochev/bgmtts,monydochev,text-to-speech,onnx,,mit,,bg,2026-11-07,2026-12-02,3,0,https://huggingface.co/monydochev/bgmtts
-jaykwok/MOSS-Transcribe-Diarize-JA-NSFW,jaykwok,automatic-speech-recognition,transformers,0.91,apache-2.0,OpenMOSS-Team/MOSS-Transcribe-Diarize,ja,2026-11-29,2026-11-30,16,254,https://huggingface.co/jaykwok/MOSS-Transcribe-Diarize-JA-NSFW
+RightNowAI/duplex-v0,RightNowAI,audio-to-audio,,,apache-2.0,,en,2026-11-30,2026-12-02,121,221,https://huggingface.co/RightNowAI/duplex-v0
+17slever17/Nemotron-3.5-ForcedAligner-Ultra,17slever17,automatic-speech-recognition,,0.78,openmdw-1.1,nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B,en es fr de it ko ja zh ru ar bn bg hr cs da nl et fi el he hi hu id lv lt mt mr pl pt ro sk sl sv tl ta te th tr uk vi,2026-11-29,2026-12-02,3,97,https://huggingface.co/17slever17/Nemotron-3.5-ForcedAligner-Ultra
+lomasub/lomasub-open,lomasub,automatic-speech-recognition,transformers,0.17,apache-2.0,openai/whisper-small,th,2026-11-28,2026-12-02,4,130,https://huggingface.co/lomasub/lomasub-open
+OpenFormosa/blackbear-asr,OpenFormosa,automatic-speech-recognition,pytorch,,apache-2.0,,zh,2026-11-28,2026-12-02,6,81,https://huggingface.co/OpenFormosa/blackbear-asr
+KingNish/Chotu-TTS-v0.3,KingNish,text-to-speech,,,apache-2.0,,,2026-11-26,2026-12-02,3,84,https://huggingface.co/KingNish/Chotu-TTS-v0.3
+AI71ai/Sirocco-ASR-v1,AI71ai,automatic-speech-recognition,transformers,2.10,cc-by-nc-4.0,,ar,2026-11-23,2026-12-02,8,55,https://huggingface.co/AI71ai/Sirocco-ASR-v1
+LattifAI/Drama-3-GGUF,LattifAI,text-to-speech,,,other,fishaudio/drama-3,,2026-11-19,2026-12-02,2,10128,https://huggingface.co/LattifAI/Drama-3-GGUF
+typhoon-ai/typhoon-asr-edge,typhoon-ai,automatic-speech-recognition,nemo,,cc-by-sa-4.0,,th,2026-11-10,2026-12-02,3,163,https://huggingface.co/typhoon-ai/typhoon-asr-edge
+monydochev/bgmtts,monydochev,text-to-speech,onnx,,mit,,bg,2026-11-07,2026-12-02,6,0,https://huggingface.co/monydochev/bgmtts
+jaykwok/MOSS-Transcribe-Diarize-JA-NSFW,jaykwok,automatic-speech-recognition,transformers,0.91,apache-2.0,OpenMOSS-Team/MOSS-Transcribe-Diarize,ja,2026-11-29,2026-11-30,16,297,https://huggingface.co/jaykwok/MOSS-Transcribe-Diarize-JA-NSFW
 IRedDragonICY/causal-sound-event-detection-hentak,IRedDragonICY,audio-classification,onnx,,mit,,,2026-11-29,2026-11-30,3,46,https://huggingface.co/IRedDragonICY/causal-sound-event-detection-hentak
-IAHispano/HSVC-Base-48k_v2_21M,IAHispano,audio-to-audio,,,mit,,,2026-11-29,2026-11-30,5,0,https://huggingface.co/IAHispano/HSVC-Base-48k_v2_21M
-YatharthS/VelvetVoice,YatharthS,text-to-speech,,,cc-by-4.0,,en,2026-11-28,2026-11-30,12,317,https://huggingface.co/YatharthS/VelvetVoice
-Oomni/mithi-tiny,Oomni,text-to-speech,,,apache-2.0,,hi en bn gu kn ml mr or pa ta te,2026-11-28,2026-11-30,8,112,https://huggingface.co/Oomni/mithi-tiny
+IAHispano/HSVC-Base-48k_v2_21M,IAHispano,audio-to-audio,,,mit,,,2026-11-29,2026-11-30,6,0,https://huggingface.co/IAHispano/HSVC-Base-48k_v2_21M
+YatharthS/VelvetVoice,YatharthS,text-to-speech,,,cc-by-4.0,,en,2026-11-28,2026-11-30,15,487,https://huggingface.co/YatharthS/VelvetVoice
+Oomni/mithi-tiny,Oomni,text-to-speech,,,apache-2.0,,hi en bn gu kn ml mr or pa ta te,2026-11-28,2026-11-30,9,155,https://huggingface.co/Oomni/mithi-tiny
 thetemirbolatov/karachay-shazam-resnet18,thetemirbolatov,audio-classification,generic,,mit,,ru en,2026-11-26,2026-11-30,3,0,https://huggingface.co/thetemirbolatov/karachay-shazam-resnet18
-region23/tiny-vanya,region23,text-to-speech,,,openrail,,ru en,2026-11-26,2026-11-30,4,307,https://huggingface.co/region23/tiny-vanya
-drmhse/nano-edge-tts-standalone,drmhse,text-to-speech,pytorch,,apache-2.0,hexgrad/Kokoro-82M,en,2026-11-20,2026-11-30,5,332,https://huggingface.co/drmhse/nano-edge-tts-standalone
+region23/tiny-vanya,region23,text-to-speech,,,openrail,,ru en,2026-11-26,2026-11-30,5,329,https://huggingface.co/region23/tiny-vanya
+drmhse/nano-edge-tts-standalone,drmhse,text-to-speech,pytorch,,apache-2.0,hexgrad/Kokoro-82M,en,2026-11-20,2026-11-30,6,355,https://huggingface.co/drmhse/nano-edge-tts-standalone
 kimitonatsu/pronunciada,kimitonatsu,audio-classification,pronunciada,,other,anyspeech/zipa-small-crctc-500k,en zh ja es fr de it pt ru ko,2026-11-18,2026-11-30,4,0,https://huggingface.co/kimitonatsu/pronunciada
-empyrealworks/ACE-Step-1.5-XL-GGUF,empyrealworks,text-to-audio,gguf,,mit,ACE-Step/Ace-Step1.5,,2026-11-18,2026-11-30,1,1323,https://huggingface.co/empyrealworks/ACE-Step-1.5-XL-GGUF
-muyleanging/Sota-ASR-Khmer-26M-ONNX,muyleanging,automatic-speech-recognition,onnx,,other,,km en,2026-11-10,2026-11-30,4,0,https://huggingface.co/muyleanging/Sota-ASR-Khmer-26M-ONNX
-ggml-org/d1-Omni-2B-GGUF,ggml-org,audio-text-to-text,,,other,LiquidAI/d1-Omni-2B,,2026-11-08,2026-11-30,1,1915,https://huggingface.co/ggml-org/d1-Omni-2B-GGUF
-70sh1/gigaam-v4-e2e-rnnt-gguf,70sh1,automatic-speech-recognition,transcribe.cpp,,mit,ai-sage/GigaAM-v4,ru en,2026-11-28,2026-11-29,4,786,https://huggingface.co/70sh1/gigaam-v4-e2e-rnnt-gguf
-kandinskylab/KVAE-Audio-Stereo,kandinskylab,audio-to-audio,diffusers,0.17,mit,,,2026-11-25,2026-11-29,10,207,https://huggingface.co/kandinskylab/KVAE-Audio-Stereo
-dena-ai/parakeet-tdt_ctc-0.6b-ja-dialogue,dena-ai,automatic-speech-recognition,nemo,,cc-by-4.0,nvidia/parakeet-tdt_ctc-0.6b-ja,ja,2026-11-25,2026-11-29,4,951,https://huggingface.co/dena-ai/parakeet-tdt_ctc-0.6b-ja-dialogue
-tokenaii/Replica-Harf-EG,tokenaii,text-to-speech,omnivoice,0.61,other,Qwen/Qwen3-0.6B-Base,ar en fr de es zh ja ko,2026-11-22,2026-11-29,2,269628,https://huggingface.co/tokenaii/Replica-Harf-EG
-shuheikatoinfo/Irodori-TTS-500M-v3-UtterTune-ja-SelfDistill,shuheikatoinfo,text-to-speech,,0.51,mit,Aratako/Irodori-TTS-500M-v3,ja,2026-11-22,2026-11-29,3,85,https://huggingface.co/shuheikatoinfo/Irodori-TTS-500M-v3-UtterTune-ja-SelfDistill
+empyrealworks/ACE-Step-1.5-XL-GGUF,empyrealworks,text-to-audio,gguf,,mit,ACE-Step/Ace-Step1.5,,2026-11-18,2026-11-30,1,1368,https://huggingface.co/empyrealworks/ACE-Step-1.5-XL-GGUF
+muyleanging/Sota-ASR-Khmer-26M-ONNX,muyleanging,automatic-speech-recognition,onnx,,other,,km en,2026-11-10,2026-11-30,5,0,https://huggingface.co/muyleanging/Sota-ASR-Khmer-26M-ONNX
+ggml-org/d1-Omni-2B-GGUF,ggml-org,audio-text-to-text,,,other,LiquidAI/d1-Omni-2B,,2026-11-08,2026-11-30,1,1961,https://huggingface.co/ggml-org/d1-Omni-2B-GGUF
+70sh1/gigaam-v4-e2e-rnnt-gguf,70sh1,automatic-speech-recognition,transcribe.cpp,,mit,ai-sage/GigaAM-v4,ru en,2026-11-28,2026-11-29,3,875,https://huggingface.co/70sh1/gigaam-v4-e2e-rnnt-gguf
+kandinskylab/KVAE-Audio-Stereo,kandinskylab,audio-to-audio,diffusers,0.17,mit,,,2026-11-25,2026-11-29,12,259,https://huggingface.co/kandinskylab/KVAE-Audio-Stereo
+dena-ai/parakeet-tdt_ctc-0.6b-ja-dialogue,dena-ai,automatic-speech-recognition,nemo,,cc-by-4.0,nvidia/parakeet-tdt_ctc-0.6b-ja,ja,2026-11-25,2026-11-29,4,1005,https://huggingface.co/dena-ai/parakeet-tdt_ctc-0.6b-ja-dialogue
+tokenaii/Replica-Harf-EG,tokenaii,text-to-speech,omnivoice,0.61,other,Qwen/Qwen3-0.6B-Base,ar en fr de es zh ja ko,2026-11-22,2026-11-29,2,297715,https://huggingface.co/tokenaii/Replica-Harf-EG
+shuheikatoinfo/Irodori-TTS-500M-v3-UtterTune-ja-SelfDistill,shuheikatoinfo,text-to-speech,,0.51,mit,Aratako/Irodori-TTS-500M-v3,ja,2026-11-22,2026-11-29,3,89,https://huggingface.co/shuheikatoinfo/Irodori-TTS-500M-v3-UtterTune-ja-SelfDistill
 ggml-org/chatterbox-GGUF,ggml-org,text-to-speech,,,mit,ResembleAI/chatterbox,,2026-11-05,2026-11-29,2,2226,https://huggingface.co/ggml-org/chatterbox-GGUF
-zafar205/nano-urdu-tts-worlds-smallest-urdu-tts-450k-parameters,zafar205,text-to-speech,custom,0.00,cc-by-nc-4.0,,ur,2026-11-26,2026-11-28,7,99,https://huggingface.co/zafar205/nano-urdu-tts-worlds-smallest-urdu-tts-450k-parameters
-dena-ai/nemotron-3.5-asr-streaming-0.6b-ja-dialogue,dena-ai,automatic-speech-recognition,nemo,,other,nvidia/nemotron-3.5-asr-streaming-0.6b,ja,2026-11-25,2026-11-28,7,652,https://huggingface.co/dena-ai/nemotron-3.5-asr-streaming-0.6b-ja-dialogue
-ai-sage/GigaEdge-Models,ai-sage,text-to-speech,,,mit,ai-sage/GigaAM-v4,ru,2026-11-25,2026-11-28,13,42,https://huggingface.co/ai-sage/GigaEdge-Models
-ai-sage/GigaEdge-Enhance,ai-sage,audio-to-audio,giga-edge-enhance,,mit,,,2026-11-25,2026-11-28,9,59,https://huggingface.co/ai-sage/GigaEdge-Enhance
-JYP2024/wespeaker-mhfa-W2VB-OVSB,JYP2024,audio-classification,pytorch,0.53,cc-by-nc-4.0,facebook/w2v-bert-2.0,,2026-11-25,2026-11-28,5,0,https://huggingface.co/JYP2024/wespeaker-mhfa-W2VB-OVSB
-turintech/Qwen3-ASR-1.7B-Artemis-GGUF,turintech,automatic-speech-recognition,transcribe.cpp,,apache-2.0,Qwen/Qwen3-ASR-1.7B,en,2026-11-23,2026-11-28,7,918,https://huggingface.co/turintech/Qwen3-ASR-1.7B-Artemis-GGUF
+zafar205/nano-urdu-tts-worlds-smallest-urdu-tts-450k-parameters,zafar205,text-to-speech,custom,0.00,cc-by-nc-4.0,,ur,2026-11-26,2026-11-28,6,117,https://huggingface.co/zafar205/nano-urdu-tts-worlds-smallest-urdu-tts-450k-parameters
+dena-ai/nemotron-3.5-asr-streaming-0.6b-ja-dialogue,dena-ai,automatic-speech-recognition,nemo,,other,nvidia/nemotron-3.5-asr-streaming-0.6b,ja,2026-11-25,2026-11-28,4,686,https://huggingface.co/dena-ai/nemotron-3.5-asr-streaming-0.6b-ja-dialogue
+ai-sage/GigaEdge-Models,ai-sage,text-to-speech,,,mit,ai-sage/GigaAM-v4,ru,2026-11-25,2026-11-28,14,45,https://huggingface.co/ai-sage/GigaEdge-Models
+ai-sage/GigaEdge-Enhance,ai-sage,audio-to-audio,giga-edge-enhance,,mit,,,2026-11-25,2026-11-28,9,62,https://huggingface.co/ai-sage/GigaEdge-Enhance
+JYP2024/wespeaker-mhfa-W2VB-OVSB,JYP2024,audio-classification,pytorch,0.53,cc-by-nc-4.0,facebook/w2v-bert-2.0,,2026-11-25,2026-11-28,4,0,https://huggingface.co/JYP2024/wespeaker-mhfa-W2VB-OVSB
+turintech/Qwen3-ASR-1.7B-Artemis-GGUF,turintech,automatic-speech-recognition,transcribe.cpp,,apache-2.0,Qwen/Qwen3-ASR-1.7B,en,2026-11-23,2026-11-28,6,958,https://huggingface.co/turintech/Qwen3-ASR-1.7B-Artemis-GGUF
 moonbox-dev/YuE2-3B-GGUF,moonbox-dev,text-to-audio,gguf,,cc-by-nc-4.0,m-a-p/YuE2-3B,,2026-11-22,2026-11-28,2,685,https://huggingface.co/moonbox-dev/YuE2-3B-GGUF
 RL10x/tiny-voca-hindi,RL10x,text-to-speech,gguf,,cc-by-4.0,,hi,2026-11-18,2026-11-28,3,337,https://huggingface.co/RL10x/tiny-voca-hindi
 fihriaLab/fihrIA-ASR-0.6B,fihriaLab,automatic-speech-recognition,transformers,0.72,apache-2.0,Qwen/Qwen3-ASR-0.6B,ar,2026-11-17,2026-11-28,4,126,https://huggingface.co/fihriaLab/fihrIA-ASR-0.6B
 MAdel121/LFM3-Audio-2B-Full-Duplex,MAdel121,audio-to-audio,peft,,other,LiquidAI/LFM3-Audio-2B,en,2026-11-16,2026-11-28,4,0,https://huggingface.co/MAdel121/LFM3-Audio-2B-Full-Duplex
-Oomni/mithi-v1-edge,Oomni,text-to-speech,,,apache-2.0,,hi en bn gu kn ml mr or pa ta te,2026-11-14,2026-11-28,5,172,https://huggingface.co/Oomni/mithi-v1-edge
-timekettle/Babelfish-SimulST,timekettle,audio-text-to-text,,,apache-2.0,Qwen/Qwen3-Omni-30B-A3B-Instruct,en zh,2026-11-03,2026-11-28,7,4044,https://huggingface.co/timekettle/Babelfish-SimulST
-goldhub/YuE2-RS-FTW-4.6B,goldhub,text-to-audio,,,cc-by-nc-sa-4.0,m-a-p/YuE2-3B,en ru uk zh ja fr it el pt he,2026-11-26,2026-11-27,12,0,https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B
-ai-sage/GigaAM-v4,ai-sage,automatic-speech-recognition,transformers,0.24,mit,,ru en,2026-11-26,2026-11-27,150,6168,https://huggingface.co/ai-sage/GigaAM-v4
-ai-sage/GigaAM-Multilingual-v2,ai-sage,automatic-speech-recognition,transformers,0.78,mit,,ru en kk ky uz be fr es ba ka hy ro tk az tg de it nl pl pt tt,2026-11-26,2026-11-27,60,9834,https://huggingface.co/ai-sage/GigaAM-Multilingual-v2
-dena-ai/Haas-ja-v1.0-dialogue,dena-ai,automatic-speech-recognition,nemo,,apache-2.0,third-intelligence/Haas-ja-v1.0,ja,2026-11-25,2026-11-27,7,1092,https://huggingface.co/dena-ai/Haas-ja-v1.0-dialogue
-TontaubeAI/TontaubeV1.1-Flash,TontaubeAI,text-to-speech,,,apache-2.0,Qwen/Qwen3-0.6B-Base,en,2026-11-25,2026-11-27,3,314,https://huggingface.co/TontaubeAI/TontaubeV1.1-Flash
-oddadmix/tiny-voca-arabic-v2.1,oddadmix,text-to-speech,onnxruntime,,apache-2.0,,ar,2026-11-24,2026-11-27,9,172,https://huggingface.co/oddadmix/tiny-voca-arabic-v2.1
-decagon-ai/Decibel-30B-A3B-v0,decagon-ai,audio-classification,,31.72,apache-2.0,Qwen/Qwen3-Omni-30B-A3B-Instruct,,2026-11-24,2026-11-27,6,218,https://huggingface.co/decagon-ai/Decibel-30B-A3B-v0
+Oomni/mithi-v1-edge,Oomni,text-to-speech,,,apache-2.0,,hi en bn gu kn ml mr or pa ta te,2026-11-14,2026-11-28,5,187,https://huggingface.co/Oomni/mithi-v1-edge
+timekettle/Babelfish-SimulST,timekettle,audio-text-to-text,,,apache-2.0,Qwen/Qwen3-Omni-30B-A3B-Instruct,en zh,2026-11-03,2026-11-28,7,4067,https://huggingface.co/timekettle/Babelfish-SimulST
+goldhub/YuE2-RS-FTW-4.6B,goldhub,text-to-audio,,,cc-by-nc-sa-4.0,m-a-p/YuE2-3B,en ru uk zh ja fr it el pt he,2026-11-26,2026-11-27,13,0,https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B
+ai-sage/GigaAM-v4,ai-sage,automatic-speech-recognition,transformers,0.24,mit,,ru en,2026-11-26,2026-11-27,124,7373,https://huggingface.co/ai-sage/GigaAM-v4
+ai-sage/GigaAM-Multilingual-v2,ai-sage,automatic-speech-recognition,transformers,0.78,mit,,ru en kk ky uz be fr es ba ka hy ro tk az tg de it nl pl pt tt,2026-11-26,2026-11-27,42,18481,https://huggingface.co/ai-sage/GigaAM-Multilingual-v2
+dena-ai/Haas-ja-v1.0-dialogue,dena-ai,automatic-speech-recognition,nemo,,apache-2.0,third-intelligence/Haas-ja-v1.0,ja,2026-11-25,2026-11-27,6,1131,https://huggingface.co/dena-ai/Haas-ja-v1.0-dialogue
+TontaubeAI/TontaubeV1.1-Flash,TontaubeAI,text-to-speech,,,apache-2.0,Qwen/Qwen3-0.6B-Base,en,2026-11-25,2026-11-27,3,346,https://huggingface.co/TontaubeAI/TontaubeV1.1-Flash
+oddadmix/tiny-voca-arabic-v2.1,oddadmix,text-to-speech,onnxruntime,,apache-2.0,,ar,2026-11-24,2026-11-27,12,215,https://huggingface.co/oddadmix/tiny-voca-arabic-v2.1
+decagon-ai/Decibel-30B-A3B-v0,decagon-ai,audio-classification,,31.72,apache-2.0,Qwen/Qwen3-Omni-30B-A3B-Instruct,,2026-11-24,2026-11-27,4,244,https://huggingface.co/decagon-ai/Decibel-30B-A3B-v0
 panlr/CosyVoice3-Teochew-TTS-SFT-DPO-GRPO-RFT,panlr,text-to-speech,cosyvoice,,cc-by-4.0,FunAudioLLM/Fun-CosyVoice3-0.5B-2512,zh,2026-11-22,2026-11-27,4,19,https://huggingface.co/panlr/CosyVoice3-Teochew-TTS-SFT-DPO-GRPO-RFT
 WhissleAI/arc-sound-dashcam,WhissleAI,audio-classification,,,other,,,2026-11-21,2026-11-27,3,0,https://huggingface.co/WhissleAI/arc-sound-dashcam
-egnch/tiny-voca-ru,egnch,text-to-speech,,0.00,apache-2.0,,ru,2026-11-19,2026-11-27,7,483,https://huggingface.co/egnch/tiny-voca-ru
-SpeedAudio261119/SpeedASR-v1-65M,SpeedAudio261119,automatic-speech-recognition,pytorch,,apache-2.0,,en,2026-11-19,2026-11-27,5,0,https://huggingface.co/SpeedAudio261119/SpeedASR-v1-65M
+egnch/tiny-voca-ru,egnch,text-to-speech,,0.00,apache-2.0,,ru,2026-11-19,2026-11-27,6,510,https://huggingface.co/egnch/tiny-voca-ru
+SpeedAudio261119/SpeedASR-v1-65M,SpeedAudio261119,automatic-speech-recognition,pytorch,,apache-2.0,,en,2026-11-19,2026-11-27,4,0,https://huggingface.co/SpeedAudio261119/SpeedASR-v1-65M
 LoyalAI/Underdog-Woof-Japanese,LoyalAI,text-to-speech,numpy,,other,,ja,2026-11-10,2026-11-27,16,0,https://huggingface.co/LoyalAI/Underdog-Woof-Japanese
-JinchuanTian/LongCap-35B-A3B,JinchuanTian,audio-text-to-text,longcap,35.31,apache-2.0,Qwen/Qwen3.5-35B-A3B-Base,en zh,2026-11-08,2026-11-27,6,220,https://huggingface.co/JinchuanTian/LongCap-35B-A3B
-LoyalAI/Underdog-Woof,LoyalAI,text-to-speech,numpy,,other,,en,2026-11-05,2026-11-27,276,4,https://huggingface.co/LoyalAI/Underdog-Woof
-islomov/gapi-uz-gapiring-v2,islomov,text-to-speech,onnx,,cc-by-4.0,kyutai/pocket-tts,uz,2026-11-25,2026-11-26,11,0,https://huggingface.co/islomov/gapi-uz-gapiring-v2
+JinchuanTian/LongCap-35B-A3B,JinchuanTian,audio-text-to-text,longcap,35.31,apache-2.0,Qwen/Qwen3.5-35B-A3B-Base,en zh,2026-11-08,2026-11-27,6,252,https://huggingface.co/JinchuanTian/LongCap-35B-A3B
+LoyalAI/Underdog-Woof,LoyalAI,text-to-speech,numpy,,other,,en,2026-11-05,2026-11-27,209,4,https://huggingface.co/LoyalAI/Underdog-Woof
+islomov/gapi-uz-gapiring-v2,islomov,text-to-speech,onnx,,cc-by-4.0,kyutai/pocket-tts,uz,2026-11-25,2026-11-26,9,0,https://huggingface.co/islomov/gapi-uz-gapiring-v2
 davanstrien/tiny-voca-jobs-repro,davanstrien,text-to-speech,,,apache-2.0,,en,2026-11-25,2026-11-26,4,0,https://huggingface.co/davanstrien/tiny-voca-jobs-repro
-aungzaythant/Howard-0.6B,aungzaythant,text-to-speech,mlx,0.91,apache-2.0,Qwen/Qwen3-TTS-12Hz-0.6B-Base,my en,2026-11-25,2026-11-26,4,1456,https://huggingface.co/aungzaythant/Howard-0.6B
-Trelis/egyptian-arabic-tts-research,Trelis,text-to-speech,voxcpm,2.29,cc-by-nc-4.0,openbmb/VoxCPM2,ar,2026-11-24,2026-11-26,18,259,https://huggingface.co/Trelis/egyptian-arabic-tts-research
+aungzaythant/Howard-0.6B,aungzaythant,text-to-speech,mlx,0.91,apache-2.0,Qwen/Qwen3-TTS-12Hz-0.6B-Base,my en,2026-11-25,2026-11-26,4,1504,https://huggingface.co/aungzaythant/Howard-0.6B
+Trelis/egyptian-arabic-tts-research,Trelis,text-to-speech,voxcpm,2.29,cc-by-nc-4.0,openbmb/VoxCPM2,ar,2026-11-24,2026-11-26,20,321,https://huggingface.co/Trelis/egyptian-arabic-tts-research
 mehdi-hf/persian-g2p-tiny,mehdi-hf,text-to-speech,transformers,0.01,mit,mehdi-hf/Homo-GE2PE-Persian-HF,fa,2026-11-22,2026-11-26,4,418,https://huggingface.co/mehdi-hf/persian-g2p-tiny
-ishiki-labs/ishiki-asr-1.0,ishiki-labs,automatic-speech-recognition,transformers,13.31,cc-by-4.0,,,2026-11-22,2026-11-26,21,423,https://huggingface.co/ishiki-labs/ishiki-asr-1.0
-takuma104/pmvc-tts,takuma104,text-to-speech,,,cc-by-4.0,,ja en,2026-11-16,2026-11-26,6,0,https://huggingface.co/takuma104/pmvc-tts
+ishiki-labs/ishiki-asr-1.0,ishiki-labs,automatic-speech-recognition,transformers,13.31,cc-by-4.0,,,2026-11-22,2026-11-26,19,490,https://huggingface.co/ishiki-labs/ishiki-asr-1.0
+takuma104/pmvc-tts,takuma104,text-to-speech,,,cc-by-4.0,,ja en,2026-11-16,2026-11-26,4,0,https://huggingface.co/takuma104/pmvc-tts
 Nimruz/Nava-ct2,Nimruz,automatic-speech-recognition,ctranslate2,,mit,Nimruz/Nava,fa,2026-11-11,2026-11-26,4,447,https://huggingface.co/Nimruz/Nava-ct2
-Banafo/Kroko-ASR-XL-EN-Offline,Banafo,automatic-speech-recognition,tensorrt,,other,,en,2026-11-10,2026-11-26,8,175,https://huggingface.co/Banafo/Kroko-ASR-XL-EN-Offline
+Banafo/Kroko-ASR-XL-EN-Offline,Banafo,automatic-speech-recognition,tensorrt,,other,,en,2026-11-10,2026-11-26,6,182,https://huggingface.co/Banafo/Kroko-ASR-XL-EN-Offline
 Kaisye/VietNote-Zipformer-78M-Streaming,Kaisye,automatic-speech-recognition,sherpa-onnx,,cc-by-nc-sa-4.0,,vi en,2026-11-23,2026-11-25,11,0,https://huggingface.co/Kaisye/VietNote-Zipformer-78M-Streaming
 NbAiLab/nordlyd-asr-qwen06B-nov26preview,NbAiLab,automatic-speech-recognition,transformers,0.78,apache-2.0,NbAiLab/Qwen3-ASR-0.6B-custom-tokenizer,nb nn en,2026-11-18,2026-11-25,9,296,https://huggingface.co/NbAiLab/nordlyd-asr-qwen06B-nov26preview
-audio-cpp/SoulX-Singer-GGUF,audio-cpp,text-to-audio,audio.cpp,,apache-2.0,Soul-AILab/SoulX-Singer,,2026-11-16,2026-11-25,11,58684,https://huggingface.co/audio-cpp/SoulX-Singer-GGUF
+audio-cpp/SoulX-Singer-GGUF,audio-cpp,text-to-audio,audio.cpp,,apache-2.0,Soul-AILab/SoulX-Singer,,2026-11-16,2026-11-25,9,64223,https://huggingface.co/audio-cpp/SoulX-Singer-GGUF
 VULSK/qwen3-tts-1.7b-lt,VULSK,text-to-speech,qwen-tts,1.93,apache-2.0,Qwen/Qwen3-TTS-12Hz-1.7B-Base,lt,2026-11-16,2026-11-25,4,84,https://huggingface.co/VULSK/qwen3-tts-1.7b-lt
 AustinXiao/VeriSpoof-Plus,AustinXiao,audio-text-to-text,,2.85,cc-by-nc-4.0,Qwen/Qwen3-ASR-1.7B,en zh,2026-11-03,2026-11-25,3,271,https://huggingface.co/AustinXiao/VeriSpoof-Plus
-mehdi-hf/tiny-ava,mehdi-hf,text-to-speech,,,cc-by-4.0,,fa,2026-11-23,2026-11-24,34,585,https://huggingface.co/mehdi-hf/tiny-ava
+mehdi-hf/tiny-ava,mehdi-hf,text-to-speech,,,cc-by-4.0,,fa,2026-11-23,2026-11-24,33,648,https://huggingface.co/mehdi-hf/tiny-ava
 isseninc/issen-vad,isseninc,voice-activity-detection,onnxruntime,,apache-2.0,inworld/sava,en es fr de pt it ar ja ko zh hi ru tr vi,2026-11-23,2026-11-24,6,0,https://huggingface.co/isseninc/issen-vad
-islomov/gapi-uz-gapiring-v1,islomov,text-to-speech,onnx,,cc-by-4.0,kyutai/pocket-tts,uz,2026-11-23,2026-11-24,18,0,https://huggingface.co/islomov/gapi-uz-gapiring-v1
-StudioYebisu-ship-it/Drama-3-Japanese-speech-cpp-gguf,StudioYebisu-ship-it,text-to-speech,speech.cpp,,other,Aratako/Drama-3-Japanese,ja,2026-11-23,2026-11-24,106,88282,https://huggingface.co/StudioYebisu-ship-it/Drama-3-Japanese-speech-cpp-gguf
-alkove-ai/alkove-timbre-1,alkove-ai,audio-classification,alkove,,apache-2.0,,,2026-11-21,2026-11-24,8,5245,https://huggingface.co/alkove-ai/alkove-timbre-1
+islomov/gapi-uz-gapiring-v1,islomov,text-to-speech,onnx,,cc-by-4.0,kyutai/pocket-tts,uz,2026-11-23,2026-11-24,17,0,https://huggingface.co/islomov/gapi-uz-gapiring-v1
+StudioYebisu-ship-it/Drama-3-Japanese-speech-cpp-gguf,StudioYebisu-ship-it,text-to-speech,speech.cpp,,other,Aratako/Drama-3-Japanese,ja,2026-11-23,2026-11-24,76,90594,https://huggingface.co/StudioYebisu-ship-it/Drama-3-Japanese-speech-cpp-gguf
+alkove-ai/alkove-timbre-1,alkove-ai,audio-classification,alkove,,apache-2.0,,,2026-11-21,2026-11-24,7,6463,https://huggingface.co/alkove-ai/alkove-timbre-1
 alkove-ai/alkove-focus-1,alkove-ai,audio-to-audio,alkove,,apache-2.0,,,2026-11-21,2026-11-24,3,3806,https://huggingface.co/alkove-ai/alkove-focus-1
-oruk/oruk-fourier-2b,oruk,automatic-speech-recognition,transformers,2.04,cc-by-nc-4.0,Musci-research/Musci-ASR-qwen-1019-hf,en,2026-11-20,2026-11-24,28,5680,https://huggingface.co/oruk/oruk-fourier-2b
+oruk/oruk-fourier-2b,oruk,automatic-speech-recognition,transformers,2.04,cc-by-nc-4.0,Musci-research/Musci-ASR-qwen-1019-hf,en,2026-11-20,2026-11-24,28,6848,https://huggingface.co/oruk/oruk-fourier-2b
 marcosmaceo/tiny-voca-es,marcosmaceo,text-to-speech,,,apache-2.0,,es,2026-11-17,2026-11-24,4,0,https://huggingface.co/marcosmaceo/tiny-voca-es
 marcosmaceo/orb-planner,marcosmaceo,text-to-audio,pytorch,,apache-2.0,,en,2026-11-17,2026-11-24,1,529,https://huggingface.co/marcosmaceo/orb-planner
-adventists-ai/Sophon-Realtime-4B-Flash,adventists-ai,audio-to-audio,vllm,,apache-2.0,,zh en,2026-11-16,2026-11-24,54,1272,https://huggingface.co/adventists-ai/Sophon-Realtime-4B-Flash
-Nimruz/Nava,Nimruz,automatic-speech-recognition,transformers,0.81,mit,openai/whisper-large-v3-turbo,fa,2026-11-11,2026-11-24,6,221,https://huggingface.co/Nimruz/Nava
+adventists-ai/Sophon-Realtime-4B-Flash,adventists-ai,audio-to-audio,vllm,,apache-2.0,,zh en,2026-11-16,2026-11-24,62,1475,https://huggingface.co/adventists-ai/Sophon-Realtime-4B-Flash
+Nimruz/Nava,Nimruz,automatic-speech-recognition,transformers,0.81,mit,openai/whisper-large-v3-turbo,fa,2026-11-11,2026-11-24,15,255,https://huggingface.co/Nimruz/Nava
 plotarmordev/drama-3-NVFP4-Pruned-5900,plotarmordev,text-to-speech,,10.14,other,fishaudio/drama-3,en,2026-11-08,2026-11-24,3,171,https://huggingface.co/plotarmordev/drama-3-NVFP4-Pruned-5900
-adventists-ai/Sophon-Realtime-32B-E2E,adventists-ai,audio-to-audio,,,apache-2.0,,zh en,2026-11-08,2026-11-24,8,488,https://huggingface.co/adventists-ai/Sophon-Realtime-32B-E2E
-adventists-ai/Sophon-Realtime-v1,adventists-ai,audio-to-audio,vllm,,apache-2.0,,zh en,2026-11-07,2026-11-24,267,130,https://huggingface.co/adventists-ai/Sophon-Realtime-v1
-adventists-ai/Sophon-Realtime-32B-Flash,adventists-ai,audio-to-audio,vllm,,apache-2.0,,zh en,2026-11-07,2026-11-24,16,1235,https://huggingface.co/adventists-ai/Sophon-Realtime-32B-Flash
+adventists-ai/Sophon-Realtime-32B-E2E,adventists-ai,audio-to-audio,,,apache-2.0,,zh en,2026-11-08,2026-11-24,8,500,https://huggingface.co/adventists-ai/Sophon-Realtime-32B-E2E
+adventists-ai/Sophon-Realtime-v1,adventists-ai,audio-to-audio,vllm,,apache-2.0,,zh en,2026-11-07,2026-11-24,141,139,https://huggingface.co/adventists-ai/Sophon-Realtime-v1
+adventists-ai/Sophon-Realtime-32B-Flash,adventists-ai,audio-to-audio,vllm,,apache-2.0,,zh en,2026-11-07,2026-11-24,15,1290,https://huggingface.co/adventists-ai/Sophon-Realtime-32B-Flash
 adventists-ai/Sophon-Realtime-32B-Tag,adventists-ai,audio-to-audio,,,apache-2.0,,zh en,2026-10-29,2026-11-24,16,1330,https://huggingface.co/adventists-ai/Sophon-Realtime-32B-Tag
-mehdi-hf/persian-g2p-0.6b,mehdi-hf,text-to-speech,transformers,0.60,apache-2.0,Qwen/Qwen3-0.6B-Base,fa,2026-11-22,2026-11-23,8,242,https://huggingface.co/mehdi-hf/persian-g2p-0.6b
+mehdi-hf/persian-g2p-0.6b,mehdi-hf,text-to-speech,transformers,0.60,apache-2.0,Qwen/Qwen3-0.6B-Base,fa,2026-11-22,2026-11-23,8,255,https://huggingface.co/mehdi-hf/persian-g2p-0.6b
 fihriaLab/fihrIA-ASR-1.7B,fihriaLab,automatic-speech-recognition,transformers,1.91,apache-2.0,Qwen/Qwen3-ASR-1.7B,ar,2026-11-20,2026-11-23,12,172,https://huggingface.co/fihriaLab/fihrIA-ASR-1.7B
-cstr/inworld-voice-isolator-GGUF,cstr,audio-to-audio,,,apache-2.0,inworld/voice-isolator,,2026-11-19,2026-11-23,5,842,https://huggingface.co/cstr/inworld-voice-isolator-GGUF
-ishiki-labs/ishiki-deepfake-0.5,ishiki-labs,audio-classification,,0.09,mit,facebook/wav2vec2-xls-r-300m,en zh de fr es,2026-11-18,2026-11-23,5,199,https://huggingface.co/ishiki-labs/ishiki-deepfake-0.5
+cstr/inworld-voice-isolator-GGUF,cstr,audio-to-audio,,,apache-2.0,inworld/voice-isolator,,2026-11-19,2026-11-23,4,995,https://huggingface.co/cstr/inworld-voice-isolator-GGUF
+ishiki-labs/ishiki-deepfake-0.5,ishiki-labs,audio-classification,,0.09,mit,facebook/wav2vec2-xls-r-300m,en zh de fr es,2026-11-18,2026-11-23,4,201,https://huggingface.co/ishiki-labs/ishiki-deepfake-0.5
 semfence/tiny-voca-ptbr,semfence,text-to-speech,pytorch,,cc-by-4.0,,pt,2026-11-17,2026-11-23,4,0,https://huggingface.co/semfence/tiny-voca-ptbr
 mikulskix/audioedit-models,mikulskix,audio-to-audio,onnxruntime,,mit,,,2026-11-17,2026-11-23,3,0,https://huggingface.co/mikulskix/audioedit-models
-nano16/Haru-4B-mlx-8bit,nano16,audio-to-audio,mlx,2.25,apache-2.0,higurashi-ai/Haru-4B,en es pt de fr zh ja ru ko,2026-11-15,2026-11-23,5,401,https://huggingface.co/nano16/Haru-4B-mlx-8bit
+nano16/Haru-4B-mlx-8bit,nano16,audio-to-audio,mlx,2.25,apache-2.0,higurashi-ai/Haru-4B,en es pt de fr zh ja ru ko,2026-11-15,2026-11-23,4,437,https://huggingface.co/nano16/Haru-4B-mlx-8bit
 Soulfate24/d1-Omni-2B-Paretrix-GGUF,Soulfate24,audio-text-to-text,transformers,,other,LiquidAI/d1-Omni-2B,en ar zh fr de it ja ko pt es vi th id hi ru pl,2026-11-15,2026-11-23,1,1650,https://huggingface.co/Soulfate24/d1-Omni-2B-Paretrix-GGUF
 litert-community/Audio8-TTS-Realistic-0.6b,litert-community,text-to-speech,litert,,apache-2.0,Edge0/Audio8-TTS-Realistic-Air,zh en ja ko de fr es it ru ar fi hi id ms nl no pl pt sv th tr vi,2026-11-02,2026-11-23,3,808,https://huggingface.co/litert-community/Audio8-TTS-Realistic-0.6b
 musetric/mel-band-roformer-duality-kara2-student,musetric,audio-to-audio,pytorch,0.14,apache-2.0,Aname-Tommy/Mel-Band-Roformer_Duality,,2026-10-29,2026-11-23,3,119,https://huggingface.co/musetric/mel-band-roformer-duality-kara2-student
 Scicom-intl/Clearline-NC-CPU,Scicom-intl,audio-to-audio,onnx,,,,,2026-10-25,2026-11-23,3,0,https://huggingface.co/Scicom-intl/Clearline-NC-CPU
-oddadmix/tiny-voca-arabic,oddadmix,text-to-speech,onnxruntime,,apache-2.0,,ar,2026-11-21,2026-11-22,33,602,https://huggingface.co/oddadmix/tiny-voca-arabic
+oddadmix/tiny-voca-arabic,oddadmix,text-to-speech,onnxruntime,,apache-2.0,,ar,2026-11-21,2026-11-22,32,675,https://huggingface.co/oddadmix/tiny-voca-arabic
 Moear/AzurLane-GPT-SoVITS-v2ProPlus,Moear,text-to-speech,,,,lj1995/GPT-SoVITS,ja zh,2026-11-20,2026-11-22,11,0,https://huggingface.co/Moear/AzurLane-GPT-SoVITS-v2ProPlus
-ggml-org/Kokoro-82M-GGUF,ggml-org,text-to-speech,,,apache-2.0,hexgrad/Kokoro-82M,,2026-11-18,2026-11-22,9,5294,https://huggingface.co/ggml-org/Kokoro-82M-GGUF
+ggml-org/Kokoro-82M-GGUF,ggml-org,text-to-speech,,,apache-2.0,hexgrad/Kokoro-82M,,2026-11-18,2026-11-22,8,5643,https://huggingface.co/ggml-org/Kokoro-82M-GGUF
 prakharkhatri/dvitts,prakharkhatri,text-to-speech,dvitts,0.51,apache-2.0,FunAudioLLM/Fun-CosyVoice3-0.5B-2512,en hi mr bn pa gu or,2026-11-17,2026-11-22,4,106,https://huggingface.co/prakharkhatri/dvitts
 infosave/Haru-4B-cmf,infosave,audio-to-audio,cortiq,,apache-2.0,higurashi-ai/Haru-4B,en es pt de fr zh ja ru ko,2026-11-14,2026-11-22,3,509,https://huggingface.co/infosave/Haru-4B-cmf
-Beagledata/Turn-Detection-S1,Beagledata,audio-classification,transformers,31.72,apache-2.0,Qwen/Qwen3-Omni-30B-A3B-Instruct,,2026-11-12,2026-11-22,6,111,https://huggingface.co/Beagledata/Turn-Detection-S1
+Beagledata/Turn-Detection-S1,Beagledata,audio-classification,transformers,31.72,apache-2.0,Qwen/Qwen3-Omni-30B-A3B-Instruct,,2026-11-12,2026-11-22,6,112,https://huggingface.co/Beagledata/Turn-Detection-S1
 twangodev/Ming-3.0-audio-flash-NVFP4,twangodev,audio-text-to-text,Model Optimizer,128.18,mit,inclusionAI/Ming-3.0-audio-flash,en zh,2026-10-25,2026-11-22,5,161,https://huggingface.co/twangodev/Ming-3.0-audio-flash-NVFP4
 ayousanz/tiny-voca-ja-tsukuyomi-chan,ayousanz,text-to-speech,pytorch,,other,n4ze3m/tiny-voca,ja,2026-11-19,2026-11-21,8,0,https://huggingface.co/ayousanz/tiny-voca-ja-tsukuyomi-chan
-Ekam/Libra-TTS,Ekam,text-to-speech,mlx,0.31,apache-2.0,Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice,en zh ja ko de fr es it pt ru ar hi pa bn ur id,2026-11-19,2026-11-21,94,1719,https://huggingface.co/Ekam/Libra-TTS
+Ekam/Libra-TTS,Ekam,text-to-speech,mlx,0.31,apache-2.0,Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice,en zh ja ko de fr es it pt ru ar hi pa bn ur id,2026-11-19,2026-11-21,125,2125,https://huggingface.co/Ekam/Libra-TTS
 dunli5107/SmollerTTS,dunli5107,text-to-speech,onnxruntime,,mit,,en,2026-11-18,2026-11-21,9,0,https://huggingface.co/dunli5107/SmollerTTS
 AtomicChat/Rumble-2-Flash-GGUF,AtomicChat,automatic-speech-recognition,gguf,,apache-2.0,Reson8/Rumble-2-Flash,af ar bn bs ca cs da de el en es eu fa fi fr hi hr hu id is it ja ko lt lv mk ms mt nb nl pl pt ro ru sq sr sv th tr uk vi zh,2026-11-18,2026-11-21,7,2081,https://huggingface.co/AtomicChat/Rumble-2-Flash-GGUF
 BricksDisplay/MOSS-TTS-Nano-100M-GGUF,BricksDisplay,text-to-speech,,,apache-2.0,OpenMOSS-Team/MOSS-TTS-Nano-100M,zh en ja ko de es fr it ru pt,2026-11-17,2026-11-21,4,925,https://huggingface.co/BricksDisplay/MOSS-TTS-Nano-100M-GGUF
@@ -113,7 +121,7 @@ litert-community/PiVo-1.4M,litert-community,text-to-speech,litert,,apache-2.0,em
 Metric-AI/OhanASR-v0.1,Metric-AI,automatic-speech-recognition,,,cc-by-nc-4.0,,hy,2026-11-08,2026-11-21,19,16,https://huggingface.co/Metric-AI/OhanASR-v0.1
 koelony/Qwen3-ASR-1.7B-Cantonese-HK-GGUF,koelony,automatic-speech-recognition,,,apache-2.0,koelony/Qwen3-ASR-1.7B-Cantonese-HK,zh en,2026-11-07,2026-11-21,5,1926,https://huggingface.co/koelony/Qwen3-ASR-1.7B-Cantonese-HK-GGUF
 Metric-AI/OhanTTS-v0.1,Metric-AI,text-to-speech,,0.81,cc-by-nc-4.0,,hy en ru,2026-10-27,2026-11-21,8,56,https://huggingface.co/Metric-AI/OhanTTS-v0.1
-wite-tech/clarvia-tts-tiny,wite-tech,text-to-speech,onnx,0.00,apache-2.0,n4ze3m/tiny-voca,tr,2026-11-18,2026-11-20,8,389,https://huggingface.co/wite-tech/clarvia-tts-tiny
+wite-tech/clarvia-tts-tiny,wite-tech,text-to-speech,onnx,0.00,apache-2.0,n4ze3m/tiny-voca,tr,2026-11-18,2026-11-20,8,452,https://huggingface.co/wite-tech/clarvia-tts-tiny
 uezo/maid-k2-3481-multilingual,uezo,text-to-speech,,,apache-2.0,litagin/Style-Bert-VITS2-1.0-base,ja en zh,2026-11-17,2026-11-20,10,0,https://huggingface.co/uezo/maid-k2-3481-multilingual
 prithivMLmods/MiniMax-Music3-GGUF,prithivMLmods,text-to-audio,diffusers,,other,MiniMaxAI/MiniMax-Music3,en,2026-11-17,2026-11-20,3,972,https://huggingface.co/prithivMLmods/MiniMax-Music3-GGUF
 ggml-org/YuE2-3B-GGUF,ggml-org,text-to-audio,,,cc-by-nc-4.0,m-a-p/YuE2-3B,,2026-11-17,2026-11-20,5,1234,https://huggingface.co/ggml-org/YuE2-3B-GGUF
@@ -123,13 +131,13 @@ KaleComputer/kale-tts-1-base,KaleComputer,text-to-speech,kokoro,,apache-2.0,hexg
 KaleComputer/kale-tts-1-nano,KaleComputer,text-to-speech,onnx,,apache-2.0,KaleComputer/kale-tts-1-base,en,2026-11-16,2026-11-20,20,578,https://huggingface.co/KaleComputer/kale-tts-1-nano
 amd/whisper-large-v3-turbo_rai_1.9.0_m_1.0.1_npu,amd,automatic-speech-recognition,,,mit,openai/whisper-large-v3-turbo,,2026-11-13,2026-11-20,4,0,https://huggingface.co/amd/whisper-large-v3-turbo_rai_1.9.0_m_1.0.1_npu
 turkish-sa-asr/kashgari-large-v1.0,turkish-sa-asr,automatic-speech-recognition,transformers,1.54,other,openai/whisper-large-v3,tr,2026-11-04,2026-11-20,4,19,https://huggingface.co/turkish-sa-asr/kashgari-large-v1.0
-turkish-sa-asr/bitig-large-v1.0,turkish-sa-asr,automatic-speech-recognition,transformers,1.54,apache-2.0,openai/whisper-large-v3,tr,2026-11-04,2026-11-20,7,202,https://huggingface.co/turkish-sa-asr/bitig-large-v1.0
+turkish-sa-asr/bitig-large-v1.0,turkish-sa-asr,automatic-speech-recognition,transformers,1.54,apache-2.0,openai/whisper-large-v3,tr,2026-11-04,2026-11-20,8,212,https://huggingface.co/turkish-sa-asr/bitig-large-v1.0
 ggml-org/tiny-voca-GGUF,ggml-org,text-to-speech,,,apache-2.0,n4ze3m/tiny-voca,,2026-11-18,2026-11-19,6,971,https://huggingface.co/ggml-org/tiny-voca-GGUF
 ggml-org/s2-pro-GGUF,ggml-org,text-to-speech,,,other,fishaudio/s2-pro,,2026-11-17,2026-11-19,2,764,https://huggingface.co/ggml-org/s2-pro-GGUF
-YeeNyunn/nara-sar,YeeNyunn,automatic-speech-recognition,,0.33,apache-2.0,facebook/omniASR-CTC-300M,my en,2026-11-17,2026-11-19,8,138,https://huggingface.co/YeeNyunn/nara-sar
+YeeNyunn/nara-sar,YeeNyunn,automatic-speech-recognition,,0.33,apache-2.0,facebook/omniASR-CTC-300M,my en,2026-11-17,2026-11-19,10,186,https://huggingface.co/YeeNyunn/nara-sar
 prithivMLmods/ZONOS3-Mini-GGUF,prithivMLmods,text-to-speech,transformers,,apache-2.0,Zyphra/ZONOS3-Mini,en fr es de it pt nl pl ru sv tr uk cs da fi el hu no ro sk bg zh ja ko ar he vi id th tl ms ka hi bn ta te mr gu kn ml pa or ur,2026-11-16,2026-11-19,2,772,https://huggingface.co/prithivMLmods/ZONOS3-Mini-GGUF
-inworld/voice-isolator,inworld,audio-to-audio,inworld-voice-isolation,,apache-2.0,,,2026-11-14,2026-11-19,1130,32135,https://huggingface.co/inworld/voice-isolator
-inworld/sava,inworld,voice-activity-detection,inworld-sava,,apache-2.0,,,2026-11-14,2026-11-19,126,2407,https://huggingface.co/inworld/sava
+inworld/voice-isolator,inworld,audio-to-audio,inworld-voice-isolation,,apache-2.0,,,2026-11-14,2026-11-19,862,36216,https://huggingface.co/inworld/voice-isolator
+inworld/sava,inworld,voice-activity-detection,inworld-sava,,apache-2.0,,,2026-11-14,2026-11-19,81,2459,https://huggingface.co/inworld/sava
 cloud0day3/kuroko,cloud0day3,voice-activity-detection,pytorch,0.01,apache-2.0,,en,2026-11-13,2026-11-19,5,211,https://huggingface.co/cloud0day3/kuroko
 ai-coustics/vad-voice-focus,ai-coustics,voice-activity-detection,aic-sdk,,other,,,2026-10-29,2026-11-19,16,15888,https://huggingface.co/ai-coustics/vad-voice-focus
 ai-coustics/vad-multi-speaker,ai-coustics,voice-activity-detection,aic-sdk,,other,,,2026-10-29,2026-11-19,16,3169,https://huggingface.co/ai-coustics/vad-multi-speaker
@@ -146,30 +154,30 @@ udgamlabs/Shruti-ONNX,udgamlabs,automatic-speech-recognition,onnx,,apache-2.0,Ca
 ai-coustics/quail-voice-focus,ai-coustics,audio-to-audio,aic-sdk,,other,,,2026-10-29,2026-11-18,27,4978746,https://huggingface.co/ai-coustics/quail-voice-focus
 summerAIO/Irodori-TTS-v4.1-Small-SUN,summerAIO,text-to-speech,,0.77,mit,Aratako/Irodori-TTS-v4.1-Small,ja,2026-11-16,2026-11-17,6,0,https://huggingface.co/summerAIO/Irodori-TTS-v4.1-Small-SUN
 prithivMLmods/VibeVoice-ASR-HF-GGUF,prithivMLmods,audio-text-to-text,transformers,,mit,microsoft/VibeVoice-ASR-HF,en zh es pt de ja ko fr ru id sv it he nl pl no tr th ar hu ca cs da fa af hi fi et aa el ro vi bg is sl sk lt sw uk kl lv hr ne sr tl yi ms ur mn hy jv,2026-11-16,2026-11-17,6,1273,https://huggingface.co/prithivMLmods/VibeVoice-ASR-HF-GGUF
-mehdi-hf/cilla-mini,mehdi-hf,text-to-speech,pocket-tts,0.03,cc-by-nc-4.0,,fa,2026-11-16,2026-11-17,89,0,https://huggingface.co/mehdi-hf/cilla-mini
-ggml-org/drama-3-GGUF,ggml-org,text-to-speech,,,other,fishaudio/drama-3,,2026-11-16,2026-11-17,9,47338,https://huggingface.co/ggml-org/drama-3-GGUF
-ggml-org/ZONOS3-Mini-GGUF,ggml-org,text-to-speech,,,apache-2.0,Zyphra/ZONOS3-Mini,,2026-11-16,2026-11-17,10,7506,https://huggingface.co/ggml-org/ZONOS3-Mini-GGUF
+mehdi-hf/cilla-mini,mehdi-hf,text-to-speech,pocket-tts,0.03,cc-by-nc-4.0,,fa,2026-11-16,2026-11-17,67,0,https://huggingface.co/mehdi-hf/cilla-mini
+ggml-org/drama-3-GGUF,ggml-org,text-to-speech,,,other,fishaudio/drama-3,,2026-11-16,2026-11-17,8,50724,https://huggingface.co/ggml-org/drama-3-GGUF
+ggml-org/ZONOS3-Mini-GGUF,ggml-org,text-to-speech,,,apache-2.0,Zyphra/ZONOS3-Mini,,2026-11-16,2026-11-17,10,7792,https://huggingface.co/ggml-org/ZONOS3-Mini-GGUF
 cfahlgren1/fiato,cfahlgren1,text-to-speech,,,apache-2.0,,en,2026-11-16,2026-11-17,7,473,https://huggingface.co/cfahlgren1/fiato
 77ethers/alpa,77ethers,text-to-speech,,,apache-2.0,n4ze3m/tiny-voca,sa,2026-11-16,2026-11-17,10,0,https://huggingface.co/77ethers/alpa
 groxaxo/ZONOS3-Mini-GPTQ-Pro-INT4,groxaxo,text-to-speech,zonos3,,apache-2.0,Zyphra/ZONOS3-Mini,en es,2026-11-15,2026-11-17,3,0,https://huggingface.co/groxaxo/ZONOS3-Mini-GPTQ-Pro-INT4
-mehdi-hf/cilla-lite,mehdi-hf,text-to-speech,pocket-tts,0.11,cc-by-nc-4.0,,fa,2026-11-14,2026-11-17,80,0,https://huggingface.co/mehdi-hf/cilla-lite
+mehdi-hf/cilla-lite,mehdi-hf,text-to-speech,pocket-tts,0.11,cc-by-nc-4.0,,fa,2026-11-14,2026-11-17,60,0,https://huggingface.co/mehdi-hf/cilla-lite
 FluidVoice-Labs/fluid-speech-pro-onnx,FluidVoice-Labs,automatic-speech-recognition,onnx,,cc-by-4.0,FluidVoice-Labs/fluid-speech-pro,bg hr cs da nl en et fi fr de el hu it lv lt mt pl pt ro sk sl es sv ru uk,2026-11-13,2026-11-17,7,1126,https://huggingface.co/FluidVoice-Labs/fluid-speech-pro-onnx
 FluidVoice-Labs/fluid-speech-pro-mlx,FluidVoice-Labs,automatic-speech-recognition,mlx,0.63,cc-by-4.0,FluidVoice-Labs/fluid-speech-pro,bg hr cs da nl en et fi fr de el hu it lv lt mt pl pt ro sk sl es sv ru uk,2026-11-13,2026-11-17,3,469,https://huggingface.co/FluidVoice-Labs/fluid-speech-pro-mlx
 muyleanging/Sota-ASR-Khmer,muyleanging,automatic-speech-recognition,pytorch,0.03,other,,km en,2026-11-11,2026-11-17,4,128,https://huggingface.co/muyleanging/Sota-ASR-Khmer
 flockspeech/goldfinch,flockspeech,text-to-speech,onnx,,apache-2.0,,en,2026-11-10,2026-11-17,3,62,https://huggingface.co/flockspeech/goldfinch
 Zyphra/ZONOS3-Mini-transformers,Zyphra,text-to-speech,transformers,0.90,apache-2.0,Zyphra/ZONOS3-Mini,en fr es de it pt nl pl ru sv tr uk cs da fi el hu no ro sk bg zh ja ko ar he vi id th tl ms ka hi bn ta te mr gu kn ml pa or ur,2026-11-16,2026-11-16,7,506,https://huggingface.co/Zyphra/ZONOS3-Mini-transformers
 sarulab-speech/DialogueSidon2,sarulab-speech,audio-to-audio,,0.55,cc-by-nc-4.0,facebook/w2v-bert-2.0,,2026-11-14,2026-11-16,9,141,https://huggingface.co/sarulab-speech/DialogueSidon2
-prithivMLmods/drama-3-TTS-GGUF,prithivMLmods,text-to-speech,transformers,,other,fishaudio/drama-3,zh en ja ko es pt ar ru fr de sv it tr no nl cy eu ca da gl ta hu fi pl et hi la ur th vi jw bn yo sl cs sw nn he ms uk id kk bg lv my tl sk ne fa af el bo hr ro sn mi yi am be km is az sd br sq ps mn ht ml sr sa te ka bs pa lt kn si hy mr as gu fo,2026-11-13,2026-11-16,4,2682,https://huggingface.co/prithivMLmods/drama-3-TTS-GGUF
+prithivMLmods/drama-3-TTS-GGUF,prithivMLmods,text-to-speech,transformers,,other,fishaudio/drama-3,zh en ja ko es pt ar ru fr de sv it tr no nl cy eu ca da gl ta hu fi pl et hi la ur th vi jw bn yo sl cs sw nn he ms uk id kk bg lv my tl sk ne fa af el bo hr ro sn mi yi am be km is az sd br sq ps mn ht ml sr sa te ka bs pa lt kn si hy mr as gu fo,2026-11-13,2026-11-16,4,2781,https://huggingface.co/prithivMLmods/drama-3-TTS-GGUF
 KittenML/kitten-tts-2-nano,KittenML,text-to-speech,onnx,,apache-2.0,,en de es it pt ru hi fr,2026-11-13,2026-11-16,13,9441,https://huggingface.co/KittenML/kitten-tts-2-nano
 drmhse/nano-edge-tts,drmhse,text-to-speech,pytorch,,apache-2.0,hexgrad/Kokoro-82M,en,2026-11-11,2026-11-16,19,485,https://huggingface.co/drmhse/nano-edge-tts
 TontaubeAI/TontaubeV1.1,TontaubeAI,text-to-speech,,,other,Qwen/Qwen3-0.6B,en de es fr it nl pt,2026-11-10,2026-11-16,9,54,https://huggingface.co/TontaubeAI/TontaubeV1.1
 mlx-community/ZONOS3-Mini,mlx-community,text-to-speech,mlx-audio,0.25,apache-2.0,Zyphra/ZONOS3-Mini,,2026-11-09,2026-11-16,7,1392,https://huggingface.co/mlx-community/ZONOS3-Mini
-FixedSeed/Robin,FixedSeed,text-to-speech,,,other,,en ja,2026-11-09,2026-11-16,30,493,https://huggingface.co/FixedSeed/Robin
+FixedSeed/Robin,FixedSeed,text-to-speech,,,other,,en ja,2026-11-09,2026-11-16,30,537,https://huggingface.co/FixedSeed/Robin
 muyleanging/VoxPocket-TTS-Khmer,muyleanging,text-to-speech,voxcpm,0.80,apache-2.0,openbmb/VoxCPM1.5,km en,2026-11-08,2026-11-16,10,522,https://huggingface.co/muyleanging/VoxPocket-TTS-Khmer
 GeWu-Lab/SteerSound,GeWu-Lab,audio-to-audio,pytorch,,,,en,2026-10-24,2026-11-16,3,135,https://huggingface.co/GeWu-Lab/SteerSound
 litert-community/pocket-tts,litert-community,text-to-speech,litert,,cc-by-4.0,kyutai/tts-voices,en fr de es it pt nl,2026-10-22,2026-11-16,3,0,https://huggingface.co/litert-community/pocket-tts
-sakasegawa/Haru-4B-GGUF,sakasegawa,audio-to-audio,,,apache-2.0,higurashi-ai/Haru-4B,de en es fr ja ko pt ru zh,2026-11-14,2026-11-15,131,59856,https://huggingface.co/sakasegawa/Haru-4B-GGUF
-n4ze3m/tiny-voca,n4ze3m,text-to-speech,,,apache-2.0,,en,2026-11-14,2026-11-15,464,23318,https://huggingface.co/n4ze3m/tiny-voca
+sakasegawa/Haru-4B-GGUF,sakasegawa,audio-to-audio,,,apache-2.0,higurashi-ai/Haru-4B,de en es fr ja ko pt ru zh,2026-11-14,2026-11-15,82,62947,https://huggingface.co/sakasegawa/Haru-4B-GGUF
+n4ze3m/tiny-voca,n4ze3m,text-to-speech,,,apache-2.0,,en,2026-11-14,2026-11-15,311,24725,https://huggingface.co/n4ze3m/tiny-voca
 hynt/MOSS-Transcribe-Diarize-Vietnamese-6000h,hynt,automatic-speech-recognition,transformers,0.91,cc-by-nc-sa-4.0,,vi,2026-11-13,2026-11-15,15,249,https://huggingface.co/hynt/MOSS-Transcribe-Diarize-Vietnamese-6000h
 zhaoyx39/S3-S2ST,zhaoyx39,audio-to-audio,,,,,,2026-11-11,2026-11-15,3,36,https://huggingface.co/zhaoyx39/S3-S2ST
 TontaubeAI/TontaubeV1.1-int4,TontaubeAI,text-to-speech,,,other,TontaubeAI/TontaubeV1.1,en de es fr it nl pt,2026-11-10,2026-11-15,27,49,https://huggingface.co/TontaubeAI/TontaubeV1.1-int4
@@ -177,23 +185,23 @@ joe2643/Qwen3-ASR-1.7B-Cantonese-HK-GGUF,joe2643,automatic-speech-recognition,,,
 pymss-project/BS-Roformer-HyperACE-Chinese-FolkOpera,pymss-project,audio-to-audio,,,mit,,zh en,2026-11-04,2026-11-15,5,0,https://huggingface.co/pymss-project/BS-Roformer-HyperACE-Chinese-FolkOpera
 neurlang/zipformer2-66m-streaming-sk,neurlang,automatic-speech-recognition,k2,,cc-by-4.0,Zengwei/icefall-asr-librispeech-streaming-zipformer-2023-05-17,sk,2026-11-13,2026-11-14,4,0,https://huggingface.co/neurlang/zipformer2-66m-streaming-sk
 loanhviet/Kokoro-Vietnamese-Lite,loanhviet,text-to-speech,onnx,,apache-2.0,contextboxai/Kokoro-Vietnamese,vi,2026-11-13,2026-11-14,6,147,https://huggingface.co/loanhviet/Kokoro-Vietnamese-Lite
-KittenML/kitten-tts-2-pico,KittenML,text-to-speech,onnx,,apache-2.0,,en de es it pt ru hi fr,2026-11-13,2026-11-14,20,6138,https://huggingface.co/KittenML/kitten-tts-2-pico
-KittenML/kitten-tts-2-mini,KittenML,text-to-speech,onnx,,apache-2.0,,en de es it pt ru hi da fi fr ja ko nl sv sw tr,2026-11-13,2026-11-14,82,19339,https://huggingface.co/KittenML/kitten-tts-2-mini
+KittenML/kitten-tts-2-pico,KittenML,text-to-speech,onnx,,apache-2.0,,en de es it pt ru hi fr,2026-11-13,2026-11-14,20,6691,https://huggingface.co/KittenML/kitten-tts-2-pico
+KittenML/kitten-tts-2-mini,KittenML,text-to-speech,onnx,,apache-2.0,,en de es it pt ru hi da fi fr ja ko nl sv sw tr,2026-11-13,2026-11-14,63,20662,https://huggingface.co/KittenML/kitten-tts-2-mini
 FluidVoice-Labs/fluid-speech-pro-gguf,FluidVoice-Labs,automatic-speech-recognition,,,cc-by-4.0,FluidVoice-Labs/fluid-speech-pro,bg hr cs da nl en et fi fr de el hu it lv lt mt pl pt ro sk sl es sv ru uk,2026-11-13,2026-11-14,11,1180,https://huggingface.co/FluidVoice-Labs/fluid-speech-pro-gguf
-manifestro/kezek-v1,manifestro,audio-to-audio,kezek,,apache-2.0,,en,2026-11-11,2026-11-14,12,130,https://huggingface.co/manifestro/kezek-v1
+manifestro/kezek-v1,manifestro,audio-to-audio,kezek,,apache-2.0,,en,2026-11-11,2026-11-14,11,135,https://huggingface.co/manifestro/kezek-v1
 Zyphra/ZONOS3-Mini-hf,Zyphra,text-to-speech,transformers,1.04,apache-2.0,Zyphra/ZONOS3-Mini,en fr es de it pt nl pl ru sv tr uk cs da fi el hu no ro sk bg zh ja ko ar he vi id th tl ms ka hi bn ta te mr gu kn ml pa or ur,2026-11-11,2026-11-14,12,1856,https://huggingface.co/Zyphra/ZONOS3-Mini-hf
 iapp/OpenThai2.0-ASR-Streaming,iapp,automatic-speech-recognition,nemo,,other,nvidia/nemotron-3.5-asr-streaming-0.6b,th en,2026-11-10,2026-11-14,29,2011,https://huggingface.co/iapp/OpenThai2.0-ASR-Streaming
-charcot-ai/marimba,charcot-ai,audio-classification,marimba,,apache-2.0,Qwen/Qwen3-ASR-0.6B,en pt,2026-11-10,2026-11-14,16,1271,https://huggingface.co/charcot-ai/marimba
+charcot-ai/marimba,charcot-ai,audio-classification,marimba,,apache-2.0,Qwen/Qwen3-ASR-0.6B,en pt,2026-11-10,2026-11-14,15,1491,https://huggingface.co/charcot-ai/marimba
 Quran-Lab/tajweedformer-v4,Quran-Lab,automatic-speech-recognition,,,other,,ar,2026-11-09,2026-11-14,9,0,https://huggingface.co/Quran-Lab/tajweedformer-v4
 ersanbil/Breeze-TTS-2-Turkish-Base,ersanbil,text-to-speech,transformers,3.47,other,,tr en zh,2026-11-01,2026-11-14,3,147,https://huggingface.co/ersanbil/Breeze-TTS-2-Turkish-Base
 FluidVoice-Labs/fluid-speech-pro,FluidVoice-Labs,automatic-speech-recognition,transformers,0.63,cc-by-4.0,moondream/parakeet-ultra,en bg hr cs da nl et fi fr de el hu it lv lt mt pl pt ro sk sl es sv ru uk,2026-10-30,2026-11-14,193,10368,https://huggingface.co/FluidVoice-Labs/fluid-speech-pro
 Prahaladha/hima-tts-nano-hi,Prahaladha,text-to-speech,,0.06,other,,hi en,2026-10-28,2026-11-14,12,393,https://huggingface.co/Prahaladha/hima-tts-nano-hi
 Musci-research/Musci-ASR-qwen-1019-hf,Musci-research,automatic-speech-recognition,transformers,2.04,apache-2.0,Musci-research/Musci-ASR-qwen-1019,,2026-10-27,2026-11-14,11,857,https://huggingface.co/Musci-research/Musci-ASR-qwen-1019-hf
 sulabhkatiyar/indic-tiny-tts-hindi,sulabhkatiyar,text-to-speech,,0.01,cc-by-4.0,,hi,2026-10-18,2026-11-14,2,609,https://huggingface.co/sulabhkatiyar/indic-tiny-tts-hindi
-higurashi-ai/Haru-4B,higurashi-ai,audio-to-audio,,5.27,apache-2.0,,en es pt de fr zh ja ru ko,2026-11-12,2026-11-13,1301,13368,https://huggingface.co/higurashi-ai/Haru-4B
+higurashi-ai/Haru-4B,higurashi-ai,audio-to-audio,,5.27,apache-2.0,,en es pt de fr zh ja ru ko,2026-11-12,2026-11-13,1136,13978,https://huggingface.co/higurashi-ai/Haru-4B
 datolabs/upelis-0.6b-lt-v1,datolabs,automatic-speech-recognition,nemo,,other,nvidia/nemotron-labs-unified-asr-0.6b,lt,2026-11-11,2026-11-13,4,111,https://huggingface.co/datolabs/upelis-0.6b-lt-v1
-YeeNyunn/nara-mini-v1,YeeNyunn,text-to-speech,,,apache-2.0,,my en,2026-11-11,2026-11-13,16,601,https://huggingface.co/YeeNyunn/nara-mini-v1
-salesforce-sovereign-intelligence/SOV-Transcribe-1,salesforce-sovereign-intelligence,automatic-speech-recognition,transformers,26.63,apache-2.0,google/gemma-4-26B-A4B-it,en fr de es it pt nl,2026-11-10,2026-11-13,94,1400,https://huggingface.co/salesforce-sovereign-intelligence/SOV-Transcribe-1
+YeeNyunn/nara-mini-v1,YeeNyunn,text-to-speech,,,apache-2.0,,my en,2026-11-11,2026-11-13,18,877,https://huggingface.co/YeeNyunn/nara-mini-v1
+salesforce-sovereign-intelligence/SOV-Transcribe-1,salesforce-sovereign-intelligence,automatic-speech-recognition,transformers,26.63,apache-2.0,google/gemma-4-26B-A4B-it,en fr de es it pt nl,2026-11-10,2026-11-13,75,1445,https://huggingface.co/salesforce-sovereign-intelligence/SOV-Transcribe-1
 lee1jun/LES-eg2-665M-asr-en,lee1jun,automatic-speech-recognition,transformers,0.09,apache-2.0,google/embeddinggemma-2,en,2026-11-10,2026-11-13,23,374,https://huggingface.co/lee1jun/LES-eg2-665M-asr-en
 VoxDance-Lab/VoxMel-0.6B,VoxDance-Lab,text-to-speech,,,apache-2.0,,en zh,2026-11-10,2026-11-13,31,566,https://huggingface.co/VoxDance-Lab/VoxMel-0.6B
 VoxDance-Lab/VoxMel-0.3B,VoxDance-Lab,text-to-speech,,,apache-2.0,,en zh,2026-11-10,2026-11-13,27,450,https://huggingface.co/VoxDance-Lab/VoxMel-0.3B
@@ -204,20 +212,20 @@ Esmerubphire/FeiyuVoice-RVC,Esmerubphire,audio-to-audio,,,other,,zh en,2026-10-2
 machinekind/Matcha-TTS-PL-v2,machinekind,text-to-speech,matcha-tts,,cc-by-sa-4.0,machinekind/Matcha-TTS-PL-Pretrain,pl,2026-10-23,2026-11-13,3,0,https://huggingface.co/machinekind/Matcha-TTS-PL-v2
 Scicom-intl/voice-isolator,Scicom-intl,audio-to-audio,,0.56,other,,en,2026-10-22,2026-11-13,4,418,https://huggingface.co/Scicom-intl/voice-isolator
 openmartdev/AwakenFullDuplex-Qwen3Omni,openmartdev,audio-to-audio,,,other,Qwen/Qwen3-Omni-30B-A3B-Instruct,en,2026-11-11,2026-11-12,8,0,https://huggingface.co/openmartdev/AwakenFullDuplex-Qwen3Omni
-mehdi-hf/chatterbox-farsi,mehdi-hf,text-to-speech,chatterbox,,other,ResembleAI/chatterbox,fa,2026-11-11,2026-11-12,77,0,https://huggingface.co/mehdi-hf/chatterbox-farsi
+mehdi-hf/chatterbox-farsi,mehdi-hf,text-to-speech,chatterbox,,other,ResembleAI/chatterbox,fa,2026-11-11,2026-11-12,79,0,https://huggingface.co/mehdi-hf/chatterbox-farsi
 owensong/Inflect-Mini-v3,owensong,text-to-speech,,,apache-2.0,,en,2026-11-10,2026-11-12,49,1168,https://huggingface.co/owensong/Inflect-Mini-v3
 owensong/Inflect-Micro-v3,owensong,text-to-speech,,,apache-2.0,,en,2026-11-10,2026-11-12,12,296,https://huggingface.co/owensong/Inflect-Micro-v3
 owensong/Inflect-Atom-v3,owensong,text-to-speech,,,apache-2.0,,en,2026-11-10,2026-11-12,13,0,https://huggingface.co/owensong/Inflect-Atom-v3
-naklecha/caramel-1,naklecha,audio-to-audio,pytorch,0.41,apache-2.0,,,2026-11-10,2026-11-12,29,601,https://huggingface.co/naklecha/caramel-1
+naklecha/caramel-1,naklecha,audio-to-audio,pytorch,0.41,apache-2.0,,,2026-11-10,2026-11-12,27,608,https://huggingface.co/naklecha/caramel-1
 Oomni/mithi-v2-flash,Oomni,text-to-speech,,,apache-2.0,,hi en bn gu kn ml mr or pa ta te,2026-11-10,2026-11-12,10,729,https://huggingface.co/Oomni/mithi-v2-flash
 AtomicChat/ZONOS3-Mini-GGUF,AtomicChat,text-to-speech,gguf,,apache-2.0,Zyphra/ZONOS3-Mini,en de zh fr es it pt ko hi te,2026-11-10,2026-11-12,22,3914,https://huggingface.co/AtomicChat/ZONOS3-Mini-GGUF
-sahilmahendrakar/Earlybird-29M,sahilmahendrakar,automatic-speech-recognition,transformers,,mit,moonshine-ai/moonshine-streaming-tiny,en,2026-11-07,2026-11-12,37,647,https://huggingface.co/sahilmahendrakar/Earlybird-29M
+sahilmahendrakar/Earlybird-29M,sahilmahendrakar,automatic-speech-recognition,transformers,,mit,moonshine-ai/moonshine-streaming-tiny,en,2026-11-07,2026-11-12,37,663,https://huggingface.co/sahilmahendrakar/Earlybird-29M
 milliwattlabs/leokani-tts-4.5M,milliwattlabs,text-to-speech,pytorch,0.00,other,,en,2026-11-06,2026-11-12,6,209,https://huggingface.co/milliwattlabs/leokani-tts-4.5M
 openmartdev/AwakenFullDuplex-FunAudioChat,openmartdev,audio-to-audio,,9.42,apache-2.0,FunAudioLLM/Fun-Audio-Chat-8B,en,2026-11-04,2026-11-12,8,430,https://huggingface.co/openmartdev/AwakenFullDuplex-FunAudioChat
 oruk/orukqwen-asr-1.7b,oruk,automatic-speech-recognition,transformers,2.04,apache-2.0,Qwen/Qwen3-ASR-1.7B,en,2026-11-02,2026-11-12,17,714,https://huggingface.co/oruk/orukqwen-asr-1.7b
 ASLP-lab/M5-TTS,ASLP-lab,text-to-speech,,0.15,apache-2.0,,zh en de fr ja ko,2026-11-02,2026-11-12,3,109,https://huggingface.co/ASLP-lab/M5-TTS
 NbAiLab/nb-asr-qwen17b-bokfink021-beta,NbAiLab,automatic-speech-recognition,qwen-asr,2.04,apache-2.0,NbAiLab/Qwen3-ASR-1.7B-custom-tokenizer,nb nn en,2026-10-25,2026-11-12,4,192,https://huggingface.co/NbAiLab/nb-asr-qwen17b-bokfink021-beta
-oayk/zipformer-asr-turkish-v1,oayk,automatic-speech-recognition,icefall,,apache-2.0,,tr,2026-11-10,2026-11-11,8,0,https://huggingface.co/oayk/zipformer-asr-turkish-v1
+oayk/zipformer-asr-turkish-v1,oayk,automatic-speech-recognition,icefall,,apache-2.0,,tr,2026-11-10,2026-11-11,9,0,https://huggingface.co/oayk/zipformer-asr-turkish-v1
 SyzygyResearch/Mach-Boom,SyzygyResearch,text-to-speech,,,apache-2.0,gradium/phonon-31m-en,en,2026-11-10,2026-11-11,25,0,https://huggingface.co/SyzygyResearch/Mach-Boom
 ConwayResearch/Underdog-Woof-Japanese,ConwayResearch,text-to-speech,numpy,,other,,ja,2026-11-10,2026-11-11,16,0,https://huggingface.co/ConwayResearch/Underdog-Woof-Japanese
 AbdelrhmanX2/drone-transcripter-4,AbdelrhmanX2,automatic-speech-recognition,transformers,,apache-2.0,openai/whisper-large-v3-turbo,ar,2026-11-06,2026-11-11,5,0,https://huggingface.co/AbdelrhmanX2/drone-transcripter-4
@@ -226,10 +234,10 @@ prithivMLmods/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B-GGUF,prithivMLmods,automati
 Will3024/ctrl-lfm-guitar-synth,Will3024,audio-to-audio,,,cc-by-4.0,stabilityai/stable-audio-open-1.0,,2026-10-27,2026-11-11,3,0,https://huggingface.co/Will3024/ctrl-lfm-guitar-synth
 Andreevai/f5-tts-russian-emotional,Andreevai,text-to-speech,f5-tts,0.34,mit,,ru,2026-10-27,2026-11-11,6,1389,https://huggingface.co/Andreevai/f5-tts-russian-emotional
 apiplant/drama-q4,apiplant,text-to-speech,,,other,fishaudio/drama-3,,2026-10-14,2026-11-11,3,0,https://huggingface.co/apiplant/drama-q4
-Zyphra/ZONOS3-Mini,Zyphra,text-to-speech,zonos2,,apache-2.0,,,2026-11-09,2026-11-10,689,264223,https://huggingface.co/Zyphra/ZONOS3-Mini
+Zyphra/ZONOS3-Mini,Zyphra,text-to-speech,zonos2,,apache-2.0,,,2026-11-09,2026-11-10,475,275842,https://huggingface.co/Zyphra/ZONOS3-Mini
 hablaip/whisper-large-v3-chileno-lora,hablaip,automatic-speech-recognition,peft,,apache-2.0,openai/whisper-large-v3,es,2026-11-08,2026-11-10,7,117,https://huggingface.co/hablaip/whisper-large-v3-chileno-lora
 gradium/phonon-31m-en-compute-flow,gradium,text-to-speech,litert,,apache-2.0,gradium/phonon-31m-en,en,2026-11-07,2026-11-10,3,77,https://huggingface.co/gradium/phonon-31m-en-compute-flow
-sahilmahendrakar/Paradee-8M-v1.3,sahilmahendrakar,text-to-speech,onnx,,apache-2.0,hexgrad/Kokoro-82M,en hi fr es,2026-11-06,2026-11-10,18,8255,https://huggingface.co/sahilmahendrakar/Paradee-8M-v1.3
+sahilmahendrakar/Paradee-8M-v1.3,sahilmahendrakar,text-to-speech,onnx,,apache-2.0,hexgrad/Kokoro-82M,en hi fr es,2026-11-06,2026-11-10,16,8675,https://huggingface.co/sahilmahendrakar/Paradee-8M-v1.3
 AfriSpeech/africa-tts,AfriSpeech,text-to-speech,pocket-tts,0.11,cc-by-nc-4.0,kyutai/pocket-tts,am en ee ak ha hz ig ki rw ln lu lg mg ng ny rn sg sn ss sw ti ts tw ve wo xh yo zu,2026-11-06,2026-11-10,5,48,https://huggingface.co/AfriSpeech/africa-tts
 dheeyantra/pravega-pocket-tts,dheeyantra,text-to-speech,pocket-tts,0.12,other,kyutai/pocket-tts,hi bn ta te kn ml mr gu pa or as en fr es pt de ru ar ja zh,2026-10-31,2026-11-10,3,0,https://huggingface.co/dheeyantra/pravega-pocket-tts
 owensong/Inflect-Atom-v3-Preview,owensong,text-to-speech,,,other,,en,2026-10-24,2026-11-10,3,0,https://huggingface.co/owensong/Inflect-Atom-v3-Preview
