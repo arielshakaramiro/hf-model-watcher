@@ -11,26 +11,26 @@ Every morning a GitHub Actions workflow queries the Hub, filters out noise, adds
 ## Recent additions
 
 <!-- WATCHER_START -->
-_Last updated 2026-12-04 · catalog size: Vision: 613 · Speech: 594 · LLM Indonesia: 941 · [today's report](reports/2026/12/2026-12-04.md)_
+_Last updated 2026-12-05 · catalog size: Vision: 644 · Speech: 607 · LLM Indonesia: 953 · [today's report](reports/2026/12/2026-12-05.md)_
 
 ### Vision
 
 New computer-vision and vision-language models that are already getting attention.
 
-Most-liked of the 72 added in the last 7 days:
+Most-liked of the 91 added in the last 7 days:
 
 | Model | Task | Size | License | ❤️ | ⬇️ | Created |
 |-------|------|-----:|---------|---:|---:|---------|
-| [baidu/Unlimited-SVG](https://huggingface.co/baidu/Unlimited-SVG) | image-text-to-text | 3.34B | mit | 1.6k | 20.1k | 2026-11-25 |
-| [ibm-granite/granite-docling-v2-2b](https://huggingface.co/ibm-granite/granite-docling-v2-2b) | image-text-to-text | 2.68B | apache-2.0 | 421 | 6.1k | 2026-11-23 |
-| [LumineResearch/Lumine2](https://huggingface.co/LumineResearch/Lumine2) | image-text-to-text | 9.65B | apache-2.0 | 298 | 1.2k | 2026-12-02 |
-| [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) | image-text-to-text | 56.82B | apache-2.0 | 292 | 12 | 2026-12-03 |
-| [caveman-so/caveling-2-mini](https://huggingface.co/caveman-so/caveling-2-mini) | image-text-to-text | 26.39B | apache-2.0 | 208 | 1.4k | 2026-11-29 |
-| [harness-hub/Inkling-2-Mini-pi-adapted](https://huggingface.co/harness-hub/Inkling-2-Mini-pi-adapted) | image-text-to-text | – | apache-2.0 | 207 | 814 | 2026-11-30 |
-| [PramaLLC/BEN3](https://huggingface.co/PramaLLC/BEN3) | image-segmentation | – | mit | 202 | 736 | 2026-12-01 |
-| [oracomputing/Inkling-2-Mini-Ora-GGUF](https://huggingface.co/oracomputing/Inkling-2-Mini-Ora-GGUF) | image-text-to-text | – | apache-2.0 | 187 | 19.0k | 2026-11-30 |
-| [caveman-so/caveling-2-mini-GGUF](https://huggingface.co/caveman-so/caveling-2-mini-GGUF) | image-text-to-text | – | apache-2.0 | 122 | 61.1k | 2026-11-30 |
-| [google/medgemma-2-26B-A4B-it](https://huggingface.co/google/medgemma-2-26B-A4B-it) | image-text-to-text | 25.81B | other | 117 | 1 | 2026-12-01 |
+| [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) | image-text-to-text | 56.82B | apache-2.0 | 4.6k | 33.5k | 2026-12-03 |
+| [baidu/Unlimited-SVG](https://huggingface.co/baidu/Unlimited-SVG) | image-text-to-text | 3.34B | mit | 1.8k | 23.1k | 2026-11-25 |
+| [unsloth/Qwen4-35B-A3B-GGUF](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF) | image-text-to-text | – | apache-2.0 | 1.6k | 3.6M | 2026-12-03 |
+| [ibm-granite/granite-docling-v2-2b](https://huggingface.co/ibm-granite/granite-docling-v2-2b) | image-text-to-text | 2.68B | apache-2.0 | 517 | 9.5k | 2026-11-23 |
+| [Qwen/Qwen4-35B-A3B-FP8](https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8) | image-text-to-text | 56.82B | apache-2.0 | 458 | 18.4k | 2026-12-03 |
+| [AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF](https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF) | image-text-to-text | – | apache-2.0 | 405 | 63.6k | 2026-12-04 |
+| [LumineResearch/Lumine2](https://huggingface.co/LumineResearch/Lumine2) | image-text-to-text | 9.65B | apache-2.0 | 376 | 2.4k | 2026-12-02 |
+| [google/medgemma-2-26B-A4B-it](https://huggingface.co/google/medgemma-2-26B-A4B-it) | image-text-to-text | 25.81B | other | 296 | 2.3k | 2026-12-01 |
+| [caveman-so/caveling-2-mini](https://huggingface.co/caveman-so/caveling-2-mini) | image-text-to-text | 26.39B | apache-2.0 | 249 | 2.0k | 2026-11-29 |
+| [PramaLLC/BEN3](https://huggingface.co/PramaLLC/BEN3) | image-segmentation | – | mit | 245 | 1.0k | 2026-12-01 |
 
 [Full catalog →](catalog/vision.csv)
 
@@ -38,20 +38,20 @@ Most-liked of the 72 added in the last 7 days:
 
 New speech recognition, text-to-speech and audio models that are already getting attention.
 
-Most-liked of the 60 added in the last 7 days:
+Most-liked of the 61 added in the last 7 days:
 
 | Model | Task | Size | License | ❤️ | ⬇️ | Created |
 |-------|------|-----:|---------|---:|---:|---------|
-| [RightNowAI/duplex-v0](https://huggingface.co/RightNowAI/duplex-v0) | audio-to-audio | – | apache-2.0 | 163 | 998 | 2026-11-30 |
-| [salesforce-sovereign-intelligence/SOV-Omni-1-Mini](https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni-1-Mini) | audio-text-to-text | 31.39B | apache-2.0 | 32 | 1 | 2026-11-30 |
-| [iapp/OpenThai2.1-ASR-Streaming-20261202](https://huggingface.co/iapp/OpenThai2.1-ASR-Streaming-20261202) | automatic-speech-recognition | – | other | 26 | 2.3k | 2026-11-10 |
-| [YatharthS/VelvetVoice](https://huggingface.co/YatharthS/VelvetVoice) | text-to-speech | – | cc-by-4.0 | 16 | 584 | 2026-11-28 |
-| [jaykwok/MOSS-Transcribe-Diarize-JA-NSFW](https://huggingface.co/jaykwok/MOSS-Transcribe-Diarize-JA-NSFW) | automatic-speech-recognition | 0.91B | apache-2.0 | 16 | 337 | 2026-11-29 |
-| [ai-sage/GigaEdge-Models](https://huggingface.co/ai-sage/GigaEdge-Models) | text-to-speech | – | mit | 14 | 50 | 2026-11-25 |
-| [higurashi-ai/Haru-122B-A10B-Preview](https://huggingface.co/higurashi-ai/Haru-122B-A10B-Preview) | audio-to-audio | 123.34B | apache-2.0 | 13 | 5 | 2026-11-25 |
-| [kandinskylab/KVAE-Audio-Stereo](https://huggingface.co/kandinskylab/KVAE-Audio-Stereo) | audio-to-audio | 0.17B | mit | 12 | 271 | 2026-11-25 |
-| [Oomni/mithi-tiny](https://huggingface.co/Oomni/mithi-tiny) | text-to-speech | – | apache-2.0 | 11 | 194 | 2026-11-28 |
-| [OpenFormosa/blackbear-asr](https://huggingface.co/OpenFormosa/blackbear-asr) | automatic-speech-recognition | – | apache-2.0 | 11 | 97 | 2026-11-28 |
+| [RightNowAI/duplex-v0](https://huggingface.co/RightNowAI/duplex-v0) | audio-to-audio | – | apache-2.0 | 294 | 1.2k | 2026-11-30 |
+| [higurashi-ai/Haru-122B-A10B-Preview](https://huggingface.co/higurashi-ai/Haru-122B-A10B-Preview) | audio-to-audio | 123.34B | apache-2.0 | 113 | 151 | 2026-11-25 |
+| [salesforce-sovereign-intelligence/SOV-Omni-1-Mini](https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni-1-Mini) | audio-text-to-text | 31.39B | apache-2.0 | 85 | 107 | 2026-11-30 |
+| [iapp/OpenThai2.1-ASR-Streaming-20261202](https://huggingface.co/iapp/OpenThai2.1-ASR-Streaming-20261202) | automatic-speech-recognition | – | other | 26 | 2.5k | 2026-11-10 |
+| [lion-ai/wilga](https://huggingface.co/lion-ai/wilga) | text-to-speech | – | cc-by-nc-4.0 | 23 | 137 | 2026-11-24 |
+| [cloud0day3/spero-1](https://huggingface.co/cloud0day3/spero-1) | text-to-speech | – | apache-2.0 | 19 | 4 | 2026-12-03 |
+| [jaykwok/MOSS-Transcribe-Diarize-JA-NSFW](https://huggingface.co/jaykwok/MOSS-Transcribe-Diarize-JA-NSFW) | automatic-speech-recognition | 0.91B | apache-2.0 | 17 | 401 | 2026-11-29 |
+| [YatharthS/VelvetVoice](https://huggingface.co/YatharthS/VelvetVoice) | text-to-speech | – | cc-by-4.0 | 16 | 761 | 2026-11-28 |
+| [kandinskylab/KVAE-Audio-Stereo](https://huggingface.co/kandinskylab/KVAE-Audio-Stereo) | audio-to-audio | 0.17B | mit | 13 | 294 | 2026-11-25 |
+| [higurashi-ai/Haru-122B-A10B-Preview-NVFP4](https://huggingface.co/higurashi-ai/Haru-122B-A10B-Preview-NVFP4) | audio-to-audio | 123.34B | apache-2.0 | 12 | 135 | 2026-11-25 |
 
 [Full catalog →](catalog/speech.csv)
 
@@ -59,20 +59,20 @@ Most-liked of the 60 added in the last 7 days:
 
 Every new language model tagged with Indonesian (`id`), including base, instruct, GGUF and LoRA releases.
 
-Most-liked of the 84 added in the last 7 days:
+Most-liked of the 71 added in the last 7 days:
 
 | Model | Task | Size | License | ❤️ | ⬇️ | Created |
 |-------|------|-----:|---------|---:|---:|---------|
-| [vaultpls/LFM3-1.7B-Looped](https://huggingface.co/vaultpls/LFM3-1.7B-Looped) | text-generation | 1.97B | other | 35 | 4.0k | 2026-11-27 |
-| [mradermacher/LFM3-1.7B-Looped-GGUF](https://huggingface.co/mradermacher/LFM3-1.7B-Looped-GGUF) | gguf | – | other | 5 | 2.9k | 2026-11-27 |
-| [vaultpls/LFM3-1.7B-Looped-Distilled](https://huggingface.co/vaultpls/LFM3-1.7B-Looped-Distilled) | text-generation | 1.97B | other | 4 | 1.3k | 2026-11-29 |
-| [adriandj3/Liquid-Fusion-VL-2B](https://huggingface.co/adriandj3/Liquid-Fusion-VL-2B) | image-text-to-text | 1.92B | other | 3 | 1.3k | 2026-11-29 |
-| [AyAI2Team/AyAI_9B_v3](https://huggingface.co/AyAI2Team/AyAI_9B_v3) | text-generation | – | mit | 2 | 531 | 2026-12-01 |
-| [Orvena/Orvena-1.1-4B](https://huggingface.co/Orvena/Orvena-1.1-4B) | image-text-to-text | 4.66B | apache-2.0 | 2 | 78 | 2026-11-25 |
-| [afridahmed/Qwen3.5-9B-The-Defiant-Fable-Uncensored-Heretic-NEO-IMATRIX-MAX-MTP-GGUF](https://huggingface.co/afridahmed/Qwen3.5-9B-The-Defiant-Fable-Uncensored-Heretic-NEO-IMATRIX-MAX-MTP-GGUF) | image-text-to-text | – | apache-2.0 | 1 | 6.7k | 2026-11-27 |
-| [mradermacher/LFM3-1.7B-Uncensored-Peymandc-V2-i1-GGUF](https://huggingface.co/mradermacher/LFM3-1.7B-Uncensored-Peymandc-V2-i1-GGUF) | gguf | – | other | 1 | 3.3k | 2026-12-01 |
-| [mradermacher/Bielik-11B-v3.2-Instruct-ungated-i1-GGUF](https://huggingface.co/mradermacher/Bielik-11B-v3.2-Instruct-ungated-i1-GGUF) | gguf | – | apache-2.0 | 1 | 2.3k | 2026-11-27 |
-| [mradermacher/LFM3-1.7B-Uncensored-Peymandc-V2-GGUF](https://huggingface.co/mradermacher/LFM3-1.7B-Uncensored-Peymandc-V2-GGUF) | gguf | – | other | 1 | 1.6k | 2026-12-01 |
+| [LPFchan/Qwen4-35B-A3B-Multilingual-Fix-LoRA](https://huggingface.co/LPFchan/Qwen4-35B-A3B-Multilingual-Fix-LoRA) | image-text-to-text | – | apache-2.0 | 15 | 0 | 2026-12-04 |
+| [vaultpls/LFM3-1.7B-Looped-Distilled](https://huggingface.co/vaultpls/LFM3-1.7B-Looped-Distilled) | text-generation | 1.97B | other | 5 | 1.4k | 2026-11-29 |
+| [adriandj3/Liquid-Fusion-VL-2B](https://huggingface.co/adriandj3/Liquid-Fusion-VL-2B) | image-text-to-text | 1.92B | other | 3 | 3.9k | 2026-11-29 |
+| [AyAI2Team/AyAI_9B_v3](https://huggingface.co/AyAI2Team/AyAI_9B_v3) | text-generation | – | mit | 2 | 561 | 2026-12-01 |
+| [mradermacher/LFM3-1.7B-Uncensored-Peymandc-V2-i1-GGUF](https://huggingface.co/mradermacher/LFM3-1.7B-Uncensored-Peymandc-V2-i1-GGUF) | gguf | – | other | 1 | 4.4k | 2026-12-01 |
+| [PeterPetir/Qwen3.5-4B-Local-Q4KM-GGUF](https://huggingface.co/PeterPetir/Qwen3.5-4B-Local-Q4KM-GGUF) | text-generation | – | apache-2.0 | 1 | 2.7k | 2026-12-01 |
+| [mradermacher/LFM3-1.7B-Uncensored-Peymandc-V2-GGUF](https://huggingface.co/mradermacher/LFM3-1.7B-Uncensored-Peymandc-V2-GGUF) | gguf | – | other | 1 | 1.8k | 2026-12-01 |
+| [domyn/Domyn-Edge-Teacher-IF-GGUF](https://huggingface.co/domyn/Domyn-Edge-Teacher-IF-GGUF) | text-generation | – | apache-2.0 | 1 | 895 | 2026-11-23 |
+| [MrFozan/fozan-mini](https://huggingface.co/MrFozan/fozan-mini) | text-generation | 0B | mit | 1 | 637 | 2026-12-01 |
+| [sixletra/barong](https://huggingface.co/sixletra/barong) | text-generation | 0.05B | apache-2.0 | 1 | 441 | 2026-12-01 |
 
 [Full catalog →](catalog/llm-indonesia.csv)
 
