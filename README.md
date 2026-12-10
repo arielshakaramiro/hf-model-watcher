@@ -11,26 +11,26 @@ Every morning a GitHub Actions workflow queries the Hub, filters out noise, adds
 ## Recent additions
 
 <!-- WATCHER_START -->
-_Last updated 2026-12-09 · catalog size: Vision: 694 · Speech: 656 · LLM Indonesia: 1039 · [today's report](reports/2026/12/2026-12-09.md)_
+_Last updated 2026-12-10 · catalog size: Vision: 707 · Speech: 681 · LLM Indonesia: 1056 · [today's report](reports/2026/12/2026-12-10.md)_
 
 ### Vision
 
 New computer-vision and vision-language models that are already getting attention.
 
-Most-liked of the 106 added in the last 7 days:
+Most-liked of the 110 added in the last 7 days:
 
 | Model | Task | Size | License | ❤️ | ⬇️ | Created |
 |-------|------|-----:|---------|---:|---:|---------|
-| [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) | image-text-to-text | 56.82B | apache-2.0 | 7.3k | 185.7k | 2026-12-03 |
-| [unsloth/Qwen4-35B-A3B-GGUF](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF) | image-text-to-text | – | apache-2.0 | 2.8k | 19.7M | 2026-12-03 |
-| [AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF](https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF) | image-text-to-text | – | apache-2.0 | 1.9k | 5.3M | 2026-12-04 |
-| [ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF](https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF) | image-text-to-text | – | apache-2.0 | 1.2k | 1.6M | 2026-12-05 |
-| [Qwen/Qwen4-35B-A3B-FP8](https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8) | image-text-to-text | 56.82B | apache-2.0 | 770 | 141.5k | 2026-12-03 |
-| [LumineResearch/Lumine2](https://huggingface.co/LumineResearch/Lumine2) | image-text-to-text | 9.65B | apache-2.0 | 684 | 7.5k | 2026-12-02 |
-| [google/medgemma-2-26B-A4B-it](https://huggingface.co/google/medgemma-2-26B-A4B-it) | image-text-to-text | 25.81B | other | 656 | 9.1k | 2026-12-01 |
-| [OpenUncensored/Qwen4-35B-A3B-Uncensored](https://huggingface.co/OpenUncensored/Qwen4-35B-A3B-Uncensored) | image-text-to-text | 56.82B | apache-2.0 | 569 | 9.6k | 2026-12-04 |
-| [OBLITERATUS/Qwen4-35B-A3B-OBLITERATED](https://huggingface.co/OBLITERATUS/Qwen4-35B-A3B-OBLITERATED) | image-text-to-text | 55.96B | apache-2.0 | 564 | 214.9k | 2026-12-04 |
-| [SC117/Qwen4-35B-A3B-abliterated-UD-GGUF](https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF) | image-text-to-text | – | apache-2.0 | 544 | 2.9M | 2026-12-04 |
+| [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) | image-text-to-text | 56.82B | apache-2.0 | 7.8k | 214.6k | 2026-12-03 |
+| [unsloth/Qwen4-35B-A3B-GGUF](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF) | image-text-to-text | – | apache-2.0 | 3.1k | 22.1M | 2026-12-03 |
+| [AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF](https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF) | image-text-to-text | – | apache-2.0 | 2.3k | 6.1M | 2026-12-04 |
+| [ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF](https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF) | image-text-to-text | – | apache-2.0 | 1.4k | 2.2M | 2026-12-05 |
+| [Qwen/Qwen4-35B-A3B-FP8](https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8) | image-text-to-text | 56.82B | apache-2.0 | 875 | 156.8k | 2026-12-03 |
+| [google/medgemma-2-26B-A4B-it](https://huggingface.co/google/medgemma-2-26B-A4B-it) | image-text-to-text | 25.81B | other | 786 | 9.9k | 2026-12-01 |
+| [SC117/Qwen4-35B-A3B-abliterated-UD-GGUF](https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF) | image-text-to-text | – | apache-2.0 | 714 | 3.6M | 2026-12-04 |
+| [OpenUncensored/Qwen4-35B-A3B-Uncensored](https://huggingface.co/OpenUncensored/Qwen4-35B-A3B-Uncensored) | image-text-to-text | 56.82B | apache-2.0 | 689 | 10.7k | 2026-12-04 |
+| [OBLITERATUS/Qwen4-35B-A3B-OBLITERATED](https://huggingface.co/OBLITERATUS/Qwen4-35B-A3B-OBLITERATED) | image-text-to-text | 55.96B | apache-2.0 | 680 | 262.4k | 2026-12-04 |
+| [SC117/Qwen4-35B-A3B-abliterated-Strata](https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-Strata) | image-text-to-text | – | apache-2.0 | 490 | 511.0k | 2026-12-04 |
 
 [Full catalog →](catalog/vision.csv)
 
@@ -38,20 +38,20 @@ Most-liked of the 106 added in the last 7 days:
 
 New speech recognition, text-to-speech and audio models that are already getting attention.
 
-Most-liked of the 82 added in the last 7 days:
+Most-liked of the 99 added in the last 7 days:
 
 | Model | Task | Size | License | ❤️ | ⬇️ | Created |
 |-------|------|-----:|---------|---:|---:|---------|
-| [CohereLabs/cohere-transcribe-2.0](https://huggingface.co/CohereLabs/cohere-transcribe-2.0) | automatic-speech-recognition | 2.15B | apache-2.0 | 578 | 10.7k | 2026-12-04 |
-| [higurashi-ai/Haru-122B-A10B-Preview](https://huggingface.co/higurashi-ai/Haru-122B-A10B-Preview) | audio-to-audio | 123.34B | apache-2.0 | 318 | 668 | 2026-11-25 |
-| [CohereLabs/cohere-transcribe-2.0-nano](https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano) | automatic-speech-recognition | 0.46B | apache-2.0 | 292 | 8.9k | 2026-12-04 |
-| [salesforce-sovereign-intelligence/SOV-Omni-1-Mini](https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni-1-Mini) | audio-text-to-text | 31.39B | apache-2.0 | 132 | 383 | 2026-11-30 |
-| [Aratako/Irodori-TTS-v5-Small](https://huggingface.co/Aratako/Irodori-TTS-v5-Small) | text-to-speech | 1.19B | mit | 131 | 0 | 2026-12-07 |
-| [FunAudioLLM/Qwen-Audio-3.1-Jev](https://huggingface.co/FunAudioLLM/Qwen-Audio-3.1-Jev) | audio-classification | 34.84B | cc-by-nc-sa-4.0 | 97 | 1.3k | 2026-11-30 |
-| [google/magenta-realtime-3](https://huggingface.co/google/magenta-realtime-3) | audio-to-audio | – | cc-by-4.0 | 81 | 1.7k | 2026-12-07 |
-| [adventists-ai/Sophon-Realtime-v2-29B](https://huggingface.co/adventists-ai/Sophon-Realtime-v2-29B) | audio-to-audio | – | apache-2.0 | 70 | 201 | 2026-12-05 |
-| [lion-ai/wilga](https://huggingface.co/lion-ai/wilga) | text-to-speech | – | cc-by-nc-4.0 | 42 | 596 | 2026-11-24 |
-| [cloud0day3/spero-1](https://huggingface.co/cloud0day3/spero-1) | text-to-speech | – | apache-2.0 | 40 | 457 | 2026-12-03 |
+| [CohereLabs/cohere-transcribe-2.0](https://huggingface.co/CohereLabs/cohere-transcribe-2.0) | automatic-speech-recognition | 2.15B | apache-2.0 | 732 | 15.0k | 2026-12-04 |
+| [higurashi-ai/Haru-122B-A10B-Preview](https://huggingface.co/higurashi-ai/Haru-122B-A10B-Preview) | audio-to-audio | 123.34B | apache-2.0 | 412 | 904 | 2026-11-25 |
+| [CohereLabs/cohere-transcribe-2.0-nano](https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano) | automatic-speech-recognition | 0.46B | apache-2.0 | 390 | 12.5k | 2026-12-04 |
+| [google/magenta-realtime-3](https://huggingface.co/google/magenta-realtime-3) | audio-to-audio | – | cc-by-4.0 | 257 | 4.6k | 2026-12-07 |
+| [Aratako/Irodori-TTS-v5-Small](https://huggingface.co/Aratako/Irodori-TTS-v5-Small) | text-to-speech | 1.19B | mit | 187 | 0 | 2026-12-07 |
+| [salesforce-sovereign-intelligence/SOV-Omni-1-Mini](https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni-1-Mini) | audio-text-to-text | 31.39B | apache-2.0 | 132 | 470 | 2026-11-30 |
+| [FunAudioLLM/Qwen-Audio-3.1-Jev](https://huggingface.co/FunAudioLLM/Qwen-Audio-3.1-Jev) | audio-classification | 34.84B | cc-by-nc-sa-4.0 | 124 | 1.4k | 2026-11-30 |
+| [adventists-ai/Sophon-Realtime-v2-29B](https://huggingface.co/adventists-ai/Sophon-Realtime-v2-29B) | audio-to-audio | – | apache-2.0 | 118 | 394 | 2026-12-05 |
+| [cloud0day3/spero-1](https://huggingface.co/cloud0day3/spero-1) | text-to-speech | – | apache-2.0 | 74 | 561 | 2026-12-03 |
+| [voxnexusai/VoxNexus-ASR-en-24M-v1](https://huggingface.co/voxnexusai/VoxNexus-ASR-en-24M-v1) | automatic-speech-recognition | – | other | 50 | 29 | 2026-11-27 |
 
 [Full catalog →](catalog/speech.csv)
 
@@ -59,20 +59,20 @@ Most-liked of the 82 added in the last 7 days:
 
 Every new language model tagged with Indonesian (`id`), including base, instruct, GGUF and LoRA releases.
 
-Most-liked of the 129 added in the last 7 days:
+Most-liked of the 130 added in the last 7 days:
 
 | Model | Task | Size | License | ❤️ | ⬇️ | Created |
 |-------|------|-----:|---------|---:|---:|---------|
-| [LPFchan/Qwen4-35B-A3B-Multilingual-Fix-LoRA](https://huggingface.co/LPFchan/Qwen4-35B-A3B-Multilingual-Fix-LoRA) | image-text-to-text | – | apache-2.0 | 282 | 11.7k | 2026-12-04 |
-| [DavidAU/Qwen4-35B-A3B-Turbo-Brilliance-V2.0-200x-NEO-GGUF](https://huggingface.co/DavidAU/Qwen4-35B-A3B-Turbo-Brilliance-V2.0-200x-NEO-GGUF) | image-text-to-text | – | apache-2.0 | 119 | 34.0k | 2026-12-04 |
+| [LPFchan/Qwen4-35B-A3B-Multilingual-Fix-LoRA](https://huggingface.co/LPFchan/Qwen4-35B-A3B-Multilingual-Fix-LoRA) | image-text-to-text | – | apache-2.0 | 386 | 19.3k | 2026-12-04 |
+| [DavidAU/Qwen4-35B-A3B-Turbo-Brilliance-V2.0-200x-NEO-GGUF](https://huggingface.co/DavidAU/Qwen4-35B-A3B-Turbo-Brilliance-V2.0-200x-NEO-GGUF) | image-text-to-text | – | apache-2.0 | 130 | 91.5k | 2026-12-04 |
 | [DavidAU/Qwen4-35B-A3B-Turbo-Brilliance-200x-INST-REASON-AI-AGI-NEO-GGUF](https://huggingface.co/DavidAU/Qwen4-35B-A3B-Turbo-Brilliance-200x-INST-REASON-AI-AGI-NEO-GGUF) | image-text-to-text | – | apache-2.0 | 107 | 2.7k | 2026-12-04 |
-| [LPFchan/Qwen3.8-Flash-Next-Multilingual-Fix-LoRA](https://huggingface.co/LPFchan/Qwen3.8-Flash-Next-Multilingual-Fix-LoRA) | image-text-to-text | – | apache-2.0 | 13 | 435 | 2026-12-05 |
-| [AyAI2Team/AyAI_9B_v3](https://huggingface.co/AyAI2Team/AyAI_9B_v3) | text-generation | – | mit | 3 | 965 | 2026-12-01 |
-| [pentacoxian-dev/Qwen4-35B-A3B-LangCohesive-v3.7-GGUF](https://huggingface.co/pentacoxian-dev/Qwen4-35B-A3B-LangCohesive-v3.7-GGUF) | gguf | – | apache-2.0 | 2 | 2.2k | 2026-12-07 |
-| [Josyhf/Qwen4-35B-A3B-Multilingual-Fix-v2.0-GGUF](https://huggingface.co/Josyhf/Qwen4-35B-A3B-Multilingual-Fix-v2.0-GGUF) | image-text-to-text | – | apache-2.0 | 2 | 2.1k | 2026-12-06 |
-| [mradermacher/MiRAI-2.5-GGUF](https://huggingface.co/mradermacher/MiRAI-2.5-GGUF) | gguf | – | apache-2.0 | 2 | 1.8k | 2026-12-06 |
+| [DavidAU/Qwen4-35B-A3B-Heavy-Deckard-Turbo-Brilliance-2.0-200x-GGUF](https://huggingface.co/DavidAU/Qwen4-35B-A3B-Heavy-Deckard-Turbo-Brilliance-2.0-200x-GGUF) | image-text-to-text | – | apache-2.0 | 19 | 0 | 2026-12-09 |
+| [LPFchan/Qwen3.8-Flash-Next-Multilingual-Fix-LoRA](https://huggingface.co/LPFchan/Qwen3.8-Flash-Next-Multilingual-Fix-LoRA) | image-text-to-text | – | apache-2.0 | 15 | 496 | 2026-12-05 |
+| [mradermacher/VesperaRP-V1-12B-GGUF](https://huggingface.co/mradermacher/VesperaRP-V1-12B-GGUF) | gguf | – | apache-2.0 | 3 | 1.9k | 2026-12-09 |
+| [Josyhf/Qwen4-35B-A3B-Multilingual-Fix-v2.0-GGUF](https://huggingface.co/Josyhf/Qwen4-35B-A3B-Multilingual-Fix-v2.0-GGUF) | image-text-to-text | – | apache-2.0 | 2 | 3.2k | 2026-12-06 |
+| [pentacoxian-dev/Qwen4-35B-A3B-LangCohesive-v3.7-GGUF](https://huggingface.co/pentacoxian-dev/Qwen4-35B-A3B-LangCohesive-v3.7-GGUF) | gguf | – | apache-2.0 | 2 | 2.4k | 2026-12-07 |
+| [mradermacher/MiRAI-2.5-GGUF](https://huggingface.co/mradermacher/MiRAI-2.5-GGUF) | gguf | – | apache-2.0 | 2 | 1.9k | 2026-12-06 |
 | [ECS/Qwen4-35B-A3B-Multilingual-Enhanced](https://huggingface.co/ECS/Qwen4-35B-A3B-Multilingual-Enhanced) | image-text-to-text | – | apache-2.0 | 2 | 1.1k | 2026-12-06 |
-| [K-Ai-Official/MiRAI-2.5](https://huggingface.co/K-Ai-Official/MiRAI-2.5) | text-generation | 7.25B | apache-2.0 | 2 | 485 | 2026-12-05 |
 
 [Full catalog →](catalog/llm-indonesia.csv)
 
