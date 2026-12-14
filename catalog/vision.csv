@@ -1,158 +1,174 @@
 model_id,author,task,library,params_b,license,base_model,languages,created_at,first_seen,likes,downloads,url
+unsloth/DeepSeek-V4.1-Flash-1214-GGUF,unsloth,image-text-to-text,transformers,,mit,deepseek-ai/DeepSeek-V4.1-Flash-1214,,2026-12-14,2026-12-14,39,0,https://huggingface.co/unsloth/DeepSeek-V4.1-Flash-1214-GGUF
+OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored,OpenUncensored,image-text-to-text,transformers,763.21,mit,deepseek-ai/DeepSeek-V4.1-Flash-1214,,2026-12-14,2026-12-14,55,0,https://huggingface.co/OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored
+AtomicChat/DeepSeek-V4.1-Flash-1214-GGUF,AtomicChat,image-text-to-text,gguf,,mit,deepseek-ai/DeepSeek-V4.1-Flash-1214,,2026-12-14,2026-12-14,17,0,https://huggingface.co/AtomicChat/DeepSeek-V4.1-Flash-1214-GGUF
+lion-ai/MedClipstral-1B,lion-ai,zero-shot-image-classification,transformers,1.24,apache-2.0,mistralai/Mistral-Multimodal-Embed-1B,en es pl,2026-12-13,2026-12-14,5,67,https://huggingface.co/lion-ai/MedClipstral-1B
+WonseokJayJung/ZERA-35B-GGUF,WonseokJayJung,image-text-to-text,gguf,,other,Qwen/Qwen4-35B-A3B,ko en,2026-12-13,2026-12-14,12,1535,https://huggingface.co/WonseokJayJung/ZERA-35B-GGUF
+QUASAR-QAT/Swift-Qwen4-35B-A3B-GGUF,QUASAR-QAT,image-text-to-text,gguf,,apache-2.0,ukisai/Swift-Qwen4-35B-A3B,en,2026-12-13,2026-12-14,22,8501,https://huggingface.co/QUASAR-QAT/Swift-Qwen4-35B-A3B-GGUF
+peculiar-ragdoll/Nail-Qwen4-35B-A3B-GGUF,peculiar-ragdoll,image-text-to-text,gguf,,apache-2.0,Qwen/Qwen4-35B-A3B,en zh,2026-12-12,2026-12-14,20,3635,https://huggingface.co/peculiar-ragdoll/Nail-Qwen4-35B-A3B-GGUF
+deepseek-ai/DeepSeek-V4.1-Flash-1214,deepseek-ai,image-text-to-text,transformers,763.21,mit,,,2026-12-12,2026-12-14,1357,0,https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214
+microsoft/moge-3-vitl,microsoft,depth-estimation,,,cc-by-nc-sa-4.0,,,2026-12-11,2026-12-14,3,0,https://huggingface.co/microsoft/moge-3-vitl
+DavidAU/Qwen4-35B-A3B-Heavy-Deckard-UNCENSORED-Turbo-Brilliance-2.0-200x,DavidAU,image-text-to-text,transformers,56.82,apache-2.0,Qwen/Qwen4-35B-A3B,ar zh en fr de hi id it ja ko pl pt ru es th vi,2026-12-11,2026-12-14,24,805,https://huggingface.co/DavidAU/Qwen4-35B-A3B-Heavy-Deckard-UNCENSORED-Turbo-Brilliance-2.0-200x
+ukisai/Swift-Qwen4-35B-A3B-MLX-4bit,ukisai,image-text-to-text,mlx,56.82,apache-2.0,ukisai/Swift-Qwen4-35B-A3B,,2026-12-10,2026-12-14,11,3379,https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-MLX-4bit
+wolledotai/Qwen4-35B-A3B-TableFree-GGUF,wolledotai,image-text-to-text,,,apache-2.0,wolledotai/Qwen4-35B-A3B-TableFree,,2026-12-09,2026-12-14,17,12681,https://huggingface.co/wolledotai/Qwen4-35B-A3B-TableFree-GGUF
+ostris/caption_grounding_2B,ostris,image-text-to-text,transformers,2.27,apache-2.0,Qwen/Qwen3.5-2B,,2026-12-08,2026-12-14,12,190,https://huggingface.co/ostris/caption_grounding_2B
+florian862-art/Qwen4-35B-A3B-STQ-Basalt,florian862-art,image-text-to-text,basalt,,apache-2.0,Qwen/Qwen4-35B-A3B,en de zh,2026-12-08,2026-12-14,17,275686,https://huggingface.co/florian862-art/Qwen4-35B-A3B-STQ-Basalt
+Mia-AiLab/GLM-5.3-Flash-EXL3-2.5bpw,Mia-AiLab,image-text-to-text,,51.90,mit,zai-org/GLM-5.3-Flash-BF16,en zh,2026-12-08,2026-12-14,14,1725,https://huggingface.co/Mia-AiLab/GLM-5.3-Flash-EXL3-2.5bpw
+triq0/lifeguard-drone-pose,triq0,keypoint-detection,ultralytics,,other,,,2026-11-30,2026-12-14,1,933,https://huggingface.co/triq0/lifeguard-drone-pose
 Takenoko12345678/i-See-through,Takenoko12345678,depth-estimation,,,other,,en ja,2026-12-12,2026-12-13,5,0,https://huggingface.co/Takenoko12345678/i-See-through
-HauhauCS/Qwen4-35B-A3B-Uncensored-HauhauCS-Balanced-RC1,HauhauCS,image-text-to-text,,,apache-2.0,Qwen/Qwen4-35B-A3B,en zh,2026-12-12,2026-12-13,26,3,https://huggingface.co/HauhauCS/Qwen4-35B-A3B-Uncensored-HauhauCS-Balanced-RC1
-Blackfrost-AI/K3.1-Cyber,Blackfrost-AI,image-text-to-text,transformers,2780.11,other,moonshotai/Kimi-K3.1-Pro,,2026-12-12,2026-12-13,15,60,https://huggingface.co/Blackfrost-AI/K3.1-Cyber
-bartowski/ukisai_Swift-Qwen4-35B-A3B-GGUF,bartowski,image-text-to-text,,,apache-2.0,ukisai/Swift-Qwen4-35B-A3B,,2026-12-11,2026-12-13,20,62101,https://huggingface.co/bartowski/ukisai_Swift-Qwen4-35B-A3B-GGUF
+HauhauCS/Qwen4-35B-A3B-Uncensored-HauhauCS-Balanced-RC1,HauhauCS,image-text-to-text,,,apache-2.0,Qwen/Qwen4-35B-A3B,en zh,2026-12-12,2026-12-13,37,3,https://huggingface.co/HauhauCS/Qwen4-35B-A3B-Uncensored-HauhauCS-Balanced-RC1
+Blackfrost-AI/K3.1-Cyber,Blackfrost-AI,image-text-to-text,transformers,2780.11,other,moonshotai/Kimi-K3.1-Pro,,2026-12-12,2026-12-13,32,130,https://huggingface.co/Blackfrost-AI/K3.1-Cyber
+bartowski/ukisai_Swift-Qwen4-35B-A3B-GGUF,bartowski,image-text-to-text,,,apache-2.0,ukisai/Swift-Qwen4-35B-A3B,,2026-12-11,2026-12-13,20,79244,https://huggingface.co/bartowski/ukisai_Swift-Qwen4-35B-A3B-GGUF
 gr0010/Qwen4-35B-A3B-TableFree-GGUF,gr0010,image-text-to-text,,,apache-2.0,gr0010/Qwen4-35B-A3B-TableFree,,2026-12-09,2026-12-13,15,9630,https://huggingface.co/gr0010/Qwen4-35B-A3B-TableFree-GGUF
-gizai/Qwen4-35B-A3B-Gizlang-NV4,gizai,image-text-to-text,,20.21,apache-2.0,Qwen/Qwen4-35B-A3B,en zh ko ja,2026-12-07,2026-12-13,12,743,https://huggingface.co/gizai/Qwen4-35B-A3B-Gizlang-NV4
-moeadham/Kimi-K3.1-Pro-abliterated,moeadham,image-text-to-text,transformers,2780.11,other,moonshotai/Kimi-K3.1-Pro,,2026-11-20,2026-12-13,35,1096,https://huggingface.co/moeadham/Kimi-K3.1-Pro-abliterated
-ukisai/Swift-Qwen4-35B-A3B-GSQ-RCO-GGUF,ukisai,image-text-to-text,gguf,,apache-2.0,ukisai/Swift-Qwen4-35B-A3B,,2026-12-11,2026-12-12,127,94968,https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GSQ-RCO-GGUF
-ukisai/Swift-Qwen4-35B-A3B-Basalt,ukisai,image-text-to-text,basalt,,apache-2.0,ukisai/Swift-Qwen4-35B-A3B,,2026-12-11,2026-12-12,55,45947,https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-Basalt
+gizai/Qwen4-35B-A3B-Gizlang-NV4,gizai,image-text-to-text,,20.21,apache-2.0,Qwen/Qwen4-35B-A3B,en zh ko ja,2026-12-07,2026-12-13,12,897,https://huggingface.co/gizai/Qwen4-35B-A3B-Gizlang-NV4
+moeadham/Kimi-K3.1-Pro-abliterated,moeadham,image-text-to-text,transformers,2780.11,other,moonshotai/Kimi-K3.1-Pro,,2026-11-20,2026-12-13,35,1266,https://huggingface.co/moeadham/Kimi-K3.1-Pro-abliterated
+ukisai/Swift-Qwen4-35B-A3B-GSQ-RCO-GGUF,ukisai,image-text-to-text,gguf,,apache-2.0,ukisai/Swift-Qwen4-35B-A3B,,2026-12-11,2026-12-12,195,194686,https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GSQ-RCO-GGUF
+ukisai/Swift-Qwen4-35B-A3B-Basalt,ukisai,image-text-to-text,basalt,,apache-2.0,ukisai/Swift-Qwen4-35B-A3B,,2026-12-11,2026-12-12,73,135415,https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-Basalt
 microsoft/moge-3-vitg,microsoft,depth-estimation,,,cc-by-nc-sa-4.0,,,2026-12-11,2026-12-12,11,0,https://huggingface.co/microsoft/moge-3-vitg
-QUASAR-QAT/Qwen4-35B-A3B-GGUF,QUASAR-QAT,image-text-to-text,gguf,,apache-2.0,Qwen/Qwen4-35B-A3B,en,2026-12-11,2026-12-12,43,19752,https://huggingface.co/QUASAR-QAT/Qwen4-35B-A3B-GGUF
-Da7em/Golden-Qwen4-35B-A3B-8GB-GGUF,Da7em,image-text-to-text,gguf,,apache-2.0,Qwen/Qwen4-35B-A3B,en ar zh es fr de ja ko ru hi,2026-12-11,2026-12-12,31,17723,https://huggingface.co/Da7em/Golden-Qwen4-35B-A3B-8GB-GGUF
-ukisai/Swift-Qwen4-35B-A3B-GGUF,ukisai,image-text-to-text,gguf,,apache-2.0,ukisai/Swift-Qwen4-35B-A3B,,2026-12-10,2026-12-12,87,197836,https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GGUF
-thinkingmachines/Inkling-2-Mini-Base,thinkingmachines,image-text-to-text,transformers,26.39,apache-2.0,,,2026-12-09,2026-12-12,243,3052,https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base
-bottlecapai/ThinkingCap-Qwen4-35B-A3B-GGUF,bottlecapai,image-text-to-text,gguf,,apache-2.0,bottlecapai/ThinkingCap-Qwen4-35B-A3B,,2026-12-09,2026-12-12,24,13519,https://huggingface.co/bottlecapai/ThinkingCap-Qwen4-35B-A3B-GGUF
-onnx-community/vit-face-emotion-recognition-ONNX,onnx-community,image-classification,transformers.js,,apache-2.0,jihedjabnoun/vit-face-emotion-recognition,en,2026-12-08,2026-12-12,1,1181,https://huggingface.co/onnx-community/vit-face-emotion-recognition-ONNX
-Cloudflare/clef-2,Cloudflare,image-text-to-text,transformers,56.82,apache-2.0,,,2026-12-08,2026-12-12,180,853,https://huggingface.co/Cloudflare/clef-2
-ukisai/Swift-Qwen4-35B-A3B,ukisai,image-text-to-text,transformers,56.82,apache-2.0,Qwen/Qwen4-35B-A3B,,2026-12-07,2026-12-12,359,2184,https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B
-sergiogmn/Qwen4-35B-A3B-Cyber,sergiogmn,image-text-to-text,,56.82,apache-2.0,Qwen/Qwen4-35B-A3B,en es zh,2026-12-07,2026-12-12,29,872,https://huggingface.co/sergiogmn/Qwen4-35B-A3B-Cyber
-cyankiwi/Qwen4-35B-A3B-QAT-HAWQ,cyankiwi,image-text-to-text,transformers,60.43,other,Qwen/Qwen4-35B-A3B,,2026-12-07,2026-12-12,13,1341,https://huggingface.co/cyankiwi/Qwen4-35B-A3B-QAT-HAWQ
-grafanalabs/o11y-1-flash,grafanalabs,image-text-to-text,transformers,27.78,apache-2.0,Qwen/Qwen3.8-27B,,2026-12-06,2026-12-12,26,204,https://huggingface.co/grafanalabs/o11y-1-flash
-Dyfcalid/code-any-shape-4b,Dyfcalid,image-text-to-text,transformers,4.54,apache-2.0,Qwen/Qwen3.5-4B,en,2026-12-06,2026-12-12,14,554,https://huggingface.co/Dyfcalid/code-any-shape-4b
+QUASAR-QAT/Qwen4-35B-A3B-GGUF,QUASAR-QAT,image-text-to-text,gguf,,apache-2.0,Qwen/Qwen4-35B-A3B,en,2026-12-11,2026-12-12,58,50080,https://huggingface.co/QUASAR-QAT/Qwen4-35B-A3B-GGUF
+Da7em/Golden-Qwen4-35B-A3B-8GB-GGUF,Da7em,image-text-to-text,gguf,,apache-2.0,Qwen/Qwen4-35B-A3B,en ar zh es fr de ja ko ru hi,2026-12-11,2026-12-12,32,20775,https://huggingface.co/Da7em/Golden-Qwen4-35B-A3B-8GB-GGUF
+ukisai/Swift-Qwen4-35B-A3B-GGUF,ukisai,image-text-to-text,gguf,,apache-2.0,ukisai/Swift-Qwen4-35B-A3B,,2026-12-10,2026-12-12,141,355896,https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GGUF
+thinkingmachines/Inkling-2-Mini-Base,thinkingmachines,image-text-to-text,transformers,26.39,apache-2.0,,,2026-12-09,2026-12-12,332,4565,https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base
+bottlecapai/ThinkingCap-Qwen4-35B-A3B-GGUF,bottlecapai,image-text-to-text,gguf,,apache-2.0,bottlecapai/ThinkingCap-Qwen4-35B-A3B,,2026-12-09,2026-12-12,26,17817,https://huggingface.co/bottlecapai/ThinkingCap-Qwen4-35B-A3B-GGUF
+onnx-community/vit-face-emotion-recognition-ONNX,onnx-community,image-classification,transformers.js,,apache-2.0,jihedjabnoun/vit-face-emotion-recognition,en,2026-12-08,2026-12-12,1,1188,https://huggingface.co/onnx-community/vit-face-emotion-recognition-ONNX
+Cloudflare/clef-2,Cloudflare,image-text-to-text,transformers,56.82,apache-2.0,,,2026-12-08,2026-12-12,281,1537,https://huggingface.co/Cloudflare/clef-2
+ukisai/Swift-Qwen4-35B-A3B,ukisai,image-text-to-text,transformers,56.82,apache-2.0,Qwen/Qwen4-35B-A3B,,2026-12-07,2026-12-12,459,3300,https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B
+sergiogmn/Qwen4-35B-A3B-Cyber,sergiogmn,image-text-to-text,,56.82,apache-2.0,Qwen/Qwen4-35B-A3B,en es zh,2026-12-07,2026-12-12,29,1020,https://huggingface.co/sergiogmn/Qwen4-35B-A3B-Cyber
+cyankiwi/Qwen4-35B-A3B-QAT-HAWQ,cyankiwi,image-text-to-text,transformers,60.43,other,Qwen/Qwen4-35B-A3B,,2026-12-07,2026-12-12,12,1394,https://huggingface.co/cyankiwi/Qwen4-35B-A3B-QAT-HAWQ
+grafanalabs/o11y-1-flash,grafanalabs,image-text-to-text,transformers,27.78,apache-2.0,Qwen/Qwen3.8-27B,,2026-12-06,2026-12-12,36,308,https://huggingface.co/grafanalabs/o11y-1-flash
+Dyfcalid/code-any-shape-4b,Dyfcalid,image-text-to-text,transformers,4.54,apache-2.0,Qwen/Qwen3.5-4B,en,2026-12-06,2026-12-12,16,604,https://huggingface.co/Dyfcalid/code-any-shape-4b
 Blackfrost-AI/Dark-Frost-35B-GGUF,Blackfrost-AI,image-text-to-text,gguf,,apache-2.0,Qwen/Qwen4-35B-A3B,en,2026-12-06,2026-12-12,14,2300,https://huggingface.co/Blackfrost-AI/Dark-Frost-35B-GGUF
-heabsy/Qwen4-35B-A3B-Uncensored-GGUF,heabsy,image-text-to-text,,,other,heabsy/Qwen4-35B-A3B-Uncensored,en,2026-12-05,2026-12-12,44,18994,https://huggingface.co/heabsy/Qwen4-35B-A3B-Uncensored-GGUF
+heabsy/Qwen4-35B-A3B-Uncensored-GGUF,heabsy,image-text-to-text,,,other,heabsy/Qwen4-35B-A3B-Uncensored,en,2026-12-05,2026-12-12,44,42750,https://huggingface.co/heabsy/Qwen4-35B-A3B-Uncensored-GGUF
 Mia-AiLab/Qwen4-35B-A3B-EXL3-24GB,Mia-AiLab,image-text-to-text,,30.93,apache-2.0,Qwen/Qwen4-35B-A3B,,2026-12-05,2026-12-12,15,754,https://huggingface.co/Mia-AiLab/Qwen4-35B-A3B-EXL3-24GB
-LuffyTheFox/Qwen4-35B-A3B-Genesis-BF16-GGUF,LuffyTheFox,image-text-to-text,,,apache-2.0,unsloth/Qwen4-35B-A3B-GGUF,en zh,2026-11-24,2026-12-12,14,8474,https://huggingface.co/LuffyTheFox/Qwen4-35B-A3B-Genesis-BF16-GGUF
-ThreeSixNine/yolo11n-poker-table-cards,ThreeSixNine,object-detection,ultralytics,,mit,shrimantasatpati/yolov11_playing_cards_detection,,2026-11-15,2026-12-12,2,568,https://huggingface.co/ThreeSixNine/yolo11n-poker-table-cards
-oracomputing/Qwen4-35B-A3B-Ora-GGUF,oracomputing,image-text-to-text,gguf,,apache-2.0,Qwen/Qwen4-35B-A3B,,2026-12-09,2026-12-10,181,69558,https://huggingface.co/oracomputing/Qwen4-35B-A3B-Ora-GGUF
-huihui-ai/Huihui-Qwen4-35B-A3B-abliterated-GGUF,huihui-ai,image-text-to-text,transformers,,apache-2.0,Qwen/Qwen4-35B-A3B,,2026-12-09,2026-12-10,301,745366,https://huggingface.co/huihui-ai/Huihui-Qwen4-35B-A3B-abliterated-GGUF
-huihui-ai/Huihui-Qwen4-35B-A3B-abliterated,huihui-ai,image-text-to-text,transformers,56.82,apache-2.0,Qwen/Qwen4-35B-A3B,,2026-12-09,2026-12-10,120,3128,https://huggingface.co/huihui-ai/Huihui-Qwen4-35B-A3B-abliterated
-bottlecapai/ThinkingCap-Qwen4-35B-A3B,bottlecapai,image-text-to-text,transformers,56.82,apache-2.0,Qwen/Qwen4-35B-A3B,,2026-12-09,2026-12-10,67,550,https://huggingface.co/bottlecapai/ThinkingCap-Qwen4-35B-A3B
-abundancerobots/orion,abundancerobots,keypoint-detection,,,cc-by-nc-sa-4.0,,,2026-12-09,2026-12-10,6,66,https://huggingface.co/abundancerobots/orion
-DavidAU/Qwen4-35B-A3B-Heavy-Deckard-Turbo-Brilliance-2.0-200x-GGUF,DavidAU,image-text-to-text,,,apache-2.0,Qwen/Qwen4-35B-A3B,ar zh en fr de hi id it ja ko pl pt ru es th vi,2026-12-09,2026-12-10,30,10540,https://huggingface.co/DavidAU/Qwen4-35B-A3B-Heavy-Deckard-Turbo-Brilliance-2.0-200x-GGUF
-ciruai/Qwen4-35B-A3B-Ciru-MASTERCLASS,ciruai,image-text-to-text,,,apache-2.0,Qwen/Qwen4-35B-A3B,,2026-12-08,2026-12-10,24,19408,https://huggingface.co/ciruai/Qwen4-35B-A3B-Ciru-MASTERCLASS
-nokeepai/Qwen4-35B-A3B-Unbound-Strata,nokeepai,image-text-to-text,,,apache-2.0,nokeepai/Qwen4-35B-A3B-Unbound,,2026-12-07,2026-12-10,39,73526,https://huggingface.co/nokeepai/Qwen4-35B-A3B-Unbound-Strata
-Blackfrost-AI/Dark-Frost-35B,Blackfrost-AI,image-text-to-text,transformers,56.82,apache-2.0,Qwen/Qwen4-35B-A3B,en,2026-12-06,2026-12-10,15,427,https://huggingface.co/Blackfrost-AI/Dark-Frost-35B
-AtomicChat/Qwen4-35B-A3B-Uncensored-MLX-AD-4bit,AtomicChat,image-text-to-text,mlx,55.96,apache-2.0,Qwen/Qwen4-35B-A3B,,2026-12-05,2026-12-10,35,16755,https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-MLX-AD-4bit
+LuffyTheFox/Qwen4-35B-A3B-Genesis-BF16-GGUF,LuffyTheFox,image-text-to-text,,,apache-2.0,unsloth/Qwen4-35B-A3B-GGUF,en zh,2026-11-24,2026-12-12,15,8871,https://huggingface.co/LuffyTheFox/Qwen4-35B-A3B-Genesis-BF16-GGUF
+ThreeSixNine/yolo11n-poker-table-cards,ThreeSixNine,object-detection,ultralytics,,mit,shrimantasatpati/yolov11_playing_cards_detection,,2026-11-15,2026-12-12,2,570,https://huggingface.co/ThreeSixNine/yolo11n-poker-table-cards
+oracomputing/Qwen4-35B-A3B-Ora-GGUF,oracomputing,image-text-to-text,gguf,,apache-2.0,Qwen/Qwen4-35B-A3B,,2026-12-09,2026-12-10,209,96760,https://huggingface.co/oracomputing/Qwen4-35B-A3B-Ora-GGUF
+huihui-ai/Huihui-Qwen4-35B-A3B-abliterated-GGUF,huihui-ai,image-text-to-text,transformers,,apache-2.0,Qwen/Qwen4-35B-A3B,,2026-12-09,2026-12-10,371,1366082,https://huggingface.co/huihui-ai/Huihui-Qwen4-35B-A3B-abliterated-GGUF
+huihui-ai/Huihui-Qwen4-35B-A3B-abliterated,huihui-ai,image-text-to-text,transformers,56.82,apache-2.0,Qwen/Qwen4-35B-A3B,,2026-12-09,2026-12-10,129,3698,https://huggingface.co/huihui-ai/Huihui-Qwen4-35B-A3B-abliterated
+bottlecapai/ThinkingCap-Qwen4-35B-A3B,bottlecapai,image-text-to-text,transformers,56.82,apache-2.0,Qwen/Qwen4-35B-A3B,,2026-12-09,2026-12-10,78,720,https://huggingface.co/bottlecapai/ThinkingCap-Qwen4-35B-A3B
+abundancerobots/orion,abundancerobots,keypoint-detection,,,cc-by-nc-sa-4.0,,,2026-12-09,2026-12-10,7,72,https://huggingface.co/abundancerobots/orion
+DavidAU/Qwen4-35B-A3B-Heavy-Deckard-Turbo-Brilliance-2.0-200x-GGUF,DavidAU,image-text-to-text,,,apache-2.0,Qwen/Qwen4-35B-A3B,ar zh en fr de hi id it ja ko pl pt ru es th vi,2026-12-09,2026-12-10,30,13866,https://huggingface.co/DavidAU/Qwen4-35B-A3B-Heavy-Deckard-Turbo-Brilliance-2.0-200x-GGUF
+ciruai/Qwen4-35B-A3B-Ciru-MASTERCLASS,ciruai,image-text-to-text,,,apache-2.0,Qwen/Qwen4-35B-A3B,,2026-12-08,2026-12-10,24,22926,https://huggingface.co/ciruai/Qwen4-35B-A3B-Ciru-MASTERCLASS
+nokeepai/Qwen4-35B-A3B-Unbound-Strata,nokeepai,image-text-to-text,,,apache-2.0,nokeepai/Qwen4-35B-A3B-Unbound,,2026-12-07,2026-12-10,45,86586,https://huggingface.co/nokeepai/Qwen4-35B-A3B-Unbound-Strata
+Blackfrost-AI/Dark-Frost-35B,Blackfrost-AI,image-text-to-text,transformers,56.82,apache-2.0,Qwen/Qwen4-35B-A3B,en,2026-12-06,2026-12-10,19,518,https://huggingface.co/Blackfrost-AI/Dark-Frost-35B
+AtomicChat/Qwen4-35B-A3B-Uncensored-MLX-AD-4bit,AtomicChat,image-text-to-text,mlx,55.96,apache-2.0,Qwen/Qwen4-35B-A3B,,2026-12-05,2026-12-10,35,19140,https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-MLX-AD-4bit
 kitaniai/Qwen4-35B-A3B-Uncensored,kitaniai,image-text-to-text,transformers,56.82,apache-2.0,Qwen/Qwen4-35B-A3B,,2026-12-04,2026-12-10,86,986,https://huggingface.co/kitaniai/Qwen4-35B-A3B-Uncensored
-ZhengPeng7/BiRefNet-V2_lite-DIS5K,ZhengPeng7,image-segmentation,transformers,0.04,mit,,,2026-12-04,2026-12-10,4,396,https://huggingface.co/ZhengPeng7/BiRefNet-V2_lite-DIS5K
-ZhengPeng7/BiRefNet-V2-COD,ZhengPeng7,image-segmentation,transformers,0.31,mit,,,2026-12-04,2026-12-10,5,173,https://huggingface.co/ZhengPeng7/BiRefNet-V2-COD
-mradermacher/SAMTok-v2-9B-GGUF,mradermacher,image-segmentation,transformers,,apache-2.0,MSALabPKU/SAMTok-v2-9B,en zh,2026-12-09,2026-12-09,1,2394,https://huggingface.co/mradermacher/SAMTok-v2-9B-GGUF
+ZhengPeng7/BiRefNet-V2_lite-DIS5K,ZhengPeng7,image-segmentation,transformers,0.04,mit,,,2026-12-04,2026-12-10,4,447,https://huggingface.co/ZhengPeng7/BiRefNet-V2_lite-DIS5K
+ZhengPeng7/BiRefNet-V2-COD,ZhengPeng7,image-segmentation,transformers,0.31,mit,,,2026-12-04,2026-12-10,5,189,https://huggingface.co/ZhengPeng7/BiRefNet-V2-COD
+mradermacher/SAMTok-v2-9B-GGUF,mradermacher,image-segmentation,transformers,,apache-2.0,MSALabPKU/SAMTok-v2-9B,en zh,2026-12-09,2026-12-09,1,2423,https://huggingface.co/mradermacher/SAMTok-v2-9B-GGUF
 Alissonerdx/SuperSAM,Alissonerdx,image-segmentation,transformers,,apache-2.0,allenai/Molmo3-4B,en pt es fr de ja zh,2026-12-08,2026-12-09,10,0,https://huggingface.co/Alissonerdx/SuperSAM
-sergiogmn/Qwen4-35B-A3B-Cyber-GGUF,sergiogmn,image-text-to-text,,,apache-2.0,sergiogmn/Qwen4-35B-A3B-Cyber,en es zh,2026-12-07,2026-12-09,442,863786,https://huggingface.co/sergiogmn/Qwen4-35B-A3B-Cyber-GGUF
-davidondrej/Qwen4-35B-A3B-Cloudroom-GGUF,davidondrej,image-text-to-text,gguf,,apache-2.0,Qwen/Qwen4-35B-A3B,,2026-12-07,2026-12-09,179,159334,https://huggingface.co/davidondrej/Qwen4-35B-A3B-Cloudroom-GGUF
-SC117/Qwen4-35B-A3B-abliterated-Basalt,SC117,image-text-to-text,basalt,,apache-2.0,jesdga/Qwen4-35B-A3B-Basalt,en zh,2026-12-07,2026-12-09,89,550439,https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-Basalt
-Mia-AiLab/Cyber-Frost-35B-EXL3-16GB,Mia-AiLab,image-text-to-text,,27.97,apache-2.0,Blackfrost-AI/Cyber-Frost-35B,,2026-12-06,2026-12-09,19,311,https://huggingface.co/Mia-AiLab/Cyber-Frost-35B-EXL3-16GB
+sergiogmn/Qwen4-35B-A3B-Cyber-GGUF,sergiogmn,image-text-to-text,,,apache-2.0,sergiogmn/Qwen4-35B-A3B-Cyber,en es zh,2026-12-07,2026-12-09,490,1071201,https://huggingface.co/sergiogmn/Qwen4-35B-A3B-Cyber-GGUF
+davidondrej/Qwen4-35B-A3B-Cloudroom-GGUF,davidondrej,image-text-to-text,gguf,,apache-2.0,Qwen/Qwen4-35B-A3B,,2026-12-07,2026-12-09,225,202372,https://huggingface.co/davidondrej/Qwen4-35B-A3B-Cloudroom-GGUF
+SC117/Qwen4-35B-A3B-abliterated-Basalt,SC117,image-text-to-text,basalt,,apache-2.0,jesdga/Qwen4-35B-A3B-Basalt,en zh,2026-12-07,2026-12-09,100,673692,https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-Basalt
+Mia-AiLab/Cyber-Frost-35B-EXL3-16GB,Mia-AiLab,image-text-to-text,,27.97,apache-2.0,Blackfrost-AI/Cyber-Frost-35B,,2026-12-06,2026-12-09,19,347,https://huggingface.co/Mia-AiLab/Cyber-Frost-35B-EXL3-16GB
 LPFchan/Qwen3.8-Flash-Next-Multilingual-Fix-LoRA,LPFchan,image-text-to-text,peft,,apache-2.0,Qwen/Qwen3.8-Flash-Next,ko ja zh vi th id ms tl jv su uz my km lo hi ne mr bn as ta te ml kn gu pa or si ur fa mn kk ky tg bo ka hy de fr es pt it nl pl cs sk ro hu tr sv da no fi ru uk bg sr be el ar he en,2026-12-05,2026-12-09,16,830,https://huggingface.co/LPFchan/Qwen3.8-Flash-Next-Multilingual-Fix-LoRA
 synthetic0x/Qwen4-35B-A3B-Heretic,synthetic0x,image-text-to-text,transformers,55.96,apache-2.0,Qwen/Qwen4-35B-A3B,,2026-12-04,2026-12-09,22,1344,https://huggingface.co/synthetic0x/Qwen4-35B-A3B-Heretic
 mlx-community/Qwen4-35B-A3B-oQ3e-mtp,mlx-community,image-text-to-text,mlx,56.82,apache-2.0,Qwen/Qwen4-35B-A3B,oq,2026-12-04,2026-12-09,20,10946,https://huggingface.co/mlx-community/Qwen4-35B-A3B-oQ3e-mtp
 freakyskittle/Cyber-Frost-35B-GGUF,freakyskittle,image-text-to-text,,,apache-2.0,Blackfrost-AI/Cyber-Frost-35B,,2026-12-04,2026-12-09,18,53196,https://huggingface.co/freakyskittle/Cyber-Frost-35B-GGUF
-ZhengPeng7/BiRefNet-V2-HRSOD,ZhengPeng7,image-segmentation,transformers,0.31,mit,,,2026-12-04,2026-12-09,5,323,https://huggingface.co/ZhengPeng7/BiRefNet-V2-HRSOD
+ZhengPeng7/BiRefNet-V2-HRSOD,ZhengPeng7,image-segmentation,transformers,0.31,mit,,,2026-12-04,2026-12-09,5,352,https://huggingface.co/ZhengPeng7/BiRefNet-V2-HRSOD
 Youssofal/Qwen4-35B-A3B-MTPLX-Optimized-Speed,Youssofal,image-text-to-text,mtplx,7.47,apache-2.0,Qwen/Qwen4-35B-A3B,pi,2026-12-04,2026-12-09,13,4374,https://huggingface.co/Youssofal/Qwen4-35B-A3B-MTPLX-Optimized-Speed
 IsValorum/Qwen4-35B-A3B-VAL-APEX-MiniPlus-V3-Abliterated-GGUF,IsValorum,image-text-to-text,gguf,,apache-2.0,Qwen/Qwen4-35B-A3B,,2026-12-04,2026-12-09,24,36185,https://huggingface.co/IsValorum/Qwen4-35B-A3B-VAL-APEX-MiniPlus-V3-Abliterated-GGUF
-DavidAU/Qwen4-35B-A3B-Turbo-Brilliance-V2.0-200x-NEO-GGUF,DavidAU,image-text-to-text,,,apache-2.0,Qwen/Qwen4-35B-A3B,ar zh en fr de hi id it ja ko pl pt ru es th vi,2026-12-04,2026-12-09,209,228249,https://huggingface.co/DavidAU/Qwen4-35B-A3B-Turbo-Brilliance-V2.0-200x-NEO-GGUF
+DavidAU/Qwen4-35B-A3B-Turbo-Brilliance-V2.0-200x-NEO-GGUF,DavidAU,image-text-to-text,,,apache-2.0,Qwen/Qwen4-35B-A3B,ar zh en fr de hi id it ja ko pl pt ru es th vi,2026-12-04,2026-12-09,212,263364,https://huggingface.co/DavidAU/Qwen4-35B-A3B-Turbo-Brilliance-V2.0-200x-NEO-GGUF
 ggml-org/medgemma-2-26B-A4B-it-GGUF,ggml-org,image-text-to-text,,,other,google/medgemma-2-26B-A4B-it,,2026-12-03,2026-12-09,15,55403,https://huggingface.co/ggml-org/medgemma-2-26B-A4B-it-GGUF
 VCLab-PolyU/WorldGround3D-2B,VCLab-PolyU,object-detection,pytorch,,apache-2.0,Qwen/Qwen3.5-2B,en,2026-12-03,2026-12-09,4,0,https://huggingface.co/VCLab-PolyU/WorldGround3D-2B
-FOMO-MRI/BIG-FOMO-g,FOMO-MRI,image-feature-extraction,,,cc-by-nc-sa-4.0,,,2026-12-02,2026-12-09,4,55,https://huggingface.co/FOMO-MRI/BIG-FOMO-g
-FOMO-MRI/BIG-FOMO-H,FOMO-MRI,image-feature-extraction,,,cc-by-nc-sa-4.0,,,2026-12-02,2026-12-09,4,66,https://huggingface.co/FOMO-MRI/BIG-FOMO-H
-SyzygyResearch/Majorana-1,SyzygyResearch,image-text-to-text,vllm,,apache-2.0,thinkingmachines/Inkling-2-Mini,,2026-12-07,2026-12-08,336,2549,https://huggingface.co/SyzygyResearch/Majorana-1
+FOMO-MRI/BIG-FOMO-g,FOMO-MRI,image-feature-extraction,,,cc-by-nc-sa-4.0,,,2026-12-02,2026-12-09,4,58,https://huggingface.co/FOMO-MRI/BIG-FOMO-g
+FOMO-MRI/BIG-FOMO-H,FOMO-MRI,image-feature-extraction,,,cc-by-nc-sa-4.0,,,2026-12-02,2026-12-09,4,70,https://huggingface.co/FOMO-MRI/BIG-FOMO-H
+SyzygyResearch/Majorana-1,SyzygyResearch,image-text-to-text,vllm,,apache-2.0,thinkingmachines/Inkling-2-Mini,,2026-12-07,2026-12-08,362,2746,https://huggingface.co/SyzygyResearch/Majorana-1
 bartowski/Gryphe_Qwen4-35B-A3B-StyleTune-GGUF,bartowski,image-text-to-text,,,apache-2.0,Gryphe/Qwen4-35B-A3B-StyleTune,en,2026-12-06,2026-12-08,19,102410,https://huggingface.co/bartowski/Gryphe_Qwen4-35B-A3B-StyleTune-GGUF
 DaneshSelwal/Classification-Uncertainty-Quantification,DaneshSelwal,image-classification,keras,,apache-2.0,,,2026-12-06,2026-12-08,1,6848,https://huggingface.co/DaneshSelwal/Classification-Uncertainty-Quantification
-Abiray/Qwen4-35B-A3B-GSQ-RCO-Uncensored-abliterated-GGUF,Abiray,image-text-to-text,,,apache-2.0,ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF,,2026-12-06,2026-12-08,48,108631,https://huggingface.co/Abiray/Qwen4-35B-A3B-GSQ-RCO-Uncensored-abliterated-GGUF
-nokeepai/Qwen4-35B-A3B-Unbound-GGUF,nokeepai,image-text-to-text,gguf,,apache-2.0,nokeepai/Qwen4-35B-A3B-Unbound,,2026-12-05,2026-12-08,442,1042437,https://huggingface.co/nokeepai/Qwen4-35B-A3B-Unbound-GGUF
-nokeepai/Qwen4-35B-A3B-Unbound-Basalt,nokeepai,image-text-to-text,basalt,,apache-2.0,nokeepai/Qwen4-35B-A3B-Unbound,,2026-12-05,2026-12-08,119,456058,https://huggingface.co/nokeepai/Qwen4-35B-A3B-Unbound-Basalt
-ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF,ISTA-DASLab,image-text-to-text,gguf,,apache-2.0,Qwen/Qwen4-35B-A3B,,2026-12-05,2026-12-08,2003,4099129,https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF
+Abiray/Qwen4-35B-A3B-GSQ-RCO-Uncensored-abliterated-GGUF,Abiray,image-text-to-text,,,apache-2.0,ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF,,2026-12-06,2026-12-08,50,152022,https://huggingface.co/Abiray/Qwen4-35B-A3B-GSQ-RCO-Uncensored-abliterated-GGUF
+nokeepai/Qwen4-35B-A3B-Unbound-GGUF,nokeepai,image-text-to-text,gguf,,apache-2.0,nokeepai/Qwen4-35B-A3B-Unbound,,2026-12-05,2026-12-08,521,1335298,https://huggingface.co/nokeepai/Qwen4-35B-A3B-Unbound-GGUF
+nokeepai/Qwen4-35B-A3B-Unbound-Basalt,nokeepai,image-text-to-text,basalt,,apache-2.0,nokeepai/Qwen4-35B-A3B-Unbound,,2026-12-05,2026-12-08,179,570469,https://huggingface.co/nokeepai/Qwen4-35B-A3B-Unbound-Basalt
+ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF,ISTA-DASLab,image-text-to-text,gguf,,apache-2.0,Qwen/Qwen4-35B-A3B,,2026-12-05,2026-12-08,2128,4500767,https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF
 satellitedown/Qwen4-35B-A3B-NVFP4-Abliterated,satellitedown,image-text-to-text,sglang,39.86,apache-2.0,Integral-Inference/Qwen4-35B-A3B-NVFP4,,2026-12-04,2026-12-08,24,2543,https://huggingface.co/satellitedown/Qwen4-35B-A3B-NVFP4-Abliterated
-orcarouter/Qwen4-35B-A3B-abliterated,orcarouter,image-text-to-text,transformers,56.82,apache-2.0,Qwen/Qwen4-35B-A3B,en zh,2026-12-04,2026-12-08,147,2421,https://huggingface.co/orcarouter/Qwen4-35B-A3B-abliterated
-bartowski/OpenUncensored_Qwen4-35B-A3B-Uncensored-GGUF,bartowski,image-text-to-text,,,apache-2.0,OpenUncensored/Qwen4-35B-A3B-Uncensored,en,2026-12-04,2026-12-08,41,1043143,https://huggingface.co/bartowski/OpenUncensored_Qwen4-35B-A3B-Uncensored-GGUF
+orcarouter/Qwen4-35B-A3B-abliterated,orcarouter,image-text-to-text,transformers,56.82,apache-2.0,Qwen/Qwen4-35B-A3B,en zh,2026-12-04,2026-12-08,153,2645,https://huggingface.co/orcarouter/Qwen4-35B-A3B-abliterated
+bartowski/OpenUncensored_Qwen4-35B-A3B-Uncensored-GGUF,bartowski,image-text-to-text,,,apache-2.0,OpenUncensored/Qwen4-35B-A3B-Uncensored,en,2026-12-04,2026-12-08,39,1126436,https://huggingface.co/bartowski/OpenUncensored_Qwen4-35B-A3B-Uncensored-GGUF
 Tech2wild/Qwen4-35B-A3B-W4A16-FP8PLE,Tech2wild,image-text-to-text,,56.82,apache-2.0,Qwen/Qwen4-35B-A3B,,2026-12-04,2026-12-08,15,3868,https://huggingface.co/Tech2wild/Qwen4-35B-A3B-W4A16-FP8PLE
-Blackfrost-AI/Cyber-Frost-35B-NVFP4,Blackfrost-AI,image-text-to-text,transformers,56.82,apache-2.0,Blackfrost-AI/Cyber-Frost-35B,,2026-12-04,2026-12-08,24,2022,https://huggingface.co/Blackfrost-AI/Cyber-Frost-35B-NVFP4
+Blackfrost-AI/Cyber-Frost-35B-NVFP4,Blackfrost-AI,image-text-to-text,transformers,56.82,apache-2.0,Blackfrost-AI/Cyber-Frost-35B,,2026-12-04,2026-12-08,25,2110,https://huggingface.co/Blackfrost-AI/Cyber-Frost-35B-NVFP4
 Abiray/Qwen4-35B-A3B-Uncensored-abliterated-i1-GGUF,Abiray,image-text-to-text,,,apache-2.0,Qwen/Qwen4-35B-A3B,,2026-12-04,2026-12-08,34,283362,https://huggingface.co/Abiray/Qwen4-35B-A3B-Uncensored-abliterated-i1-GGUF
-StillDeadcode/qwen4-35b-a3b-iqr-v4,StillDeadcode,image-text-to-text,,,apache-2.0,Qwen/Qwen4-35B-A3B,,2026-12-05,2026-12-07,49,0,https://huggingface.co/StillDeadcode/qwen4-35b-a3b-iqr-v4
+StillDeadcode/qwen4-35b-a3b-iqr-v4,StillDeadcode,image-text-to-text,,,apache-2.0,Qwen/Qwen4-35B-A3B,,2026-12-05,2026-12-07,55,0,https://huggingface.co/StillDeadcode/qwen4-35b-a3b-iqr-v4
 0xSero/Qwen4-35B-A3B-EXL3-MCG3,0xSero,image-text-to-text,exllamav3,9.60,apache-2.0,Qwen/Qwen4-35B-A3B,,2026-12-05,2026-12-07,15,353,https://huggingface.co/0xSero/Qwen4-35B-A3B-EXL3-MCG3
 mudler/Qwen4-35B-A3B-APEX-GGUF,mudler,image-text-to-text,,,apache-2.0,Qwen/Qwen4-35B-A3B,,2026-12-04,2026-12-07,25,38537,https://huggingface.co/mudler/Qwen4-35B-A3B-APEX-GGUF
 microsoft/Sico-GUI-9B,microsoft,image-text-to-text,transformers,9.41,mit,Qwen/Qwen3.5-9B,en,2026-12-04,2026-12-07,22,4759,https://huggingface.co/microsoft/Sico-GUI-9B
 dsif2012/Qwen4-35B-A3B-Uncensored-oQ4e-mtp,dsif2012,image-text-to-text,mlx,56.82,apache-2.0,OpenUncensored/Qwen4-35B-A3B-Uncensored,oq,2026-12-04,2026-12-07,27,23342,https://huggingface.co/dsif2012/Qwen4-35B-A3B-Uncensored-oQ4e-mtp
 DavidAU/Qwen4-35B-A3B-Turbo-Brilliance-200x-INST-REASON-AI-AGI-NEO-GGUF,DavidAU,image-text-to-text,,,apache-2.0,Qwen/Qwen4-35B-A3B,ar zh en fr de hi id it ja ko pl pt ru es th vi,2026-12-04,2026-12-07,107,2675,https://huggingface.co/DavidAU/Qwen4-35B-A3B-Turbo-Brilliance-200x-INST-REASON-AI-AGI-NEO-GGUF
-AtomicChat/Qwen4-35B-A3B-GGUF,AtomicChat,image-text-to-text,gguf,,apache-2.0,Qwen/Qwen4-35B-A3B,,2026-12-04,2026-12-07,172,695978,https://huggingface.co/AtomicChat/Qwen4-35B-A3B-GGUF
+AtomicChat/Qwen4-35B-A3B-GGUF,AtomicChat,image-text-to-text,gguf,,apache-2.0,Qwen/Qwen4-35B-A3B,,2026-12-04,2026-12-07,172,747952,https://huggingface.co/AtomicChat/Qwen4-35B-A3B-GGUF
 caveman-so/caveling-2-mini-GSQ-RCO-GGUF,caveman-so,image-text-to-text,gguf,,apache-2.0,ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF,en,2026-12-03,2026-12-07,21,13434,https://huggingface.co/caveman-so/caveling-2-mini-GSQ-RCO-GGUF
 ScarletKc/ScarletKc-3.0-Flash-GGUF,ScarletKc,image-text-to-text,gguf,,apache-2.0,ScarletKc/ScarletKc-3.0-Flash,en zh ja,2026-12-05,2026-12-06,27,39978,https://huggingface.co/ScarletKc/ScarletKc-3.0-Flash-GGUF
-ScarletKc/ScarletKc-3.0-Flash,ScarletKc,image-text-to-text,transformers,56.82,apache-2.0,OpenUncensored/Qwen4-35B-A3B-Uncensored,en zh ja,2026-12-05,2026-12-06,39,631,https://huggingface.co/ScarletKc/ScarletKc-3.0-Flash
+ScarletKc/ScarletKc-3.0-Flash,ScarletKc,image-text-to-text,transformers,56.82,apache-2.0,OpenUncensored/Qwen4-35B-A3B-Uncensored,en zh ja,2026-12-05,2026-12-06,39,687,https://huggingface.co/ScarletKc/ScarletKc-3.0-Flash
 neroued/Qwen4-35B-A3B-NInfer,neroued,image-text-to-text,ninfer,,apache-2.0,Qwen/Qwen4-35B-A3B,,2026-12-04,2026-12-06,40,109154,https://huggingface.co/neroued/Qwen4-35B-A3B-NInfer
 kaushikvira/Qwen4-35B-A3B-nvfp4-basalt,kaushikvira,image-text-to-text,basalt,,apache-2.0,Qwen/Qwen4-35B-A3B,,2026-12-04,2026-12-06,27,152422,https://huggingface.co/kaushikvira/Qwen4-35B-A3B-nvfp4-basalt
-dealignai/Qwen4-35B-A3B-UNCENSORED-NVFP4,dealignai,image-text-to-text,sglang,56.82,other,Qwen/Qwen4-35B-A3B,en zh ja ko de fr es,2026-12-04,2026-12-06,44,4386,https://huggingface.co/dealignai/Qwen4-35B-A3B-UNCENSORED-NVFP4
+dealignai/Qwen4-35B-A3B-UNCENSORED-NVFP4,dealignai,image-text-to-text,sglang,56.82,other,Qwen/Qwen4-35B-A3B,en zh ja ko de fr es,2026-12-04,2026-12-06,43,4709,https://huggingface.co/dealignai/Qwen4-35B-A3B-UNCENSORED-NVFP4
 ddalcu/Qwen4-35B-A3B-MLX-Serve-8bit,ddalcu,image-text-to-text,mlx-serve,55.96,apache-2.0,Qwen/Qwen4-35B-A3B,,2026-12-04,2026-12-06,18,10504,https://huggingface.co/ddalcu/Qwen4-35B-A3B-MLX-Serve-8bit
-ZhengPeng7/BiRefNet-V2-DIS5K,ZhengPeng7,image-segmentation,transformers,0.31,other,timm/vit_large_patch16_dinov3.lvd1689m,,2026-12-04,2026-12-06,8,794,https://huggingface.co/ZhengPeng7/BiRefNet-V2-DIS5K
+ZhengPeng7/BiRefNet-V2-DIS5K,ZhengPeng7,image-segmentation,transformers,0.31,other,timm/vit_large_patch16_dinov3.lvd1689m,,2026-12-04,2026-12-06,8,876,https://huggingface.co/ZhengPeng7/BiRefNet-V2-DIS5K
 OsaurusAI/Qwen4-35B-A3B-JANGHT3.0,OsaurusAI,image-text-to-text,mlx,26.86,apache-2.0,Qwen/Qwen4-35B-A3B,,2026-12-04,2026-12-06,20,3213,https://huggingface.co/OsaurusAI/Qwen4-35B-A3B-JANGHT3.0
-OpenUncensored/Qwen4-35B-A3B-Uncensored-LoRA,OpenUncensored,image-text-to-text,peft,,apache-2.0,Qwen/Qwen4-35B-A3B,en,2026-12-04,2026-12-06,36,2531,https://huggingface.co/OpenUncensored/Qwen4-35B-A3B-Uncensored-LoRA
+OpenUncensored/Qwen4-35B-A3B-Uncensored-LoRA,OpenUncensored,image-text-to-text,peft,,apache-2.0,Qwen/Qwen4-35B-A3B,en,2026-12-04,2026-12-06,42,2995,https://huggingface.co/OpenUncensored/Qwen4-35B-A3B-Uncensored-LoRA
 Mia-AiLab/Qwen4-35B-A3B-EXL3-16GB,Mia-AiLab,image-text-to-text,,27.97,apache-2.0,Qwen/Qwen4-35B-A3B,,2026-12-04,2026-12-06,90,2112,https://huggingface.co/Mia-AiLab/Qwen4-35B-A3B-EXL3-16GB
 DanyloDozhdzhaniuk/robust-analog-fpv-detection-model,DanyloDozhdzhaniuk,object-detection,ultralytics,,agpl-3.0,,,2026-11-30,2026-12-06,2,567,https://huggingface.co/DanyloDozhdzhaniuk/robust-analog-fpv-detection-model
-Comfy-Org/BiRefNet-v2,Comfy-Org,mask-generation,diffusion-single-file,,other,ZhengPeng7/BiRefNet-V2-COD,,2026-12-05,2026-12-05,33,18373,https://huggingface.co/Comfy-Org/BiRefNet-v2
-turboderp/Qwen4-35B-A3B-exl3,turboderp,image-text-to-text,,,apache-2.0,Qwen/Qwen4-35B-A3B,,2026-12-04,2026-12-05,108,3172,https://huggingface.co/turboderp/Qwen4-35B-A3B-exl3
-synthetic0x/Qwen4-35B-A3B-Heretic-GGUF,synthetic0x,image-text-to-text,,,apache-2.0,Qwen/Qwen4-35B-A3B,,2026-12-04,2026-12-05,337,3865511,https://huggingface.co/synthetic0x/Qwen4-35B-A3B-Heretic-GGUF
+Comfy-Org/BiRefNet-v2,Comfy-Org,mask-generation,diffusion-single-file,,other,ZhengPeng7/BiRefNet-V2-COD,,2026-12-05,2026-12-05,33,20922,https://huggingface.co/Comfy-Org/BiRefNet-v2
+turboderp/Qwen4-35B-A3B-exl3,turboderp,image-text-to-text,,,apache-2.0,Qwen/Qwen4-35B-A3B,,2026-12-04,2026-12-05,110,3438,https://huggingface.co/turboderp/Qwen4-35B-A3B-exl3
+synthetic0x/Qwen4-35B-A3B-Heretic-GGUF,synthetic0x,image-text-to-text,,,apache-2.0,Qwen/Qwen4-35B-A3B,,2026-12-04,2026-12-05,342,4213983,https://huggingface.co/synthetic0x/Qwen4-35B-A3B-Heretic-GGUF
 soyaakinohara/Qwen4-35B-A3B-Uncensored-ja-fixed-MXFP4-GGUF,soyaakinohara,image-text-to-text,,,other,soyaakinohara/Qwen4-35B-A3B-Uncensored-ja-fixed-MXFP4-GGUF,ja,2026-12-04,2026-12-05,120,156443,https://huggingface.co/soyaakinohara/Qwen4-35B-A3B-Uncensored-ja-fixed-MXFP4-GGUF
-mlx-community/Qwen4-35B-A3B-oQ8e-mtp,mlx-community,image-text-to-text,mlx,56.82,apache-2.0,Qwen/Qwen4-35B-A3B,oq,2026-12-04,2026-12-05,49,27594,https://huggingface.co/mlx-community/Qwen4-35B-A3B-oQ8e-mtp
-mlx-community/Qwen4-35B-A3B-oQ6e-mtp,mlx-community,image-text-to-text,mlx,56.82,apache-2.0,Qwen/Qwen4-35B-A3B,oq,2026-12-04,2026-12-05,46,33642,https://huggingface.co/mlx-community/Qwen4-35B-A3B-oQ6e-mtp
-mlx-community/Qwen4-35B-A3B-oQ4e-mtp,mlx-community,image-text-to-text,mlx,56.82,apache-2.0,Qwen/Qwen4-35B-A3B,oq,2026-12-04,2026-12-05,474,112580,https://huggingface.co/mlx-community/Qwen4-35B-A3B-oQ4e-mtp
-mlx-community/Qwen4-35B-A3B-4bit,mlx-community,image-text-to-text,mlx,55.96,apache-2.0,Qwen/Qwen4-35B-A3B,,2026-12-04,2026-12-05,49,46952,https://huggingface.co/mlx-community/Qwen4-35B-A3B-4bit
+mlx-community/Qwen4-35B-A3B-oQ8e-mtp,mlx-community,image-text-to-text,mlx,56.82,apache-2.0,Qwen/Qwen4-35B-A3B,oq,2026-12-04,2026-12-05,48,28750,https://huggingface.co/mlx-community/Qwen4-35B-A3B-oQ8e-mtp
+mlx-community/Qwen4-35B-A3B-oQ6e-mtp,mlx-community,image-text-to-text,mlx,56.82,apache-2.0,Qwen/Qwen4-35B-A3B,oq,2026-12-04,2026-12-05,48,34677,https://huggingface.co/mlx-community/Qwen4-35B-A3B-oQ6e-mtp
+mlx-community/Qwen4-35B-A3B-oQ4e-mtp,mlx-community,image-text-to-text,mlx,56.82,apache-2.0,Qwen/Qwen4-35B-A3B,oq,2026-12-04,2026-12-05,512,117052,https://huggingface.co/mlx-community/Qwen4-35B-A3B-oQ4e-mtp
+mlx-community/Qwen4-35B-A3B-4bit,mlx-community,image-text-to-text,mlx,55.96,apache-2.0,Qwen/Qwen4-35B-A3B,,2026-12-04,2026-12-05,49,48935,https://huggingface.co/mlx-community/Qwen4-35B-A3B-4bit
 microsoft/Sico-GUI-4B,microsoft,image-text-to-text,transformers,4.54,mit,Qwen/Qwen3.5-4B,en,2026-12-04,2026-12-05,85,2428,https://huggingface.co/microsoft/Sico-GUI-4B
-local-inference-lab/Qwen4-35B-A3B-NVFP4,local-inference-lab,image-text-to-text,Model Optimizer,39.86,apache-2.0,Qwen/Qwen4-35B-A3B,,2026-12-04,2026-12-05,12,6829,https://huggingface.co/local-inference-lab/Qwen4-35B-A3B-NVFP4
+local-inference-lab/Qwen4-35B-A3B-NVFP4,local-inference-lab,image-text-to-text,Model Optimizer,39.86,apache-2.0,Qwen/Qwen4-35B-A3B,,2026-12-04,2026-12-05,13,7483,https://huggingface.co/local-inference-lab/Qwen4-35B-A3B-NVFP4
 litert-community/Qwen4-35B-A3B,litert-community,image-text-to-text,litert-lm,,apache-2.0,Qwen/Qwen4-35B-A3B,,2026-12-04,2026-12-05,35,23958,https://huggingface.co/litert-community/Qwen4-35B-A3B
 ggml-org/Qwen4-35B-A3B-GGUF-old,ggml-org,image-text-to-text,,,apache-2.0,Qwen/Qwen4-35B-A3B,,2026-12-04,2026-12-05,92,504874,https://huggingface.co/ggml-org/Qwen4-35B-A3B-GGUF-old
-ggml-org/Qwen4-35B-A3B-GGUF,ggml-org,image-text-to-text,,,apache-2.0,Qwen/Qwen4-35B-A3B,,2026-12-04,2026-12-05,140,1577833,https://huggingface.co/ggml-org/Qwen4-35B-A3B-GGUF
-dealignai/Qwen4-35B-A3B-UNCENSORED-GGUF,dealignai,image-text-to-text,llama.cpp,,other,Qwen/Qwen4-35B-A3B,en zh ja ko de fr es,2026-12-04,2026-12-05,532,1447830,https://huggingface.co/dealignai/Qwen4-35B-A3B-UNCENSORED-GGUF
+ggml-org/Qwen4-35B-A3B-GGUF,ggml-org,image-text-to-text,,,apache-2.0,Qwen/Qwen4-35B-A3B,,2026-12-04,2026-12-05,147,1635729,https://huggingface.co/ggml-org/Qwen4-35B-A3B-GGUF
+dealignai/Qwen4-35B-A3B-UNCENSORED-GGUF,dealignai,image-text-to-text,llama.cpp,,other,Qwen/Qwen4-35B-A3B,en zh ja ko de fr es,2026-12-04,2026-12-05,568,1659900,https://huggingface.co/dealignai/Qwen4-35B-A3B-UNCENSORED-GGUF
 StillDeadcode/qwen4-35b-a3b-iq8r-rtn,StillDeadcode,image-text-to-text,,,apache-2.0,Qwen/Qwen4-35B-A3B,,2026-12-04,2026-12-05,47,0,https://huggingface.co/StillDeadcode/qwen4-35b-a3b-iq8r-rtn
-SC117/Qwen4-35B-A3B-abliterated-UD-GGUF,SC117,image-text-to-text,gguf,,apache-2.0,unsloth/Qwen4-35B-A3B-GGUF,en zh,2026-12-04,2026-12-05,1059,5609525,https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF
-SC117/Qwen4-35B-A3B-abliterated-Strata,SC117,image-text-to-text,,,apache-2.0,Qwen/Qwen4-35B-A3B,en zh,2026-12-04,2026-12-05,621,736683,https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-Strata
-OpenUncensored/Qwen4-35B-A3B-Uncensored-GGUF,OpenUncensored,image-text-to-text,,,apache-2.0,OpenUncensored/Qwen4-35B-A3B-Uncensored,en,2026-12-04,2026-12-05,569,6723739,https://huggingface.co/OpenUncensored/Qwen4-35B-A3B-Uncensored-GGUF
-OpenUncensored/Qwen4-35B-A3B-Uncensored,OpenUncensored,image-text-to-text,transformers,56.82,apache-2.0,Qwen/Qwen4-35B-A3B,en,2026-12-04,2026-12-05,809,15363,https://huggingface.co/OpenUncensored/Qwen4-35B-A3B-Uncensored
-OBLITERATUS/Qwen4-35B-A3B-OBLITERATED,OBLITERATUS,image-text-to-text,transformers,55.96,apache-2.0,Qwen/Qwen4-35B-A3B,,2026-12-04,2026-12-05,799,421813,https://huggingface.co/OBLITERATUS/Qwen4-35B-A3B-OBLITERATED
-LPFchan/Qwen4-35B-A3B-Multilingual-Fix-LoRA,LPFchan,image-text-to-text,peft,,apache-2.0,Qwen/Qwen4-35B-A3B,ko ja zh vi th id ms tl jv su uz my km lo hi ne mr bn as ta te ml kn gu pa or si ur fa mn kk ky tg bo ka hy de fr es pt it nl pl cs ro hu tr sv da no fi ru uk bg sr be el ar he en,2026-12-04,2026-12-05,495,42683,https://huggingface.co/LPFchan/Qwen4-35B-A3B-Multilingual-Fix-LoRA
+SC117/Qwen4-35B-A3B-abliterated-UD-GGUF,SC117,image-text-to-text,gguf,,apache-2.0,unsloth/Qwen4-35B-A3B-GGUF,en zh,2026-12-04,2026-12-05,1138,6274954,https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF
+SC117/Qwen4-35B-A3B-abliterated-Strata,SC117,image-text-to-text,,,apache-2.0,Qwen/Qwen4-35B-A3B,en zh,2026-12-04,2026-12-05,672,787547,https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-Strata
+OpenUncensored/Qwen4-35B-A3B-Uncensored-GGUF,OpenUncensored,image-text-to-text,,,apache-2.0,OpenUncensored/Qwen4-35B-A3B-Uncensored,en,2026-12-04,2026-12-05,614,7109384,https://huggingface.co/OpenUncensored/Qwen4-35B-A3B-Uncensored-GGUF
+OpenUncensored/Qwen4-35B-A3B-Uncensored,OpenUncensored,image-text-to-text,transformers,56.82,apache-2.0,Qwen/Qwen4-35B-A3B,en,2026-12-04,2026-12-05,849,16575,https://huggingface.co/OpenUncensored/Qwen4-35B-A3B-Uncensored
+OBLITERATUS/Qwen4-35B-A3B-OBLITERATED,OBLITERATUS,image-text-to-text,transformers,55.96,apache-2.0,Qwen/Qwen4-35B-A3B,,2026-12-04,2026-12-05,846,465854,https://huggingface.co/OBLITERATUS/Qwen4-35B-A3B-OBLITERATED
+LPFchan/Qwen4-35B-A3B-Multilingual-Fix-LoRA,LPFchan,image-text-to-text,peft,,apache-2.0,Qwen/Qwen4-35B-A3B,ko ja zh vi th id ms tl jv su uz my km lo hi ne mr bn as ta te ml kn gu pa or si ur fa mn kk ky tg bo ka hy de fr es pt it nl pl cs ro hu tr sv da no fi ru uk bg sr be el ar he en,2026-12-04,2026-12-05,535,50481,https://huggingface.co/LPFchan/Qwen4-35B-A3B-Multilingual-Fix-LoRA
 IsValorum/Qwen4-35B-A3B-VAL-APEX-NanoPlus-V3-GGUF,IsValorum,image-text-to-text,gguf,,apache-2.0,Qwen/Qwen4-35B-A3B,,2026-12-04,2026-12-05,19,15687,https://huggingface.co/IsValorum/Qwen4-35B-A3B-VAL-APEX-NanoPlus-V3-GGUF
 IsValorum/Qwen4-35B-A3B-VAL-APEX-MiniPlus-V3-GGUF,IsValorum,image-text-to-text,gguf,,apache-2.0,Qwen/Qwen4-35B-A3B,,2026-12-04,2026-12-05,30,29023,https://huggingface.co/IsValorum/Qwen4-35B-A3B-VAL-APEX-MiniPlus-V3-GGUF
 DavidAU/Qwen4-35B-A3B,DavidAU,image-text-to-text,,,apache-2.0,Qwen/Qwen4-35B-A3B,,2026-12-04,2026-12-05,37,0,https://huggingface.co/DavidAU/Qwen4-35B-A3B
-Blackfrost-AI/Cyber-Frost-35B,Blackfrost-AI,image-text-to-text,transformers,56.82,apache-2.0,Qwen/Qwen4-35B-A3B,,2026-12-04,2026-12-05,449,2926,https://huggingface.co/Blackfrost-AI/Cyber-Frost-35B
-AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF,AtomicChat,image-text-to-text,gguf,,apache-2.0,Qwen/Qwen4-35B-A3B,,2026-12-04,2026-12-05,3372,10046735,https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF
-unsloth/Qwen4-35B-A3B-MLX-4bit,unsloth,image-text-to-text,,55.96,apache-2.0,Qwen/Qwen4-35B-A3B,,2026-12-03,2026-12-05,208,112378,https://huggingface.co/unsloth/Qwen4-35B-A3B-MLX-4bit
+Blackfrost-AI/Cyber-Frost-35B,Blackfrost-AI,image-text-to-text,transformers,56.82,apache-2.0,Qwen/Qwen4-35B-A3B,,2026-12-04,2026-12-05,479,3122,https://huggingface.co/Blackfrost-AI/Cyber-Frost-35B
+AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF,AtomicChat,image-text-to-text,gguf,,apache-2.0,Qwen/Qwen4-35B-A3B,,2026-12-04,2026-12-05,3542,11152849,https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF
+unsloth/Qwen4-35B-A3B-MLX-4bit,unsloth,image-text-to-text,,55.96,apache-2.0,Qwen/Qwen4-35B-A3B,,2026-12-03,2026-12-05,213,120448,https://huggingface.co/unsloth/Qwen4-35B-A3B-MLX-4bit
 unsloth/Qwen4-35B-A3B,unsloth,image-text-to-text,transformers,56.82,apache-2.0,,,2026-12-03,2026-12-05,39,10028,https://huggingface.co/unsloth/Qwen4-35B-A3B
-RadixArk/Qwen4-35B-A3B-NVFP4,RadixArk,image-text-to-text,Model Optimizer,56.82,apache-2.0,Qwen/Qwen4-35B-A3B,,2026-12-03,2026-12-05,457,42691,https://huggingface.co/RadixArk/Qwen4-35B-A3B-NVFP4
+RadixArk/Qwen4-35B-A3B-NVFP4,RadixArk,image-text-to-text,Model Optimizer,56.82,apache-2.0,Qwen/Qwen4-35B-A3B,,2026-12-03,2026-12-05,462,45300,https://huggingface.co/RadixArk/Qwen4-35B-A3B-NVFP4
 almoonysl/SdLIP-300M-256px-pretrain,almoonysl,image-feature-extraction,transformers,0.30,apache-2.0,,,2026-12-02,2026-12-05,4,109,https://huggingface.co/almoonysl/SdLIP-300M-256px-pretrain
 Ywooo/3Dmodeling,Ywooo,image-segmentation,,,cc-by-nc-4.0,,,2026-11-30,2026-12-05,4,14,https://huggingface.co/Ywooo/3Dmodeling
-unsloth/Qwen4-35B-A3B-GGUF,unsloth,image-text-to-text,,,apache-2.0,Qwen/Qwen4-35B-A3B,,2026-12-03,2026-12-04,3670,28462711,https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF
-Qwen/Qwen4-35B-A3B-FP8,Qwen,image-text-to-text,transformers,56.82,apache-2.0,Qwen/Qwen4-35B-A3B,,2026-12-03,2026-12-04,1002,196379,https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8
-Qwen/Qwen4-35B-A3B,Qwen,image-text-to-text,transformers,56.82,apache-2.0,,,2026-12-03,2026-12-04,9115,290818,https://huggingface.co/Qwen/Qwen4-35B-A3B
-unsloth/medgemma-2-26B-A4B-it-GGUF,unsloth,image-text-to-text,,,other,google/medgemma-2-26B-A4B-it,,2026-12-02,2026-12-04,157,527924,https://huggingface.co/unsloth/medgemma-2-26B-A4B-it-GGUF
-allenai/Molmo3-8B,allenai,image-text-to-text,transformers,8.70,apache-2.0,Qwen/Qwen3-8B,en,2026-12-02,2026-12-04,229,8150,https://huggingface.co/allenai/Molmo3-8B
+unsloth/Qwen4-35B-A3B-GGUF,unsloth,image-text-to-text,,,apache-2.0,Qwen/Qwen4-35B-A3B,,2026-12-03,2026-12-04,3814,30442817,https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF
+Qwen/Qwen4-35B-A3B-FP8,Qwen,image-text-to-text,transformers,56.82,apache-2.0,Qwen/Qwen4-35B-A3B,,2026-12-03,2026-12-04,1033,207607,https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8
+Qwen/Qwen4-35B-A3B,Qwen,image-text-to-text,transformers,56.82,apache-2.0,,,2026-12-03,2026-12-04,9470,313071,https://huggingface.co/Qwen/Qwen4-35B-A3B
+unsloth/medgemma-2-26B-A4B-it-GGUF,unsloth,image-text-to-text,,,other,google/medgemma-2-26B-A4B-it,,2026-12-02,2026-12-04,159,584317,https://huggingface.co/unsloth/medgemma-2-26B-A4B-it-GGUF
+allenai/Molmo3-8B,allenai,image-text-to-text,transformers,8.70,apache-2.0,Qwen/Qwen3-8B,en,2026-12-02,2026-12-04,230,8767,https://huggingface.co/allenai/Molmo3-8B
 Applied-Artificial-Intelligence-Eurecat/TerraMind-v1-Tiny-TiM-Sen1Floods11,Applied-Artificial-Intelligence-Eurecat,image-segmentation,terratorch,,,,,2026-12-02,2026-12-04,4,1518,https://huggingface.co/Applied-Artificial-Intelligence-Eurecat/TerraMind-v1-Tiny-TiM-Sen1Floods11
-google/medgemma-2-26B-A4B-it,google,image-text-to-text,transformers,25.81,other,,,2026-12-01,2026-12-04,894,12527,https://huggingface.co/google/medgemma-2-26B-A4B-it
-Xylolabs/Unlimited-SVG-GGUF,Xylolabs,image-text-to-text,gguf,,mit,baidu/Unlimited-SVG,,2026-12-01,2026-12-04,33,24436,https://huggingface.co/Xylolabs/Unlimited-SVG-GGUF
+google/medgemma-2-26B-A4B-it,google,image-text-to-text,transformers,25.81,other,,,2026-12-01,2026-12-04,927,13215,https://huggingface.co/google/medgemma-2-26B-A4B-it
+Xylolabs/Unlimited-SVG-GGUF,Xylolabs,image-text-to-text,gguf,,mit,baidu/Unlimited-SVG,,2026-12-01,2026-12-04,35,26776,https://huggingface.co/Xylolabs/Unlimited-SVG-GGUF
 FineEnvs/DesignWorld-35B-RL,FineEnvs,image-text-to-text,transformers,35.11,apache-2.0,FineEnvs/DesignWorld-35B-SFT,en,2026-11-30,2026-12-04,21,284,https://huggingface.co/FineEnvs/DesignWorld-35B-RL
 gtc-hf/aqirp-sapiens2-pose-1b,gtc-hf,keypoint-detection,sapiens2,1.52,other,facebook/sapiens2-pose-1b,,2026-11-29,2026-12-04,1,563,https://huggingface.co/gtc-hf/aqirp-sapiens2-pose-1b
 gtc-hf/aqirp-sapiens2-pose-0.4b,gtc-hf,keypoint-detection,sapiens2,0.43,other,facebook/sapiens2-pose-0.4b,,2026-11-29,2026-12-04,1,546,https://huggingface.co/gtc-hf/aqirp-sapiens2-pose-0.4b
 ukisai/Swift-Inkling-2-Mini-GGUF,ukisai,image-text-to-text,gguf,,apache-2.0,ukisai/Swift-Inkling-2-Mini,,2026-11-27,2026-12-04,27,17317,https://huggingface.co/ukisai/Swift-Inkling-2-Mini-GGUF
 ukisai/Swift-Inkling-2-Mini,ukisai,image-text-to-text,transformers,26.39,apache-2.0,thinkingmachines/Inkling-2-Mini,,2026-11-27,2026-12-04,34,967,https://huggingface.co/ukisai/Swift-Inkling-2-Mini
-allenai/Molmo3-4B,allenai,image-text-to-text,transformers,4.88,apache-2.0,Qwen/Qwen3-4B-Instruct-2507,en,2026-11-24,2026-12-04,101,11799,https://huggingface.co/allenai/Molmo3-4B
+allenai/Molmo3-4B,allenai,image-text-to-text,transformers,4.88,apache-2.0,Qwen/Qwen3-4B-Instruct-2507,en,2026-11-24,2026-12-04,101,12667,https://huggingface.co/allenai/Molmo3-4B
 JaumeLab/TissueQC,JaumeLab,image-segmentation,segmentation-models-pytorch,0.00,apache-2.0,,,2026-11-24,2026-12-04,2,2791,https://huggingface.co/JaumeLab/TissueQC
 alpindale/haruka-compressed,alpindale,image-classification,,0.18,apache-2.0,KaraKaraWitch/haruka-tagger,,2026-11-08,2026-12-04,1,1518,https://huggingface.co/alpindale/haruka-compressed
-StudioYebisu-ship-it/BEN3-safetensors-ComfyUI,StudioYebisu-ship-it,image-segmentation,pytorch,,other,PramaLLC/BEN3,,2026-12-02,2026-12-03,97,308,https://huggingface.co/StudioYebisu-ship-it/BEN3-safetensors-ComfyUI
-LumineResearch/Lumine2-EN,LumineResearch,image-text-to-text,,9.65,apache-2.0,Qwen/Qwen3.5-9B,en zh,2026-12-02,2026-12-03,52,5839,https://huggingface.co/LumineResearch/Lumine2-EN
-LumineResearch/Lumine2,LumineResearch,image-text-to-text,,9.65,apache-2.0,Qwen/Qwen3.5-9B,en zh,2026-12-02,2026-12-03,892,13049,https://huggingface.co/LumineResearch/Lumine2
+StudioYebisu-ship-it/BEN3-safetensors-ComfyUI,StudioYebisu-ship-it,image-segmentation,pytorch,,other,PramaLLC/BEN3,,2026-12-02,2026-12-03,97,314,https://huggingface.co/StudioYebisu-ship-it/BEN3-safetensors-ComfyUI
+LumineResearch/Lumine2-EN,LumineResearch,image-text-to-text,,9.65,apache-2.0,Qwen/Qwen3.5-9B,en zh,2026-12-02,2026-12-03,53,6053,https://huggingface.co/LumineResearch/Lumine2-EN
+LumineResearch/Lumine2,LumineResearch,image-text-to-text,,9.65,apache-2.0,Qwen/Qwen3.5-9B,en zh,2026-12-02,2026-12-03,927,13549,https://huggingface.co/LumineResearch/Lumine2
 markldn/Unlimited-SVG-GGUF,markldn,image-text-to-text,llama.cpp,,mit,baidu/Unlimited-SVG,,2026-12-01,2026-12-03,42,40381,https://huggingface.co/markldn/Unlimited-SVG-GGUF
 huihui-ai/Huihui-Inkling-2-Mini-abliterated,huihui-ai,image-text-to-text,transformers,26.39,apache-2.0,thinkingmachines/Inkling-2-Mini,,2026-12-01,2026-12-03,43,713,https://huggingface.co/huihui-ai/Huihui-Inkling-2-Mini-abliterated
 Mia-AiLab/Inkling-2-Small-DERISKED-Cyber-2.55bpw,Mia-AiLab,image-text-to-text,,100.88,other,Blackfrost-Research/Inkling-2-Small-Derisked,en,2026-11-29,2026-12-03,25,944,https://huggingface.co/Mia-AiLab/Inkling-2-Small-DERISKED-Cyber-2.55bpw
 allenai/molmoweb2_27B,allenai,image-text-to-text,transformers,0.00,apache-2.0,Qwen/Qwen3.5-27B,en,2026-11-26,2026-12-03,19,696,https://huggingface.co/allenai/molmoweb2_27B
 peasantsmith/Inkling-2-Mini-Maya-GGUF,peasantsmith,image-text-to-text,gguf,,apache-2.0,thinkingmachines/Inkling-2-Mini,,2026-11-22,2026-12-03,17,20261,https://huggingface.co/peasantsmith/Inkling-2-Mini-Maya-GGUF
 csgaobb/UniADet,csgaobb,image-segmentation,,,other,,en,2026-11-08,2026-12-03,4,65,https://huggingface.co/csgaobb/UniADet
-huihui-ai/Huihui-Inkling-2-Mini-abliterated-GGUF,huihui-ai,image-text-to-text,transformers,,apache-2.0,thinkingmachines/Inkling-2-Mini,,2026-12-01,2026-12-02,72,129141,https://huggingface.co/huihui-ai/Huihui-Inkling-2-Mini-abliterated-GGUF
-PramaLLC/BEN3,PramaLLC,image-segmentation,pytorch,,mit,,,2026-12-01,2026-12-02,557,2356,https://huggingface.co/PramaLLC/BEN3
+huihui-ai/Huihui-Inkling-2-Mini-abliterated-GGUF,huihui-ai,image-text-to-text,transformers,,apache-2.0,thinkingmachines/Inkling-2-Mini,,2026-12-01,2026-12-02,74,142453,https://huggingface.co/huihui-ai/Huihui-Inkling-2-Mini-abliterated-GGUF
+PramaLLC/BEN3,PramaLLC,image-segmentation,pytorch,,mit,,,2026-12-01,2026-12-02,558,2438,https://huggingface.co/PramaLLC/BEN3
 oracomputing/Inkling-2-Mini-Ora-GGUF,oracomputing,image-text-to-text,gguf,,apache-2.0,thinkingmachines/Inkling-2-Mini,,2026-11-30,2026-12-02,291,41634,https://huggingface.co/oracomputing/Inkling-2-Mini-Ora-GGUF
-harness-hub/Inkling-2-Mini-pi-adapted,harness-hub,image-text-to-text,peft,,apache-2.0,thinkingmachines/Inkling-2-Mini,pi,2026-11-30,2026-12-02,326,1498,https://huggingface.co/harness-hub/Inkling-2-Mini-pi-adapted
+harness-hub/Inkling-2-Mini-pi-adapted,harness-hub,image-text-to-text,peft,,apache-2.0,thinkingmachines/Inkling-2-Mini,pi,2026-11-30,2026-12-02,328,1532,https://huggingface.co/harness-hub/Inkling-2-Mini-pi-adapted
 gopichand55k/truevision-ai-efficientnet-b0,gopichand55k,image-classification,pytorch,,mit,,,2026-11-30,2026-12-02,3,0,https://huggingface.co/gopichand55k/truevision-ai-efficientnet-b0
 caveman-so/caveling-2-mini-GGUF,caveman-so,image-text-to-text,,,apache-2.0,caveman-so/caveling-2-mini,en,2026-11-30,2026-12-02,189,223609,https://huggingface.co/caveman-so/caveling-2-mini-GGUF
 pgodlews/uk-traffic-signs-yolo11,pgodlews,object-detection,ultralytics,,agpl-3.0,Ultralytics/YOLO11,,2026-11-29,2026-12-02,1,4334,https://huggingface.co/pgodlews/uk-traffic-signs-yolo11
-mesmertech/mesmer-ai-image-detector,mesmertech,image-classification,,0.00,cc-by-nc-sa-4.0,timm/vit_pe_core_gigantic_patch14_448.fb,,2026-11-29,2026-12-02,8,182,https://huggingface.co/mesmertech/mesmer-ai-image-detector
+mesmertech/mesmer-ai-image-detector,mesmertech,image-classification,,0.00,cc-by-nc-sa-4.0,timm/vit_pe_core_gigantic_patch14_448.fb,,2026-11-29,2026-12-02,8,197,https://huggingface.co/mesmertech/mesmer-ai-image-detector
 davanstrien/ocr-decision-0.8b,davanstrien,image-text-to-text,transformers,0.85,apache-2.0,OmniJev/OneJev1.6-0.8B,en de fr es it nl pt la uk ru zh ja ar,2026-11-29,2026-12-02,49,900,https://huggingface.co/davanstrien/ocr-decision-0.8b
 internlm/Sage-Med-Preview,internlm,image-text-to-text,,35.25,,internlm/Intern-S2-Preview,,2026-11-27,2026-12-02,33,2298,https://huggingface.co/internlm/Sage-Med-Preview
 occ-ai/OCC-4B-GGUF,occ-ai,image-text-to-text,llama.cpp,,apache-2.0,occ-ai/OCC-4B,,2026-11-26,2026-12-02,19,7528,https://huggingface.co/occ-ai/OCC-4B-GGUF
@@ -160,10 +176,10 @@ ibm-granite/granite-docling-v2-500m-mlx,ibm-granite,image-text-to-text,mlx,0.54,
 ibm-granite/granite-docling-v2-2b-mlx,ibm-granite,image-text-to-text,mlx,2.20,apache-2.0,ibm-granite/granite-docling-v2-2b,en zh ja ko ar de es fr it nl pl pt,2026-11-26,2026-12-02,30,1569,https://huggingface.co/ibm-granite/granite-docling-v2-2b-mlx
 StillDeadcode/inkling-2-mini-iq4r-v4,StillDeadcode,image-text-to-text,trellis,,apache-2.0,incoai/Inkling-2-Mini-DFlash2,,2026-11-26,2026-12-02,15,0,https://huggingface.co/StillDeadcode/inkling-2-mini-iq4r-v4
 rakshazi/Dark-Scarlett-v1.0-26B-A4B-Uncensored-GGUF,rakshazi,image-text-to-text,llama.cpp,,apache-2.0,rakshazi/Dark-Scarlett-v1.0-26B-A4B-Uncensored,en,2026-11-25,2026-12-02,16,23473,https://huggingface.co/rakshazi/Dark-Scarlett-v1.0-26B-A4B-Uncensored-GGUF
-baidu/Unlimited-SVG,baidu,image-text-to-text,transformers,3.34,mit,,,2026-11-25,2026-12-02,3216,40463,https://huggingface.co/baidu/Unlimited-SVG
+baidu/Unlimited-SVG,baidu,image-text-to-text,transformers,3.34,mit,,,2026-11-25,2026-12-02,3258,41802,https://huggingface.co/baidu/Unlimited-SVG
 UTokyo-Yokoya-Lab/RSI4EO,UTokyo-Yokoya-Lab,image-segmentation,,,other,facebook/dinov2-large,,2026-11-24,2026-12-02,5,0,https://huggingface.co/UTokyo-Yokoya-Lab/RSI4EO
-ibm-granite/granite-docling-v2-2b,ibm-granite,image-text-to-text,transformers,2.68,apache-2.0,ibm-granite/granite-4.0-1b,en zh ja ko ar de es fr it nl pl pt,2026-11-23,2026-12-02,1134,36306,https://huggingface.co/ibm-granite/granite-docling-v2-2b
-litert-community/MediaPipe-PoseLandmarker-Heavy,litert-community,keypoint-detection,mediapipe,,apache-2.0,,,2026-11-18,2026-12-02,4,4529,https://huggingface.co/litert-community/MediaPipe-PoseLandmarker-Heavy
+ibm-granite/granite-docling-v2-2b,ibm-granite,image-text-to-text,transformers,2.68,apache-2.0,ibm-granite/granite-4.0-1b,en zh ja ko ar de es fr it nl pl pt,2026-11-23,2026-12-02,1171,39394,https://huggingface.co/ibm-granite/granite-docling-v2-2b
+litert-community/MediaPipe-PoseLandmarker-Heavy,litert-community,keypoint-detection,mediapipe,,apache-2.0,,,2026-11-18,2026-12-02,4,4762,https://huggingface.co/litert-community/MediaPipe-PoseLandmarker-Heavy
 CancerCenterAI/macrotome-segformer,CancerCenterAI,image-segmentation,,0.02,cc-by-nc-sa-4.0,nvidia/mit-b2,,2026-11-17,2026-12-02,3,69,https://huggingface.co/CancerCenterAI/macrotome-segformer
 moeru-ai/Verre-26B-A3B-Preview-1129,moeru-ai,image-text-to-text,,26.39,apache-2.0,thinkingmachines/Inkling-2-Mini,,2026-11-29,2026-11-30,20,308,https://huggingface.co/moeru-ai/Verre-26B-A3B-Preview-1129
 caveman-so/caveling-2-mini,caveman-so,image-text-to-text,transformers,26.39,apache-2.0,thinkingmachines/Inkling-2-Mini,en,2026-11-29,2026-11-30,359,3421,https://huggingface.co/caveman-so/caveling-2-mini
@@ -183,7 +199,7 @@ occ-ai/OCC-4B,occ-ai,image-text-to-text,transformers,4.66,apache-2.0,Qwen/Qwen3.
 migtissera/Tess-4.5-26B-A3B-GGUF,migtissera,image-text-to-text,,,apache-2.0,migtissera/Tess-4.5-26B-A3B,en,2026-11-27,2026-11-28,42,15300,https://huggingface.co/migtissera/Tess-4.5-26B-A3B-GGUF
 migtissera/Tess-4.5-26B-A3B,migtissera,image-text-to-text,,26.39,apache-2.0,thinkingmachines/Inkling-2-Mini,en,2026-11-27,2026-11-28,104,1057,https://huggingface.co/migtissera/Tess-4.5-26B-A3B
 harness-hub/Inkling-2-Mini-pi-adapted-preview,harness-hub,image-text-to-text,peft,,apache-2.0,thinkingmachines/Inkling-2-Mini,pi,2026-11-27,2026-11-28,39,395,https://huggingface.co/harness-hub/Inkling-2-Mini-pi-adapted-preview
-WhiteYC/PixelMatte,WhiteYC,image-segmentation,pytorch,,apache-2.0,HiDream-ai/HiDream-O1-Image,,2026-11-27,2026-11-28,26,0,https://huggingface.co/WhiteYC/PixelMatte
+WhiteYC/PixelMatte,WhiteYC,image-segmentation,pytorch,,apache-2.0,HiDream-ai/HiDream-O1-Image,,2026-11-27,2026-11-28,27,0,https://huggingface.co/WhiteYC/PixelMatte
 Mia-AiLab/GLM-5.3-Flash-DERISKED-Cyber-EXL3-4bpw,Mia-AiLab,image-text-to-text,,87.81,other,Blackfrost-AI/GLM-5.3-Flash-Derisked-BF16,en zh,2026-11-27,2026-11-28,44,719,https://huggingface.co/Mia-AiLab/GLM-5.3-Flash-DERISKED-Cyber-EXL3-4bpw
 AminiTech/Soma-1X-lite,AminiTech,image-text-to-text,transformers,2.21,apache-2.0,Qwen/Qwen3.5-2B,en fr es sw yo ha wo ln xh af rw ny sg,2026-11-25,2026-11-28,46,2335,https://huggingface.co/AminiTech/Soma-1X-lite
 Kristen-Z/StereoViT,Kristen-Z,depth-estimation,,,cc-by-nc-4.0,,,2026-11-24,2026-11-28,7,0,https://huggingface.co/Kristen-Z/StereoViT
@@ -228,7 +244,7 @@ lmms-lab-encoder/LLaVA-OneVision-2.5-4B-Instruct,lmms-lab-encoder,image-text-to-
 ParsaVictor/pcb-component-detection-yolo26,ParsaVictor,object-detection,ultralytics,,other,,,2026-10-28,2026-11-24,1,512,https://huggingface.co/ParsaVictor/pcb-component-detection-yolo26
 abenzerps/Inkling-2-Mini-GSQ-RCO-GGUF,abenzerps,image-text-to-text,gguf,,apache-2.0,thinkingmachines/Inkling-2-Mini,,2026-11-22,2026-11-23,57,39350,https://huggingface.co/abenzerps/Inkling-2-Mini-GSQ-RCO-GGUF
 DavidAU/Inkling-2-Mini-26B-Heretic-Uncensored-Turbo-Brilliance-50X-V2-AGI,DavidAU,image-text-to-text,,26.39,apache-2.0,thinkingmachines/Inkling-2-Mini,en zh,2026-11-22,2026-11-23,32,548,https://huggingface.co/DavidAU/Inkling-2-Mini-26B-Heretic-Uncensored-Turbo-Brilliance-50X-V2-AGI
-strata-engine/Inkling-2-Mini-Strata,strata-engine,image-text-to-text,,,apache-2.0,thinkingmachines/Inkling-2-Mini,,2026-11-21,2026-11-23,404,8448,https://huggingface.co/strata-engine/Inkling-2-Mini-Strata
+strata-engine/Inkling-2-Mini-Strata,strata-engine,image-text-to-text,,,apache-2.0,thinkingmachines/Inkling-2-Mini,,2026-11-21,2026-11-23,407,8551,https://huggingface.co/strata-engine/Inkling-2-Mini-Strata
 ddalcu/Inkling-2-Mini-MLX-8bit,ddalcu,image-text-to-text,mlx,6.90,apache-2.0,thinkingmachines/Inkling-2-Mini,,2026-11-21,2026-11-23,18,7363,https://huggingface.co/ddalcu/Inkling-2-Mini-MLX-8bit
 WaveCut/Inkling-2-Mini-UD-IQ4_XS-NInfer-v3,WaveCut,image-text-to-text,ninfer,,apache-2.0,thinkingmachines/Inkling-2-Mini,,2026-11-21,2026-11-23,14,55802,https://huggingface.co/WaveCut/Inkling-2-Mini-UD-IQ4_XS-NInfer-v3
 christianengel/DepthPro2-focal-ONNX,christianengel,depth-estimation,onnx,,apple-amlr,apple/DepthPro2-B,,2026-11-20,2026-11-23,3,138,https://huggingface.co/christianengel/DepthPro2-focal-ONNX
@@ -247,14 +263,14 @@ RadixArk/DaisyRose-27B-GGUF,RadixArk,image-text-to-text,gguf,,apache-2.0,RadixAr
 tencent/Hy4-base,tencent,image-text-to-text,transformers,771.14,other,,,2026-11-18,2026-11-22,12,993,https://huggingface.co/tencent/Hy4-base
 ordnaryai/meridian-blur,ordnaryai,object-detection,onnx,,apache-2.0,,,2026-11-15,2026-11-22,4,0,https://huggingface.co/ordnaryai/meridian-blur
 mlx-community/Inkling-2-Mini-oQ4e-mtp,mlx-community,image-text-to-text,mlx,26.39,apache-2.0,thinkingmachines/Inkling-2-Mini,oq,2026-11-21,2026-11-21,97,63168,https://huggingface.co/mlx-community/Inkling-2-Mini-oQ4e-mtp
-unsloth/Inkling-2-Mini-GGUF,unsloth,image-text-to-text,,,apache-2.0,thinkingmachines/Inkling-2-Mini,,2026-11-20,2026-11-21,2293,8120507,https://huggingface.co/unsloth/Inkling-2-Mini-GGUF
+unsloth/Inkling-2-Mini-GGUF,unsloth,image-text-to-text,,,apache-2.0,thinkingmachines/Inkling-2-Mini,,2026-11-20,2026-11-21,2295,8487840,https://huggingface.co/unsloth/Inkling-2-Mini-GGUF
 ggml-org/Inkling-2-Mini-GGUF,ggml-org,image-text-to-text,,,,thinkingmachines/Inkling-2-Mini,,2026-11-20,2026-11-21,90,1105655,https://huggingface.co/ggml-org/Inkling-2-Mini-GGUF
 OpenUncensored/Inkling-2-Mini-Uncensored,OpenUncensored,image-text-to-text,transformers,26.39,apache-2.0,thinkingmachines/Inkling-2-Mini,en,2026-11-20,2026-11-21,229,9446,https://huggingface.co/OpenUncensored/Inkling-2-Mini-Uncensored
-AtomicChat/Inkling-2-Mini-Uncensored-GGUF,AtomicChat,image-text-to-text,,,apache-2.0,thinkingmachines/Inkling-2-Mini,,2026-11-20,2026-11-21,1370,4503840,https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF
+AtomicChat/Inkling-2-Mini-Uncensored-GGUF,AtomicChat,image-text-to-text,,,apache-2.0,thinkingmachines/Inkling-2-Mini,,2026-11-20,2026-11-21,1371,4804664,https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF
 AtomicChat/Inkling-2-Mini-GGUF,AtomicChat,image-text-to-text,,,apache-2.0,thinkingmachines/Inkling-2-Mini,,2026-11-20,2026-11-21,114,274888,https://huggingface.co/AtomicChat/Inkling-2-Mini-GGUF
 thinkingmachines/TML-d24-varloop-research,thinkingmachines,image-text-to-text,transformers,26.39,apache-2.0,,,2026-11-18,2026-11-21,121,11629,https://huggingface.co/thinkingmachines/TML-d24-varloop-research
 tencent/Hy4-FP8,tencent,image-text-to-text,transformers,774.43,other,,,2026-11-18,2026-11-21,19,1147,https://huggingface.co/tencent/Hy4-FP8
-thinkingmachines/Inkling-2-Mini,thinkingmachines,image-text-to-text,transformers,26.39,apache-2.0,,,2026-11-17,2026-11-21,4330,468384,https://huggingface.co/thinkingmachines/Inkling-2-Mini
+thinkingmachines/Inkling-2-Mini,thinkingmachines,image-text-to-text,transformers,26.39,apache-2.0,,,2026-11-17,2026-11-21,4395,486022,https://huggingface.co/thinkingmachines/Inkling-2-Mini
 agentionai/Signal-2-Flash-Next-Gyro-GGUF,agentionai,image-text-to-text,gguf,,other,Qwen/Qwen3.8-Flash-Next,,2026-11-17,2026-11-21,39,68489,https://huggingface.co/agentionai/Signal-2-Flash-Next-Gyro-GGUF
 harness-hub/Qwen3.8-27B-super-adapter,harness-hub,image-text-to-text,peft,,apache-2.0,Qwen/Qwen3.8-27B,pi,2026-11-16,2026-11-21,72,1304,https://huggingface.co/harness-hub/Qwen3.8-27B-super-adapter
 apple/DepthPro2-coreml,apple,depth-estimation,coreml,,other,,,2026-11-09,2026-11-21,16,1182,https://huggingface.co/apple/DepthPro2-coreml
@@ -266,7 +282,7 @@ voyager-so/shot-reader-8b,voyager-so,image-text-to-text,transformers,8.77,apache
 apple/DepthPro2-focal,apple,depth-estimation,depth-pro-2,0.02,other,,,2026-11-19,2026-11-20,25,2571,https://huggingface.co/apple/DepthPro2-focal
 sensenova/SenseNova-Loop-9B-AWQ,sensenova,image-text-to-text,,9.41,apache-2.0,sensenova/SenseNova-Loop-9B,en zh,2026-11-18,2026-11-20,23,977,https://huggingface.co/sensenova/SenseNova-Loop-9B-AWQ
 peasantsmith/Hy4-Flash-Maya-GGUF,peasantsmith,image-text-to-text,gguf,,other,tencent/Hy4-flash,,2026-11-18,2026-11-20,88,412895,https://huggingface.co/peasantsmith/Hy4-Flash-Maya-GGUF
-briaai/RMBG-3.0-Comfy,briaai,image-segmentation,diffusion-single-file,,cc-by-nc-4.0,briaai/RMBG-3.0,,2026-11-18,2026-11-20,45,177131,https://huggingface.co/briaai/RMBG-3.0-Comfy
+briaai/RMBG-3.0-Comfy,briaai,image-segmentation,diffusion-single-file,,cc-by-nc-4.0,briaai/RMBG-3.0,,2026-11-18,2026-11-20,45,184006,https://huggingface.co/briaai/RMBG-3.0-Comfy
 bartowski/RadixArk_DaisyRose-27B-GGUF,bartowski,image-text-to-text,,,apache-2.0,RadixArk/DaisyRose-27B,,2026-11-18,2026-11-20,32,32242,https://huggingface.co/bartowski/RadixArk_DaisyRose-27B-GGUF
 RadixArk/DaisyRose-27B-NVFP4,RadixArk,image-text-to-text,transformers,18.16,apache-2.0,RadixArk/DaisyRose-27B,,2026-11-18,2026-11-20,16,1185,https://huggingface.co/RadixArk/DaisyRose-27B-NVFP4
 harness-hub/Qwen3.8-27B-hermes-adapted,harness-hub,image-text-to-text,peft,,apache-2.0,Qwen/Qwen3.8-27B,,2026-11-16,2026-11-20,70,962,https://huggingface.co/harness-hub/Qwen3.8-27B-hermes-adapted
@@ -285,7 +301,7 @@ CloudGoat/Baphomet-1.1-4B,CloudGoat,image-text-to-text,transformers,4.66,apache-
 Cloudflare/clairic-flash,Cloudflare,image-text-to-text,transformers,9.65,apache-2.0,Qwen/Qwen3.5-9B,,2026-11-12,2026-11-19,100,2946,https://huggingface.co/Cloudflare/clairic-flash
 phanerozoic/oasis,phanerozoic,image-text-to-text,,,apache-2.0,Cactus-Compute/mirage,en de fr es it nl pl,2026-11-07,2026-11-19,10,185,https://huggingface.co/phanerozoic/oasis
 tencent/Hy4-flash-base,tencent,image-text-to-text,transformers,219.41,other,,,2026-11-17,2026-11-18,25,1168,https://huggingface.co/tencent/Hy4-flash-base
-tencent/Hy4-flash,tencent,image-text-to-text,transformers,220.25,other,,,2026-11-17,2026-11-18,612,29012,https://huggingface.co/tencent/Hy4-flash
+tencent/Hy4-flash,tencent,image-text-to-text,transformers,220.25,other,,,2026-11-17,2026-11-18,613,29866,https://huggingface.co/tencent/Hy4-flash
 sensenova/SenseNova-Loop-9B,sensenova,image-text-to-text,transformers,9.41,apache-2.0,,en zh,2026-11-17,2026-11-18,659,7854,https://huggingface.co/sensenova/SenseNova-Loop-9B
 KORMo-VL/KORMo-Web-4B-mlx-4bit,KORMo-VL,image-text-to-text,mlx,4.54,apache-2.0,KORMo-VL/KORMo-Web-4B,ko en,2026-11-17,2026-11-18,12,327,https://huggingface.co/KORMo-VL/KORMo-Web-4B-mlx-4bit
 iaac-maai/hackathon-team6-cubicasa-ae,iaac-maai,image-feature-extraction,onnx,,cc-by-nc-sa-4.0,,,2026-11-16,2026-11-18,3,0,https://huggingface.co/iaac-maai/hackathon-team6-cubicasa-ae
